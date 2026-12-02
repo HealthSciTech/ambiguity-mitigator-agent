@@ -1,0 +1,24 @@
+food_keyword,ingredient,allergy,source
+milk,milk,Milk allergy,FARE / FDA Major Allergens
+cheese,milk,Milk allergy,FARE / FDA Major Allergens
+yogurt,milk,Milk allergy,FARE / FDA Major Allergens
+butter,milk,Milk allergy,FARE / FDA Major Allergens
+peanut butter,peanut,Peanut allergy,FARE / FDA Major Allergens
+peanuts,peanut,Peanut allergy,FARE / FDA Major Allergens
+almonds,almond,Tree nut allergy,FARE / FDA Major Allergens
+walnuts,walnut,Tree nut allergy,FARE / FDA Major Allergens
+cashews,cashew,Tree nut allergy,FARE / FDA Major Allergens
+shrimp,shrimp,Shellfish allergy,FARE / FDA Major Allergens
+crab,crab,Shellfish allergy,FARE / FDA Major Allergens
+lobster,lobster,Shellfish allergy,FARE / FDA Major Allergens
+egg,egg,Egg allergy,FARE / FDA Major Allergens
+mayonnaise,egg,Egg allergy,FARE / FDA Major Allergens
+bread,wheat,Wheat allergy,FARE / FDA Major Allergens
+pasta,wheat,Wheat allergy,FARE / FDA Major Allergens
+soy sauce,soy,Soy allergy,FARE / FDA Major Allergens
+tofu,soy,Soy allergy,FARE / FDA Major Allergens
+sesame oil,sesame,Sesame allergy,FARE / FDA Major Allergens
+tahini,sesame,Sesame allergy,FARE / FDA Major Allergens
+fish,fish,Fish allergy,FARE / FDA Major Allergens
+salmon,fish,Fish allergy,FARE / FDA Major Allergens
+tuna,fish,Fish allergy,FARE / FDA Major Allergens

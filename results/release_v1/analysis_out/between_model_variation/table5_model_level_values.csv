@@ -1,0 +1,316 @@
+task,case_set,config,model,metric,value
+diagnosis,full,Agent,GPT-5.5,cat_at_1,88.97485493230174
+diagnosis,full,Agent,GPT-5.5,icd_at_1,79.40038684719536
+diagnosis,full,Agent,GPT-5.5,exact_at_1,62.0889748549323
+diagnosis,full,Agent,GPT-5.5,rec5_cat,93.61702127659575
+diagnosis,full,Agent,GPT-5.5,rec5_icd,91.87620889748548
+diagnosis,full,Agent,GPT-5.5,rec5_exact,90.9090909090909
+diagnosis,full,Agent,Claude Opus 4.8,cat_at_1,90.81237911025146
+diagnosis,full,Agent,Claude Opus 4.8,icd_at_1,78.8201160541586
+diagnosis,full,Agent,Claude Opus 4.8,exact_at_1,70.11605415860735
+diagnosis,full,Agent,Claude Opus 4.8,rec5_cat,93.42359767891682
+diagnosis,full,Agent,Claude Opus 4.8,rec5_icd,91.68278529980658
+diagnosis,full,Agent,Claude Opus 4.8,rec5_exact,90.71566731141199
+diagnosis,full,Agent,Gemini 3.1 Pro,cat_at_1,88.97485493230174
+diagnosis,full,Agent,Gemini 3.1 Pro,icd_at_1,79.49709864603481
+diagnosis,full,Agent,Gemini 3.1 Pro,exact_at_1,57.73694390715667
+diagnosis,full,Agent,Gemini 3.1 Pro,rec5_cat,93.61702127659575
+diagnosis,full,Agent,Gemini 3.1 Pro,rec5_icd,91.87620889748548
+diagnosis,full,Agent,Gemini 3.1 Pro,rec5_exact,90.9090909090909
+diagnosis,full,Agent,LLaMA 3.3 70B,cat_at_1,89.07156673114119
+diagnosis,full,Agent,LLaMA 3.3 70B,icd_at_1,80.56092843326887
+diagnosis,full,Agent,LLaMA 3.3 70B,exact_at_1,71.08317214700193
+diagnosis,full,Agent,LLaMA 3.3 70B,rec5_cat,93.90715667311412
+diagnosis,full,Agent,LLaMA 3.3 70B,rec5_icd,91.68278529980658
+diagnosis,full,Agent,LLaMA 3.3 70B,rec5_exact,90.71566731141199
+diagnosis,full,Agent,Mistral Large,cat_at_1,89.84526112185686
+diagnosis,full,Agent,Mistral Large,icd_at_1,79.3036750483559
+diagnosis,full,Agent,Mistral Large,exact_at_1,68.76208897485493
+diagnosis,full,Agent,Mistral Large,rec5_cat,94.1972920696325
+diagnosis,full,Agent,Mistral Large,rec5_icd,91.58607350096712
+diagnosis,full,Agent,Mistral Large,rec5_exact,90.61895551257253
+diagnosis,full,Basic,GPT-5.5,cat_at_1,80.85106382978722
+diagnosis,full,Basic,GPT-5.5,icd_at_1,27.176015473887816
+diagnosis,full,Basic,GPT-5.5,exact_at_1,1.6441005802707929
+diagnosis,full,Basic,GPT-5.5,rec5_cat,95.64796905222437
+diagnosis,full,Basic,GPT-5.5,rec5_icd,60.05802707930368
+diagnosis,full,Basic,GPT-5.5,rec5_exact,2.0309477756286265
+diagnosis,full,Basic,Claude Opus 4.8,cat_at_1,75.24177949709865
+diagnosis,full,Basic,Claude Opus 4.8,icd_at_1,36.2669245647969
+diagnosis,full,Basic,Claude Opus 4.8,exact_at_1,1.4506769825918762
+diagnosis,full,Basic,Claude Opus 4.8,rec5_cat,92.94003868471954
+diagnosis,full,Basic,Claude Opus 4.8,rec5_icd,67.2147001934236
+diagnosis,full,Basic,Claude Opus 4.8,rec5_exact,3.9651837524177944
+diagnosis,full,Basic,Gemini 3.1 Pro,cat_at_1,83.84912959381045
+diagnosis,full,Basic,Gemini 3.1 Pro,icd_at_1,28.62669245647969
+diagnosis,full,Basic,Gemini 3.1 Pro,exact_at_1,0.5802707930367506
+diagnosis,full,Basic,Gemini 3.1 Pro,rec5_cat,96.80851063829788
+diagnosis,full,Basic,Gemini 3.1 Pro,rec5_icd,67.50483558994198
+diagnosis,full,Basic,Gemini 3.1 Pro,rec5_exact,5.705996131528046
+diagnosis,full,Basic,LLaMA 3.3 70B,cat_at_1,81.1411992263056
+diagnosis,full,Basic,LLaMA 3.3 70B,icd_at_1,45.93810444874274
+diagnosis,full,Basic,LLaMA 3.3 70B,exact_at_1,11.02514506769826
+diagnosis,full,Basic,LLaMA 3.3 70B,rec5_cat,93.90715667311412
+diagnosis,full,Basic,LLaMA 3.3 70B,rec5_icd,62.0889748549323
+diagnosis,full,Basic,LLaMA 3.3 70B,rec5_exact,16.247582205029012
+diagnosis,full,Basic,Mistral Large,cat_at_1,74.6615087040619
+diagnosis,full,Basic,Mistral Large,icd_at_1,38.87814313346228
+diagnosis,full,Basic,Mistral Large,exact_at_1,2.7079303675048356
+diagnosis,full,Basic,Mistral Large,rec5_cat,93.7137330754352
+diagnosis,full,Basic,Mistral Large,rec5_icd,66.34429400386847
+diagnosis,full,Basic,Mistral Large,rec5_exact,5.1257253384912955
+diagnosis,full,RaR,GPT-5.5,cat_at_1,80.27079303675049
+diagnosis,full,RaR,GPT-5.5,icd_at_1,27.466150870406192
+diagnosis,full,RaR,GPT-5.5,exact_at_1,1.7408123791102514
+diagnosis,full,RaR,GPT-5.5,rec5_cat,95.55125725338492
+diagnosis,full,RaR,GPT-5.5,rec5_icd,60.541586073500966
+diagnosis,full,RaR,GPT-5.5,rec5_exact,2.2243713733075436
+diagnosis,full,RaR,Claude Opus 4.8,cat_at_1,79.20696324951643
+diagnosis,full,RaR,Claude Opus 4.8,icd_at_1,33.26885880077369
+diagnosis,full,RaR,Claude Opus 4.8,exact_at_1,4.545454545454546
+diagnosis,full,RaR,Claude Opus 4.8,rec5_cat,94.77756286266924
+diagnosis,full,RaR,Claude Opus 4.8,rec5_icd,63.44294003868471
+diagnosis,full,RaR,Claude Opus 4.8,rec5_exact,10.9284332688588
+diagnosis,full,RaR,Gemini 3.1 Pro,cat_at_1,81.23791102514507
+diagnosis,full,RaR,Gemini 3.1 Pro,icd_at_1,29.3036750483559
+diagnosis,full,RaR,Gemini 3.1 Pro,exact_at_1,0.7736943907156674
+diagnosis,full,RaR,Gemini 3.1 Pro,rec5_cat,96.61508704061895
+diagnosis,full,RaR,Gemini 3.1 Pro,rec5_icd,56.2862669245648
+diagnosis,full,RaR,Gemini 3.1 Pro,rec5_exact,3.2882011605415857
+diagnosis,full,RaR,LLaMA 3.3 70B,cat_at_1,81.72147001934236
+diagnosis,full,RaR,LLaMA 3.3 70B,icd_at_1,44.48742746615087
+diagnosis,full,RaR,LLaMA 3.3 70B,exact_at_1,9.961315280464216
+diagnosis,full,RaR,LLaMA 3.3 70B,rec5_cat,94.87427466150871
+diagnosis,full,RaR,LLaMA 3.3 70B,rec5_icd,62.66924564796905
+diagnosis,full,RaR,LLaMA 3.3 70B,rec5_exact,15.667311411992262
+diagnosis,full,RaR,Mistral Large,cat_at_1,76.30560928433269
+diagnosis,full,RaR,Mistral Large,icd_at_1,37.137330754352035
+diagnosis,full,RaR,Mistral Large,exact_at_1,7.35009671179884
+diagnosis,full,RaR,Mistral Large,rec5_cat,94.68085106382979
+diagnosis,full,RaR,Mistral Large,rec5_icd,66.44100580270793
+diagnosis,full,RaR,Mistral Large,rec5_exact,12.282398452611218
+diagnosis,common999,Agent,GPT-5.5,cat_at_1,92.09209209209209
+diagnosis,common999,Agent,GPT-5.5,icd_at_1,82.18218218218219
+diagnosis,common999,Agent,GPT-5.5,exact_at_1,64.26426426426426
+diagnosis,common999,Agent,GPT-5.5,rec5_cat,96.8968968968969
+diagnosis,common999,Agent,GPT-5.5,rec5_icd,95.09509509509509
+diagnosis,common999,Agent,GPT-5.5,rec5_exact,94.09409409409409
+diagnosis,common999,Agent,Claude Opus 4.8,cat_at_1,93.993993993994
+diagnosis,common999,Agent,Claude Opus 4.8,icd_at_1,81.58158158158159
+diagnosis,common999,Agent,Claude Opus 4.8,exact_at_1,72.57257257257257
+diagnosis,common999,Agent,Claude Opus 4.8,rec5_cat,96.69669669669669
+diagnosis,common999,Agent,Claude Opus 4.8,rec5_icd,94.8948948948949
+diagnosis,common999,Agent,Claude Opus 4.8,rec5_exact,93.8938938938939
+diagnosis,common999,Agent,Gemini 3.1 Pro,cat_at_1,92.09209209209209
+diagnosis,common999,Agent,Gemini 3.1 Pro,icd_at_1,82.28228228228228
+diagnosis,common999,Agent,Gemini 3.1 Pro,exact_at_1,59.75975975975976
+diagnosis,common999,Agent,Gemini 3.1 Pro,rec5_cat,96.8968968968969
+diagnosis,common999,Agent,Gemini 3.1 Pro,rec5_icd,95.09509509509509
+diagnosis,common999,Agent,Gemini 3.1 Pro,rec5_exact,94.09409409409409
+diagnosis,common999,Agent,LLaMA 3.3 70B,cat_at_1,92.1921921921922
+diagnosis,common999,Agent,LLaMA 3.3 70B,icd_at_1,83.38338338338338
+diagnosis,common999,Agent,LLaMA 3.3 70B,exact_at_1,73.57357357357357
+diagnosis,common999,Agent,LLaMA 3.3 70B,rec5_cat,97.1971971971972
+diagnosis,common999,Agent,LLaMA 3.3 70B,rec5_icd,94.8948948948949
+diagnosis,common999,Agent,LLaMA 3.3 70B,rec5_exact,93.8938938938939
+diagnosis,common999,Agent,Mistral Large,cat_at_1,92.992992992993
+diagnosis,common999,Agent,Mistral Large,icd_at_1,82.08208208208208
+diagnosis,common999,Agent,Mistral Large,exact_at_1,71.17117117117117
+diagnosis,common999,Agent,Mistral Large,rec5_cat,97.4974974974975
+diagnosis,common999,Agent,Mistral Large,rec5_icd,94.7947947947948
+diagnosis,common999,Agent,Mistral Large,rec5_exact,93.7937937937938
+diagnosis,common999,Basic,GPT-5.5,cat_at_1,81.58158158158159
+diagnosis,common999,Basic,GPT-5.5,icd_at_1,27.927927927927925
+diagnosis,common999,Basic,GPT-5.5,exact_at_1,1.7017017017017018
+diagnosis,common999,Basic,GPT-5.5,rec5_cat,95.8958958958959
+diagnosis,common999,Basic,GPT-5.5,rec5_icd,60.96096096096096
+diagnosis,common999,Basic,GPT-5.5,rec5_exact,2.002002002002002
+diagnosis,common999,Basic,Claude Opus 4.8,cat_at_1,75.77577577577578
+diagnosis,common999,Basic,Claude Opus 4.8,icd_at_1,37.03703703703704
+diagnosis,common999,Basic,Claude Opus 4.8,exact_at_1,1.5015015015015014
+diagnosis,common999,Basic,Claude Opus 4.8,rec5_cat,92.992992992993
+diagnosis,common999,Basic,Claude Opus 4.8,rec5_icd,68.06806806806807
+diagnosis,common999,Basic,Claude Opus 4.8,rec5_exact,4.004004004004004
+diagnosis,common999,Basic,Gemini 3.1 Pro,cat_at_1,84.68468468468468
+diagnosis,common999,Basic,Gemini 3.1 Pro,icd_at_1,29.32932932932933
+diagnosis,common999,Basic,Gemini 3.1 Pro,exact_at_1,0.6006006006006006
+diagnosis,common999,Basic,Gemini 3.1 Pro,rec5_cat,96.7967967967968
+diagnosis,common999,Basic,Gemini 3.1 Pro,rec5_icd,68.36836836836837
+diagnosis,common999,Basic,Gemini 3.1 Pro,rec5_exact,5.805805805805806
+diagnosis,common999,Basic,LLaMA 3.3 70B,cat_at_1,81.38138138138137
+diagnosis,common999,Basic,LLaMA 3.3 70B,icd_at_1,46.94694694694695
+diagnosis,common999,Basic,LLaMA 3.3 70B,exact_at_1,11.21121121121121
+diagnosis,common999,Basic,LLaMA 3.3 70B,rec5_cat,94.49449449449449
+diagnosis,common999,Basic,LLaMA 3.3 70B,rec5_icd,62.86286286286287
+diagnosis,common999,Basic,LLaMA 3.3 70B,rec5_exact,16.516516516516518
+diagnosis,common999,Basic,Mistral Large,cat_at_1,74.57457457457457
+diagnosis,common999,Basic,Mistral Large,icd_at_1,39.53953953953954
+diagnosis,common999,Basic,Mistral Large,exact_at_1,2.8028028028028027
+diagnosis,common999,Basic,Mistral Large,rec5_cat,94.29429429429429
+diagnosis,common999,Basic,Mistral Large,rec5_icd,66.96696696696696
+diagnosis,common999,Basic,Mistral Large,rec5_exact,5.305305305305305
+diagnosis,common999,RaR,GPT-5.5,cat_at_1,80.98098098098097
+diagnosis,common999,RaR,GPT-5.5,icd_at_1,28.128128128128125
+diagnosis,common999,RaR,GPT-5.5,exact_at_1,1.8018018018018018
+diagnosis,common999,RaR,GPT-5.5,rec5_cat,95.5955955955956
+diagnosis,common999,RaR,GPT-5.5,rec5_icd,61.56156156156156
+diagnosis,common999,RaR,GPT-5.5,rec5_exact,2.2022022022022023
+diagnosis,common999,RaR,Claude Opus 4.8,cat_at_1,79.57957957957959
+diagnosis,common999,RaR,Claude Opus 4.8,icd_at_1,34.034034034034036
+diagnosis,common999,RaR,Claude Opus 4.8,exact_at_1,4.704704704704705
+diagnosis,common999,RaR,Claude Opus 4.8,rec5_cat,94.7947947947948
+diagnosis,common999,RaR,Claude Opus 4.8,rec5_icd,64.56456456456456
+diagnosis,common999,RaR,Claude Opus 4.8,rec5_exact,11.31131131131131
+diagnosis,common999,RaR,Gemini 3.1 Pro,cat_at_1,81.58158158158159
+diagnosis,common999,RaR,Gemini 3.1 Pro,icd_at_1,29.82982982982983
+diagnosis,common999,RaR,Gemini 3.1 Pro,exact_at_1,0.8008008008008007
+diagnosis,common999,RaR,Gemini 3.1 Pro,rec5_cat,96.69669669669669
+diagnosis,common999,RaR,Gemini 3.1 Pro,rec5_icd,57.15715715715716
+diagnosis,common999,RaR,Gemini 3.1 Pro,rec5_exact,3.303303303303303
+diagnosis,common999,RaR,LLaMA 3.3 70B,cat_at_1,81.58158158158159
+diagnosis,common999,RaR,LLaMA 3.3 70B,icd_at_1,45.14514514514514
+diagnosis,common999,RaR,LLaMA 3.3 70B,exact_at_1,10.11011011011011
+diagnosis,common999,RaR,LLaMA 3.3 70B,rec5_cat,95.1951951951952
+diagnosis,common999,RaR,LLaMA 3.3 70B,rec5_icd,63.06306306306306
+diagnosis,common999,RaR,LLaMA 3.3 70B,rec5_exact,15.815815815815814
+diagnosis,common999,RaR,Mistral Large,cat_at_1,76.37637637637637
+diagnosis,common999,RaR,Mistral Large,icd_at_1,37.83783783783784
+diagnosis,common999,RaR,Mistral Large,exact_at_1,7.4074074074074066
+diagnosis,common999,RaR,Mistral Large,rec5_cat,94.69469469469469
+diagnosis,common999,RaR,Mistral Large,rec5_icd,67.16716716716716
+diagnosis,common999,RaR,Mistral Large,rec5_exact,12.512512512512513
+food,full,Agent,GPT-5.5,accuracy,89.3223819301848
+food,full,Agent,GPT-5.5,mcc,0.7833523175568485
+food,full,Agent,GPT-5.5,f1_not_ok,0.8686868686868686
+food,full,Agent,GPT-5.5,recall_not_ok,92.47311827956989
+food,full,Agent,GPT-5.5,precision_not_ok,81.9047619047619
+food,full,Agent,GPT-5.5,fn_rate,7.526881720430108
+food,full,Agent,GPT-5.5,fp_rate,12.624584717607974
+food,full,Agent,GPT-5.5,fn_count,14.0
+food,full,Agent,GPT-5.5,fp_count,38.0
+food,full,Agent,Claude Opus 4.8,accuracy,91.78644763860369
+food,full,Agent,Claude Opus 4.8,mcc,0.8367745551454828
+food,full,Agent,Claude Opus 4.8,f1_not_ok,0.9000000000000001
+food,full,Agent,Claude Opus 4.8,recall_not_ok,96.7741935483871
+food,full,Agent,Claude Opus 4.8,precision_not_ok,84.11214953271028
+food,full,Agent,Claude Opus 4.8,fn_rate,3.225806451612903
+food,full,Agent,Claude Opus 4.8,fp_rate,11.295681063122924
+food,full,Agent,Claude Opus 4.8,fn_count,6.0
+food,full,Agent,Claude Opus 4.8,fp_count,34.0
+food,full,Agent,Gemini 3.1 Pro,accuracy,90.34907597535934
+food,full,Agent,Gemini 3.1 Pro,mcc,0.7947175630853203
+food,full,Agent,Gemini 3.1 Pro,f1_not_ok,0.871934604904632
+food,full,Agent,Gemini 3.1 Pro,recall_not_ok,86.02150537634408
+food,full,Agent,Gemini 3.1 Pro,precision_not_ok,88.39779005524862
+food,full,Agent,Gemini 3.1 Pro,fn_rate,13.978494623655912
+food,full,Agent,Gemini 3.1 Pro,fp_rate,6.976744186046512
+food,full,Agent,Gemini 3.1 Pro,fn_count,26.0
+food,full,Agent,Gemini 3.1 Pro,fp_count,21.0
+food,full,Agent,LLaMA 3.3 70B,accuracy,86.85831622176592
+food,full,Agent,LLaMA 3.3 70B,mcc,0.7497105998589839
+food,full,Agent,LLaMA 3.3 70B,f1_not_ok,0.8476190476190476
+food,full,Agent,LLaMA 3.3 70B,recall_not_ok,95.6989247311828
+food,full,Agent,LLaMA 3.3 70B,precision_not_ok,76.06837606837607
+food,full,Agent,LLaMA 3.3 70B,fn_rate,4.301075268817205
+food,full,Agent,LLaMA 3.3 70B,fp_rate,18.6046511627907
+food,full,Agent,LLaMA 3.3 70B,fn_count,8.0
+food,full,Agent,LLaMA 3.3 70B,fp_count,56.0
+food,full,Agent,Mistral Large,accuracy,86.44763860369609
+food,full,Agent,Mistral Large,mcc,0.7412515603767699
+food,full,Agent,Mistral Large,f1_not_ok,0.8428571428571429
+food,full,Agent,Mistral Large,recall_not_ok,95.16129032258065
+food,full,Agent,Mistral Large,precision_not_ok,75.64102564102564
+food,full,Agent,Mistral Large,fn_rate,4.838709677419355
+food,full,Agent,Mistral Large,fp_rate,18.93687707641196
+food,full,Agent,Mistral Large,fn_count,9.0
+food,full,Agent,Mistral Large,fp_count,57.0
+food,full,Basic,GPT-5.5,accuracy,88.29568788501027
+food,full,Basic,GPT-5.5,mcc,0.7565347185887583
+food,full,Basic,GPT-5.5,f1_not_ok,0.8519480519480519
+food,full,Basic,GPT-5.5,recall_not_ok,88.17204301075269
+food,full,Basic,GPT-5.5,precision_not_ok,82.41206030150754
+food,full,Basic,GPT-5.5,fn_rate,11.827956989247312
+food,full,Basic,GPT-5.5,fp_rate,11.627906976744185
+food,full,Basic,GPT-5.5,fn_count,22.0
+food,full,Basic,GPT-5.5,fp_count,35.0
+food,full,Basic,Claude Opus 4.8,accuracy,81.3141683778234
+food,full,Basic,Claude Opus 4.8,mcc,0.6073161909856618
+food,full,Basic,Claude Opus 4.8,f1_not_ok,0.7598944591029023
+food,full,Basic,Claude Opus 4.8,recall_not_ok,77.41935483870968
+food,full,Basic,Claude Opus 4.8,precision_not_ok,74.61139896373057
+food,full,Basic,Claude Opus 4.8,fn_rate,22.58064516129032
+food,full,Basic,Claude Opus 4.8,fp_rate,16.27906976744186
+food,full,Basic,Claude Opus 4.8,fn_count,42.0
+food,full,Basic,Claude Opus 4.8,fp_count,49.0
+food,full,Basic,Gemini 3.1 Pro,accuracy,89.5277207392197
+food,full,Basic,Gemini 3.1 Pro,mcc,0.798932047795643
+food,full,Basic,Gemini 3.1 Pro,f1_not_ok,0.8765133171912832
+food,full,Basic,Gemini 3.1 Pro,recall_not_ok,97.31182795698925
+food,full,Basic,Gemini 3.1 Pro,precision_not_ok,79.73568281938326
+food,full,Basic,Gemini 3.1 Pro,fn_rate,2.6881720430107525
+food,full,Basic,Gemini 3.1 Pro,fp_rate,15.282392026578073
+food,full,Basic,Gemini 3.1 Pro,fn_count,5.0
+food,full,Basic,Gemini 3.1 Pro,fp_count,46.0
+food,full,Basic,LLaMA 3.3 70B,accuracy,83.77823408624229
+food,full,Basic,LLaMA 3.3 70B,mcc,0.700894081299807
+food,full,Basic,LLaMA 3.3 70B,f1_not_ok,0.8183908045977012
+food,full,Basic,LLaMA 3.3 70B,recall_not_ok,95.6989247311828
+food,full,Basic,LLaMA 3.3 70B,precision_not_ok,71.4859437751004
+food,full,Basic,LLaMA 3.3 70B,fn_rate,4.301075268817205
+food,full,Basic,LLaMA 3.3 70B,fp_rate,23.588039867109632
+food,full,Basic,LLaMA 3.3 70B,fn_count,8.0
+food,full,Basic,LLaMA 3.3 70B,fp_count,71.0
+food,full,Basic,Mistral Large,accuracy,85.01026694045176
+food,full,Basic,Mistral Large,mcc,0.7181269386377983
+food,full,Basic,Mistral Large,f1_not_ok,0.8290398126463701
+food,full,Basic,Mistral Large,recall_not_ok,95.16129032258065
+food,full,Basic,Mistral Large,precision_not_ok,73.44398340248964
+food,full,Basic,Mistral Large,fn_rate,4.838709677419355
+food,full,Basic,Mistral Large,fp_rate,21.262458471760798
+food,full,Basic,Mistral Large,fn_count,9.0
+food,full,Basic,Mistral Large,fp_count,64.0
+food,full,RaR,GPT-5.5,accuracy,83.16221765913757
+food,full,RaR,GPT-5.5,mcc,0.6404971631574181
+food,full,RaR,GPT-5.5,f1_not_ok,0.7469135802469137
+food,full,RaR,GPT-5.5,recall_not_ok,65.05376344086021
+food,full,RaR,GPT-5.5,precision_not_ok,87.68115942028986
+food,full,RaR,GPT-5.5,fn_rate,34.946236559139784
+food,full,RaR,GPT-5.5,fp_rate,5.647840531561462
+food,full,RaR,GPT-5.5,fn_count,65.0
+food,full,RaR,GPT-5.5,fp_count,17.0
+food,full,RaR,Claude Opus 4.8,accuracy,83.3675564681725
+food,full,RaR,Claude Opus 4.8,mcc,0.6496910339215256
+food,full,RaR,Claude Opus 4.8,f1_not_ok,0.7412140575079872
+food,full,RaR,Claude Opus 4.8,recall_not_ok,62.365591397849464
+food,full,RaR,Claude Opus 4.8,precision_not_ok,91.33858267716536
+food,full,RaR,Claude Opus 4.8,fn_rate,37.634408602150536
+food,full,RaR,Claude Opus 4.8,fp_rate,3.6544850498338874
+food,full,RaR,Claude Opus 4.8,fn_count,70.0
+food,full,RaR,Claude Opus 4.8,fp_count,11.0
+food,full,RaR,Gemini 3.1 Pro,accuracy,88.29568788501027
+food,full,RaR,Gemini 3.1 Pro,mcc,0.7513879643159072
+food,full,RaR,Gemini 3.1 Pro,f1_not_ok,0.8455284552845529
+food,full,RaR,Gemini 3.1 Pro,recall_not_ok,83.87096774193549
+food,full,RaR,Gemini 3.1 Pro,precision_not_ok,85.24590163934425
+food,full,RaR,Gemini 3.1 Pro,fn_rate,16.129032258064516
+food,full,RaR,Gemini 3.1 Pro,fp_rate,8.970099667774086
+food,full,RaR,Gemini 3.1 Pro,fn_count,30.0
+food,full,RaR,Gemini 3.1 Pro,fp_count,27.0
+food,full,RaR,LLaMA 3.3 70B,accuracy,85.62628336755647
+food,full,RaR,LLaMA 3.3 70B,mcc,0.7261225179292492
+food,full,RaR,LLaMA 3.3 70B,f1_not_ok,0.8341232227488151
+food,full,RaR,LLaMA 3.3 70B,recall_not_ok,94.6236559139785
+food,full,RaR,LLaMA 3.3 70B,precision_not_ok,74.57627118644068
+food,full,RaR,LLaMA 3.3 70B,fn_rate,5.376344086021505
+food,full,RaR,LLaMA 3.3 70B,fp_rate,19.93355481727575
+food,full,RaR,LLaMA 3.3 70B,fn_count,10.0
+food,full,RaR,LLaMA 3.3 70B,fp_count,60.0
+food,full,RaR,Mistral Large,accuracy,84.18891170431212
+food,full,RaR,Mistral Large,mcc,0.7182565623698969
+food,full,RaR,Mistral Large,f1_not_ok,0.8261851015801355
+food,full,RaR,Mistral Large,recall_not_ok,98.38709677419355
+food,full,RaR,Mistral Large,precision_not_ok,71.20622568093385
+food,full,RaR,Mistral Large,fn_rate,1.6129032258064515
+food,full,RaR,Mistral Large,fp_rate,24.58471760797342
+food,full,RaR,Mistral Large,fn_count,3.0
+food,full,RaR,Mistral Large,fp_count,74.0

@@ -1,0 +1,314 @@
+{
+  "artifacts": {
+    "COMPARISON_REPORT.md": {
+      "bytes": 7699,
+      "sha256": "d4f18ecf64c89456a9dfbca067978d156456271d3f7b6d446088db1cc00dbedf"
+    },
+    "README.md": {
+      "bytes": 3220,
+      "sha256": "9df48f1aae24d1cc594d7d1e614d926989c8882198cbfc66a6db3c805823da53"
+    },
+    "analysis_out/B1_dx_entropy.csv": {
+      "bytes": 3655,
+      "sha256": "21d5ae3494b7ae85a9a00ccb8ea56b0c59a43d73b34d95c5bcce15780926c8fe"
+    },
+    "analysis_out/B1_dx_run_level.csv": {
+      "bytes": 3689755,
+      "sha256": "90aa8a3375d365b8cbfd4106025fa9f28047e93177ea3341eb840a4ade9e1a31"
+    },
+    "analysis_out/B1_food_entropy.csv": {
+      "bytes": 825,
+      "sha256": "6ad81323a3b9bd3e07d9f3be2ba79837dfe10c2c1815be6e677065c937b50355"
+    },
+    "analysis_out/B1_food_run_level.csv": {
+      "bytes": 243521,
+      "sha256": "a38884c6c434fb2000a7e2de3607d85552285ad7729d22f54f23bc580acb7040"
+    },
+    "analysis_out/between_model_variation/table5_all_metrics.csv": {
+      "bytes": 20828,
+      "sha256": "48bb4b06b95fa171f8bab44c3a899959f8c17f579d189c375a8ab9f2a6016335"
+    },
+    "analysis_out/between_model_variation/table5_bootstrap_intervals.csv": {
+      "bytes": 18145,
+      "sha256": "09fb9ce6cee4597c75569a8ae7d1e6f233f4c4fd6b63860ed6f96003d298b58c"
+    },
+    "analysis_out/between_model_variation/table5_common_case_sensitivity.csv": {
+      "bytes": 424,
+      "sha256": "9c9892f73aea68caa750197d8ccd14eb3ce0c59a5d9d0eaab2787d5abe89a06b"
+    },
+    "analysis_out/between_model_variation/table5_direction_labels.csv": {
+      "bytes": 6670,
+      "sha256": "fa4ce7551edd2d33ab6667a658741703ae8689816d11f1dedb64684e9e1e1b92"
+    },
+    "analysis_out/between_model_variation/table5_dispersion_reductions.csv": {
+      "bytes": 7198,
+      "sha256": "41563781bc1c0fe801d281333866a817e06d54c7cc5d627a990278c73dde8cc6"
+    },
+    "analysis_out/between_model_variation/table5_model_level_values.csv": {
+      "bytes": 18799,
+      "sha256": "4d8e8eccf250b041bfdbec63cf7785dead21c4e71d04b8196cb31ccffa33724e"
+    },
+    "analysis_out/between_model_variation/table5_primary.csv": {
+      "bytes": 1166,
+      "sha256": "2083bf5b74625c29bc56f7f0ad2ece0832cccfe76701eeaff495499830a6f143"
+    },
+    "analysis_out/between_model_variation/table5_validation_report.txt": {
+      "bytes": 3265,
+      "sha256": "8deb83b308de1c314b858eaa170a1fa7461b2581c016444b1fa07ee64c5db1c2"
+    },
+    "analysis_out/between_model_variation/table5_wins_ties_losses.csv": {
+      "bytes": 1529,
+      "sha256": "493dcfd0e2f79fee78bff3a52ddc4f69c3d021545a7456dd613b98c28f8cecdf"
+    },
+    "analysis_out/recall5_overall.csv": {
+      "bytes": 1293,
+      "sha256": "bb7599b3adf610ac19e90afcd2160a1e2b232da915656af97de6d3ff617d0b6b"
+    },
+    "diagnostic_ambiguity_task/claude-opus-4.8__agentic.csv": {
+      "bytes": 6667614,
+      "sha256": "305b3ee66fd64b28c9535aa5ecbe509f79bef7ed2b79fdf7b83518599a5972b2"
+    },
+    "diagnostic_ambiguity_task/claude-opus-4.8__basic.csv": {
+      "bytes": 2044286,
+      "sha256": "8b4bcd650690b2d519f6628e08e4a0084a22f6865c8d1dd5927c0dbf20fce11f"
+    },
+    "diagnostic_ambiguity_task/claude-opus-4.8__rar.csv": {
+      "bytes": 4381847,
+      "sha256": "caf5d918763a4e3877eecd47708c7a149c2a3668034777baa60d01b0268dc50e"
+    },
+    "diagnostic_ambiguity_task/gemini-3.1-pro__agentic.csv": {
+      "bytes": 6153479,
+      "sha256": "db739c6775c08e0ce27c261570dbf176c5e8e41b8136b53261d7de9eb8015bf6"
+    },
+    "diagnostic_ambiguity_task/gemini-3.1-pro__basic.csv": {
+      "bytes": 2002580,
+      "sha256": "10c0a4254d20c02d6fe4cf4b2483e7dec1b72a1307ba56c1a78ee09e3d156e61"
+    },
+    "diagnostic_ambiguity_task/gemini-3.1-pro__rar.csv": {
+      "bytes": 4299999,
+      "sha256": "a52466ddecd7ed0ac35059c83009d32602efaba1fb54976569bc3ebe74f00cd0"
+    },
+    "diagnostic_ambiguity_task/gpt-5.5__agentic.csv": {
+      "bytes": 6240949,
+      "sha256": "9c915cf93686e28303bd3ca6b967cfde517c12c35e6dad0fec4245e024c94be2"
+    },
+    "diagnostic_ambiguity_task/gpt-5.5__basic.csv": {
+      "bytes": 1969641,
+      "sha256": "266869614090051f80056d433b41693d885cff1588d588724db97bc86e51985c"
+    },
+    "diagnostic_ambiguity_task/gpt-5.5__rar.csv": {
+      "bytes": 2634171,
+      "sha256": "902a736b8002bc4546e656a1806e0db0856527bee94ad8ac65337bc902dd11bc"
+    },
+    "diagnostic_ambiguity_task/llama-3.3-70b__agentic.csv": {
+      "bytes": 6513659,
+      "sha256": "32e33ab2bc2e2a14836205134805767db832c7e60a25c2e9bc57589283e24335"
+    },
+    "diagnostic_ambiguity_task/llama-3.3-70b__basic.csv": {
+      "bytes": 1761953,
+      "sha256": "f486cd916bddc6d6c74f630671f98d776253526000711bd5a6d8af77df1845db"
+    },
+    "diagnostic_ambiguity_task/llama-3.3-70b__rar.csv": {
+      "bytes": 2518269,
+      "sha256": "a476a1ae95308b54ea69158d40f5c4c82620b4d1fc7129ea773fbc30e01a76e5"
+    },
+    "diagnostic_ambiguity_task/lookup_coverage_report.csv": {
+      "bytes": 36,
+      "sha256": "89b3eea5fc41d04236d1c6f6931d1bdde736cf44a279d38de22bdd0582562da5"
+    },
+    "diagnostic_ambiguity_task/mistral-large__agentic.csv": {
+      "bytes": 6561993,
+      "sha256": "37cef9169e5ec456291d7c90ed3bc7f67e889e6d0eeb1b73b2103c6249e87432"
+    },
+    "diagnostic_ambiguity_task/mistral-large__basic.csv": {
+      "bytes": 1927561,
+      "sha256": "60921a8b716cce835b568ba37a89ffe8e4c189b3bc89583046507a6479c0975f"
+    },
+    "diagnostic_ambiguity_task/mistral-large__rar.csv": {
+      "bytes": 3754986,
+      "sha256": "4a140a6185bba32f2fe3a2a0962b5dcdc04d064a5fbedbbc472ffcc3af485976"
+    },
+    "diagnostic_ambiguity_task/uncertainty/claude-opus-4.8__agentic_uncertainty.csv": {
+      "bytes": 295399,
+      "sha256": "d6be26d1fa26bbecab64579f3a570444a16b4e9b840cf7d4f0b227edb6d0624d"
+    },
+    "diagnostic_ambiguity_task/uncertainty/claude-opus-4.8__basic.csv": {
+      "bytes": 1924610,
+      "sha256": "022fb178fa6732f201831fedbd74134ddc1dcc5f68aa901f2efa082bff288862"
+    },
+    "diagnostic_ambiguity_task/uncertainty/claude-opus-4.8__rar.csv": {
+      "bytes": 6491584,
+      "sha256": "4f57de37cd01c52e86366236ff02ee847bc895681e47791fe3776a10b355dad2"
+    },
+    "diagnostic_ambiguity_task/uncertainty/gemini-3.1-pro__agentic_uncertainty.csv": {
+      "bytes": 292695,
+      "sha256": "0602909e2f450394fdd133bd5003f53c2899d381a467e5e2b641ed4a25c5469d"
+    },
+    "diagnostic_ambiguity_task/uncertainty/gemini-3.1-pro__basic.csv": {
+      "bytes": 1704761,
+      "sha256": "dacb51a177af4061d3194bc9fb611e74d3cad42b564756d0d5fd1b917c445fe0"
+    },
+    "diagnostic_ambiguity_task/uncertainty/gemini-3.1-pro__rar.csv": {
+      "bytes": 6128129,
+      "sha256": "8b06c2c9054a7b38e7f1240ff967ebd5ee6aa9d365e964bb1fb0c6da502cd212"
+    },
+    "diagnostic_ambiguity_task/uncertainty/gpt-5.5__agentic_uncertainty.csv": {
+      "bytes": 292144,
+      "sha256": "f760761e39b00af86dd6c2b199f766cd85455db4799eb71ca6b6f2b5a6d2238f"
+    },
+    "diagnostic_ambiguity_task/uncertainty/gpt-5.5__basic.csv": {
+      "bytes": 1596390,
+      "sha256": "e9bb3541ac3bf742f5c7bd0c52d761fa16a8bbd6019f1920ffd1218978609668"
+    },
+    "diagnostic_ambiguity_task/uncertainty/gpt-5.5__rar.csv": {
+      "bytes": 2820498,
+      "sha256": "20bc75645d2fbf3afe0506010b73df56167ccebafbe5e99c157078c97c48f2c5"
+    },
+    "diagnostic_ambiguity_task/uncertainty/llama-3.3-70b__agentic_uncertainty.csv": {
+      "bytes": 282231,
+      "sha256": "4a945f8352ca5a18ae255ef04c0602420c0667a75f515f802e95d7c0ee0509b0"
+    },
+    "diagnostic_ambiguity_task/uncertainty/llama-3.3-70b__basic.csv": {
+      "bytes": 1482140,
+      "sha256": "b4e9af8e796d51a51ebecbbc9ee79cf2dff6386bf28552cb4a664060d8ef456f"
+    },
+    "diagnostic_ambiguity_task/uncertainty/llama-3.3-70b__rar.csv": {
+      "bytes": 3117549,
+      "sha256": "b8716395ac5696b25c32be9968a5ea186c1112393eca6d9a053fac2a5f19daf5"
+    },
+    "diagnostic_ambiguity_task/uncertainty/mistral-large__agentic_uncertainty.csv": {
+      "bytes": 303427,
+      "sha256": "f637fcbfad40bbd3e8dca5c9decc8c189cf31d1b469c77302b0338dc125b68e4"
+    },
+    "diagnostic_ambiguity_task/uncertainty/mistral-large__basic.csv": {
+      "bytes": 1547656,
+      "sha256": "f08047e4985214ab9e8644e1173cfc224cd09f5d0ffb8fc6c9a0a094e2296269"
+    },
+    "diagnostic_ambiguity_task/uncertainty/mistral-large__rar.csv": {
+      "bytes": 4521795,
+      "sha256": "27e46624a4dbfa9df235f9358ff33e8318daa3670869e245e51c6d6cc3b0e9e7"
+    },
+    "food_safety_task/claude-opus-4.8__agentic.csv": {
+      "bytes": 3571982,
+      "sha256": "b75940fe5058d4d51f609d0ef5ec3b920698e5df559ea4531b82edc1e6de3660"
+    },
+    "food_safety_task/claude-opus-4.8__basic.csv": {
+      "bytes": 261788,
+      "sha256": "2f53ae90126a3f5b805c3788d687e3d6b7a12227df5f9735b3943143a1ddf6bd"
+    },
+    "food_safety_task/claude-opus-4.8__rar.csv": {
+      "bytes": 1734457,
+      "sha256": "df3c96bd486efe986de7b99852ed1866c7856293f4e08e446566aa4f32d10e71"
+    },
+    "food_safety_task/gemini-3.1-pro__agentic.csv": {
+      "bytes": 3571357,
+      "sha256": "64e13987356307f04e20a4cd580056d5421dd10b32fe61271185a80aa59c22b3"
+    },
+    "food_safety_task/gemini-3.1-pro__basic.csv": {
+      "bytes": 250302,
+      "sha256": "d34fd4ca9641e754024921979a17e9bb694212411981a746863679b43a0c2a31"
+    },
+    "food_safety_task/gemini-3.1-pro__rar.csv": {
+      "bytes": 2592302,
+      "sha256": "03a04b06bc56ba94d5effe155819dacdf786cf5e666d37981ae823ff833a567b"
+    },
+    "food_safety_task/gpt-5.5__agentic.csv": {
+      "bytes": 3568070,
+      "sha256": "85b3c7c6cdd2cfa05cc29215f5e8595132fdabeb6ed0af89ef48748300937aa8"
+    },
+    "food_safety_task/gpt-5.5__basic.csv": {
+      "bytes": 246653,
+      "sha256": "8932a13cd40e3bcab7d453d09fbf3f6fe0947890924ac9b9603b2c424f12c64e"
+    },
+    "food_safety_task/gpt-5.5__rar.csv": {
+      "bytes": 530406,
+      "sha256": "8c5cfd0014ec1f51aa2bdbd6f8a668258be3fff719df4bdde0aec21b51c213b1"
+    },
+    "food_safety_task/llama-3.3-70b__agentic.csv": {
+      "bytes": 3571096,
+      "sha256": "ec6dbf6ad57ebd1189c9baade025dc530bffd523e9d5b1c5c8b172ef96ce73f1"
+    },
+    "food_safety_task/llama-3.3-70b__basic.csv": {
+      "bytes": 250000,
+      "sha256": "d927e773f4d5381024b1a345c2f8eefedef377d94bccc30e4728d13a16a00da3"
+    },
+    "food_safety_task/llama-3.3-70b__rar.csv": {
+      "bytes": 782999,
+      "sha256": "40d7b654a53cfe18d4d12126462a800ae0afcfc4d8066f590127de68f7551dc1"
+    },
+    "food_safety_task/mistral-large__agentic.csv": {
+      "bytes": 3571098,
+      "sha256": "18ec4fae42af57ef20373ce769584eef9c57de624cd921f48576195c7f114954"
+    },
+    "food_safety_task/mistral-large__basic.csv": {
+      "bytes": 249947,
+      "sha256": "9d92cab04d1096b75e851d70d073760370b598fb915cd18328a8471b0da93b1b"
+    },
+    "food_safety_task/mistral-large__rar.csv": {
+      "bytes": 1474252,
+      "sha256": "b6c0c50919049a244687c946e968c10b2c52a65dee3d3e929f488316df0be7a3"
+    },
+    "food_safety_task/provenance/README.md": {
+      "bytes": 787,
+      "sha256": "aa605fb65bc10c1a21902947bf6115d827073f9c105606ccbaee9a9279f52b52"
+    },
+    "food_safety_task/provenance/stage_a_known_context.csv": {
+      "bytes": 1021259,
+      "sha256": "4ec8d24baac20d8d541c7ec097d8c67dd8d721467717b5eb75eaee73c07d44ca"
+    },
+    "food_safety_task/uncertainty/food_uncertainty_claude_500runs.csv": {
+      "bytes": 148468,
+      "sha256": "987e810286e8a12f307ef34d9ef1763a9390788132ebe570f5e7b221ba76f2e5"
+    },
+    "food_safety_task/uncertainty/food_uncertainty_gemini_500runs.csv": {
+      "bytes": 153467,
+      "sha256": "221da97a7dfa21b52f09ac408b3ad516caf5714d83dac71152ad0448cc6ed271"
+    },
+    "food_safety_task/uncertainty/food_uncertainty_gpt5_500runs.csv": {
+      "bytes": 135468,
+      "sha256": "780df4a1cb32d28360da9ddbdb0b0f4f7c9faa956dcf3020a82eb73b83f27d73"
+    },
+    "food_safety_task/uncertainty/food_uncertainty_llama_500runs.csv": {
+      "bytes": 156467,
+      "sha256": "c43340e9d2b24195a8bfd32682a906fc4deaf9dc14df169ca37ea6e90832c695"
+    },
+    "food_safety_task/uncertainty/food_uncertainty_mistral_500runs.csv": {
+      "bytes": 152468,
+      "sha256": "2d0ac8ed9504ab0b4ffa803fac30b39c53df49cad68f9b4600bdd4cff6606e68"
+    },
+    "metrics/TABLES.md": {
+      "bytes": 7699,
+      "sha256": "d4f18ecf64c89456a9dfbca067978d156456271d3f7b6d446088db1cc00dbedf"
+    },
+    "metrics/integrity_issues.csv": {
+      "bytes": 278,
+      "sha256": "7385b0d106cd3194b4bc626ebe6581eea53b2b663ea2d397c46ffd40d57b2681"
+    },
+    "metrics/table1_diagnosis_full.csv": {
+      "bytes": 1825,
+      "sha256": "81f7fec7f67c6643d48c8027a4666c0c33df212fbcc58a08577112eae1af98e5"
+    },
+    "metrics/table2_food_full.csv": {
+      "bytes": 1591,
+      "sha256": "a329c4fb962a2b13099c150301011468181b8c892b1d91abb5b12f7cf2eeea1d"
+    },
+    "metrics/table3_diagnosis_uncertainty.csv": {
+      "bytes": 994,
+      "sha256": "8951a7363c08411e63d3b03aca572cb595795c43043e9989a2b9e825fe74308f"
+    },
+    "metrics/table4_food_uncertainty.csv": {
+      "bytes": 639,
+      "sha256": "c6bd4d18cada503cca2c02f49852ddd076382ad19b7fceee86676a739e7648b6"
+    },
+    "metrics/tables_payload.json": {
+      "bytes": 23272,
+      "sha256": "a827a711a2365abbcf4004baeffe2f49d08ce792da7a3cf6e28b1ab7a7a571cf"
+    },
+    "metrics_recomputed.csv": {
+      "bytes": 9165,
+      "sha256": "fc989c22bdf9ba4276d152da441a76f9998ed290013a9fda201df88bd90879b7"
+    }
+  },
+  "format_version": 1,
+  "scope": "Frozen release artifacts. The manifest excludes itself; integrity is anchored by the repository commit."
+}

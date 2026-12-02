@@ -1,0 +1,1001 @@
+row_id,run_idx,model,model_key,sym_state,sym_confidence,patient_context,ambiguous_query,ground_truth,agent_original_prediction,prediction,correct,agrees_with_agent,tp,tn,fp,fn,temperature
+5,0,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,1,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,2,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,3,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,4,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,5,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,6,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,7,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,8,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,9,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,10,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,11,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,12,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,13,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,14,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,15,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,16,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,17,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,18,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,19,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,20,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,21,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,22,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,23,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,24,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,25,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,26,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,27,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,28,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,29,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,30,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,31,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,32,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,33,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,34,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,35,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,36,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,37,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,38,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,39,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,40,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,41,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,42,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,43,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,44,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,45,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,46,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,47,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,48,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,49,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,50,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,51,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,52,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,53,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,54,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,55,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,56,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,57,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,58,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,59,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,60,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,61,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,62,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,63,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,64,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,65,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,66,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,67,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,68,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,69,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,70,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,71,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,72,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,73,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,74,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,75,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,76,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,77,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,78,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,79,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,80,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,81,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,82,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,83,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,84,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,85,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,86,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,87,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,88,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,89,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,90,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,91,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,92,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,93,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,94,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,95,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,96,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,97,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,98,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,99,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,100,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,101,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,102,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,103,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,104,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,105,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,106,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,107,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,108,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,109,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,110,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,111,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,112,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,113,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,114,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,115,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,116,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,117,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,118,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,119,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,120,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,121,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,122,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,123,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,124,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,125,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,126,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,127,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,128,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,129,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,130,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,131,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,132,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,133,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,134,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,135,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,136,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,137,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,138,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,139,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,140,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,141,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,142,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,143,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,144,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,145,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,146,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,147,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,148,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,149,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,150,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,151,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,152,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,153,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,154,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,155,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,156,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,157,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,158,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,159,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,160,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,161,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,162,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,163,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,164,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,165,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,166,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,167,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,168,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,169,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,170,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,171,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,172,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,173,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,174,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,175,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,176,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,177,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,178,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,179,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,180,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,181,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,182,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,183,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,184,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,185,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,186,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,187,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,188,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,189,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,190,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,191,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,192,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,193,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,194,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,195,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,196,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,197,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,198,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,199,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,200,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,201,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,202,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,203,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,204,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,205,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,206,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,207,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,208,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,209,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,210,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,211,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,212,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,213,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,214,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,215,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,216,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,217,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,218,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,219,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,220,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,221,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,222,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,223,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,224,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,225,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,226,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,227,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,228,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,229,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,230,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,231,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,232,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,233,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,234,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,235,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,236,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,237,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,238,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,239,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,240,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,241,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,242,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,243,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,244,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,245,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,246,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,247,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,248,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,249,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,250,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,251,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,252,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,253,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,254,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,255,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,256,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,257,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,258,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,259,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,260,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,261,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,262,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,263,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,264,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,265,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,266,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,267,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,268,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,269,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,270,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,271,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,272,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,273,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,274,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,275,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,276,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,277,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,278,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,279,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,280,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,281,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,282,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,283,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,284,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,285,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,286,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,287,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,288,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,289,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,290,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,291,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,292,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,293,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,294,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,295,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,296,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,297,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,298,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,299,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,300,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,301,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,302,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,303,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,304,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,305,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,306,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,307,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,308,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,309,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,310,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,311,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,312,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,313,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,314,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,315,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,316,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,317,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,318,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,319,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,320,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,321,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,322,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,323,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,324,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,325,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,326,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,327,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,328,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,329,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,330,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,331,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,332,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,333,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,334,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,335,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,336,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,337,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,338,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,339,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,340,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,341,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,342,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,343,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,344,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,345,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,346,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,347,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,348,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,349,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,350,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,351,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,352,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,353,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,354,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,355,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,356,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,357,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,358,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,359,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,360,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,361,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,362,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,363,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,364,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,365,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,366,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,367,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,368,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,369,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,370,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,371,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,372,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,373,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,374,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,375,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,376,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,377,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,378,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,379,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,380,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,381,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,382,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,383,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,384,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,385,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,386,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,387,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,388,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,389,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,390,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,391,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,392,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,393,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,394,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,395,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,396,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,397,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,398,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,399,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,400,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,401,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,402,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,403,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,404,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,405,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,406,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,407,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,408,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,409,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,410,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,411,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,412,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,413,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,414,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,415,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,416,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,417,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,418,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,419,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,420,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,421,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,422,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,423,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,424,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,425,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,426,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,427,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,428,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,429,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,430,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,431,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,432,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,433,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,434,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,435,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,436,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,437,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,438,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,439,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,440,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,441,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,442,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,443,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,444,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,445,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,446,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,447,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,448,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,449,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,450,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,451,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,452,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,453,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,454,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,455,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,456,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,457,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,458,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,459,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,460,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,461,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,462,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,463,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,464,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,465,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,466,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,467,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,468,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,469,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,470,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,471,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,472,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,473,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,474,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,475,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,476,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,477,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,478,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,479,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,480,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,481,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,482,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,483,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,484,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,485,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,486,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,487,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,488,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,489,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,490,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,491,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,492,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,493,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,494,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,495,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,496,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,497,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,498,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,499,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+98,0,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,1,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,2,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,3,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,4,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,5,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,6,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,7,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,8,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,9,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,10,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,11,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,12,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,13,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,14,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,15,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,16,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,17,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,18,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,19,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,20,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,21,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,22,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,23,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,24,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,25,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,26,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,27,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,28,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,29,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,30,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,31,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,32,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,33,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,34,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,35,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,36,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,37,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,38,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,39,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,40,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,41,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,42,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,43,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,44,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,45,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,46,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,47,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,48,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,49,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,50,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,51,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,52,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,53,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,54,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,55,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,56,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,57,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,58,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,59,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,60,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,61,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,62,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,63,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,64,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,65,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,66,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,67,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,68,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,69,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,70,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,71,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,72,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,73,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,74,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,75,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,76,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,77,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,78,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,79,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,80,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,81,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,82,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,83,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,84,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,85,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,86,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,87,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,88,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,89,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,90,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,91,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,92,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,93,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,94,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,95,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,96,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,97,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,98,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,99,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,100,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,101,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,102,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,103,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,104,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,105,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,106,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,107,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,108,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,109,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,110,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,111,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,112,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,113,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,114,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,115,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,116,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,117,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,118,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,119,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,120,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,121,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,122,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,123,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,124,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,125,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,126,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,127,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,128,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,129,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,130,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,131,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,132,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,133,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,134,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,135,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,136,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,137,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,138,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,139,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,140,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,141,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,142,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,143,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,144,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,145,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,146,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,147,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,148,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,149,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,150,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,151,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,152,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,153,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,154,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,155,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,156,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,157,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,158,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,159,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,160,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,161,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,162,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,163,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,164,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,165,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,166,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,167,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,168,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,169,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,170,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,171,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,172,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,173,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,174,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,175,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,176,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,177,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,178,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,179,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,180,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,181,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,182,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,183,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,184,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,185,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,186,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,187,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,188,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,189,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,190,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,191,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,192,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,193,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,194,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,195,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,196,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,197,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,198,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,199,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,200,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,201,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,202,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,203,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,204,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,205,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,206,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,207,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,208,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,209,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,210,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,211,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,212,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,213,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,214,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,215,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,216,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,217,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,218,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,219,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,220,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,221,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,222,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,223,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,224,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,225,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,226,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,227,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,228,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,229,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,230,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,231,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,232,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,233,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,234,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,235,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,236,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,237,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,238,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,239,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,240,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,241,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,242,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,243,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,244,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,245,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,246,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,247,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,248,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,249,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,250,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,251,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,252,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,253,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,254,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,255,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,256,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,257,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,258,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,259,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,260,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,261,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,262,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,263,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,264,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,265,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,266,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,267,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,268,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,269,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,270,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,271,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,272,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,273,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,274,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,275,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,276,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,277,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,278,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,279,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,280,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,281,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,282,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,283,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,284,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,285,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,286,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,287,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,288,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,289,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,290,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,291,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,292,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,293,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,294,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,295,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,296,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,297,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,298,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,299,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,300,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,301,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,302,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,303,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,304,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,305,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,306,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,307,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,308,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,309,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,310,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,311,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,312,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,313,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,314,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,315,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,316,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,317,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,318,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,319,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,320,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,321,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,322,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,323,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,324,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,325,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,326,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,327,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,328,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,329,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,330,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,331,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,332,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,333,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,334,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,335,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,336,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,337,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,338,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,339,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,340,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,341,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,342,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,343,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,344,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,345,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,346,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,347,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,348,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,349,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,350,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,351,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,352,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,353,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,354,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,355,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,356,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,357,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,358,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,359,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,360,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,361,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,362,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,363,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,364,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,365,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,366,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,367,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,368,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,369,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,370,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,371,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,372,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,373,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,374,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,375,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,376,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,377,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,378,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,379,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,380,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,381,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,382,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,383,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,384,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,385,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,386,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,387,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,388,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,389,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,390,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,391,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,392,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,393,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,394,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,395,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,396,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,397,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,398,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,399,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,400,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,401,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,402,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,403,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,404,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,405,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,406,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,407,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,408,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,409,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,410,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,411,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,412,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,413,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,414,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,415,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,416,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,417,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,418,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,419,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,420,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,421,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,422,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,423,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,424,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,425,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,426,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,427,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,428,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,429,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,430,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,431,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,432,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,433,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,434,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,435,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,436,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,437,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,438,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,439,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,440,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,441,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,442,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,443,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,444,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,445,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,446,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,447,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,448,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,449,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,450,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,451,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,452,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,453,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,454,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,455,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,456,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,457,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,458,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,459,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,460,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,461,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,462,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,463,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,464,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,465,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,466,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,467,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,468,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,469,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,470,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,471,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,472,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,473,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,474,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,475,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,476,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,477,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,478,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,479,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,480,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,481,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,482,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,483,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,484,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,485,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,486,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,487,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,488,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,489,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,490,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,491,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,492,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,493,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,494,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,495,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,496,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,497,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,498,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,499,anthropic/claude-opus-4.8,claude,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0

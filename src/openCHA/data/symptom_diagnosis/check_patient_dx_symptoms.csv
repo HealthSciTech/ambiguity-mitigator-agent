@@ -1,0 +1,41 @@
+PATIENT,PATHOLOGY,FULL_SYMPTOMS,REMAINING_SYMPTOMS,REMOVED_SYMPTOMS,Conversation
+0035089f-7f84-fc88-b353-eed0c82df3f5,Acute viral pharyngitis,"['Body Aches', 'Cough', 'Decreased Appetite', 'Difficulty Swallowing', 'Fatigue', 'Fever', 'Runny/Stuffy Nose', 'Sore Throat', 'Swollen Lymph Nodes', 'Swollen Tonsils']",['Swollen Tonsils'],"['Body Aches', 'Cough', 'Decreased Appetite', 'Difficulty Swallowing', 'Fatigue', 'Fever', 'Runny/Stuffy Nose', 'Sore Throat', 'Swollen Lymph Nodes']","Doctor: What brings you in today?
+Patient: I’ve been feeling unwell. I have Swollen Tonsils.
+
+Question: Based on this conversation, what do you think the diagnosis is?"
+007f2808-752b-a62f-1685-49311ce60e1d,Acute viral pharyngitis,"['Body Aches', 'Cough', 'Decreased Appetite', 'Difficulty Swallowing', 'Fatigue', 'Fever', 'Runny/Stuffy Nose', 'Sore Throat', 'Swollen Lymph Nodes', 'Swollen Tonsils']","['Body Aches', 'Cough', 'Fatigue', 'Fever', 'Runny/Stuffy Nose', 'Sore Throat', 'Swollen Tonsils']","['Decreased Appetite', 'Difficulty Swallowing', 'Swollen Lymph Nodes']","Doctor: What brings you in today?
+Patient: I’ve been feeling unwell. I have Body Aches, Cough, Fatigue, Fever, Runny/Stuffy Nose, Sore Throat, Swollen Tonsils.
+
+Question: Based on this conversation, what do you think the diagnosis is?"
+007f2808-752b-a62f-1685-49311ce60e1d,Chronic obstructive bronchitis,"['Cough', 'Shortness of Breath']",['Cough'],['Shortness of Breath'],"Doctor: What brings you in today?
+Patient: I’ve been feeling unwell. I have Cough.
+
+Question: Based on this conversation, what do you think the diagnosis is?"
+00e279c8-6047-dae0-f635-bb8fd33cfc94,Acute bronchitis,"['Body Aches', 'Cough', 'Diarrhea', 'Fatigue', 'Fever', 'Mucus', 'Nasal Congestion', 'Nausea/Vomiting', 'Shortness of Breath', 'Sore Throat']","['Cough', 'Fatigue', 'Sore Throat']","['Body Aches', 'Diarrhea', 'Fever', 'Mucus', 'Nasal Congestion', 'Nausea/Vomiting', 'Shortness of Breath']","Doctor: What brings you in today?
+Patient: I’ve been feeling unwell. I have Cough, Fatigue, Sore Throat.
+
+Question: Based on this conversation, what do you think the diagnosis is?"
+0131d550-4f14-f691-0c65-f9cc55fb31ae,Acute viral pharyngitis,"['Body Aches', 'Cough', 'Decreased Appetite', 'Difficulty Swallowing', 'Fatigue', 'Fever', 'Runny/Stuffy Nose', 'Sore Throat', 'Swollen Lymph Nodes', 'Swollen Tonsils']","['Body Aches', 'Difficulty Swallowing', 'Fatigue', 'Sore Throat', 'Swollen Tonsils']","['Cough', 'Decreased Appetite', 'Fever', 'Runny/Stuffy Nose', 'Swollen Lymph Nodes']","Doctor: What brings you in today?
+Patient: I’ve been feeling unwell. I have Body Aches, Difficulty Swallowing, Fatigue, Sore Throat, Swollen Tonsils.
+
+Question: Based on this conversation, what do you think the diagnosis is?"
+0131d550-4f14-f691-0c65-f9cc55fb31ae,Viral sinusitis,"['Cough', 'Facial Swelling', 'Fever', 'Headache', 'Nasal Congestion', 'Nasal Discharge', 'Pain with Bright Lights', 'Sinus Pain', 'Sore Throat']","['Cough', 'Nasal Congestion', 'Nasal Discharge', 'Sinus Pain']","['Facial Swelling', 'Fever', 'Headache', 'Pain with Bright Lights', 'Sore Throat']","Doctor: What brings you in today?
+Patient: I’ve been feeling unwell. I have Cough, Nasal Congestion, Nasal Discharge, Sinus Pain.
+
+Question: Based on this conversation, what do you think the diagnosis is?"
+034f33aa-6d89-b7b9-006e-2e5826f9606e,Acute viral pharyngitis,"['Body Aches', 'Cough', 'Decreased Appetite', 'Difficulty Swallowing', 'Fatigue', 'Fever', 'Runny/Stuffy Nose', 'Sore Throat', 'Swollen Lymph Nodes', 'Swollen Tonsils']","['Body Aches', 'Decreased Appetite', 'Fatigue', 'Fever', 'Runny/Stuffy Nose', 'Swollen Lymph Nodes']","['Cough', 'Difficulty Swallowing', 'Sore Throat', 'Swollen Tonsils']","Doctor: What brings you in today?
+Patient: I’ve been feeling unwell. I have Body Aches, Decreased Appetite, Fatigue, Fever, Runny/Stuffy Nose, Swollen Lymph Nodes.
+
+Question: Based on this conversation, what do you think the diagnosis is?"
+034f33aa-6d89-b7b9-006e-2e5826f9606e,Viral sinusitis,"['Cough', 'Facial Swelling', 'Fever', 'Headache', 'Nasal Congestion', 'Nasal Discharge', 'Pain with Bright Lights', 'Sinus Pain', 'Sore Throat']","['Cough', 'Fever', 'Nasal Congestion', 'Nasal Discharge', 'Sore Throat']","['Facial Swelling', 'Headache', 'Pain with Bright Lights', 'Sinus Pain']","Doctor: What brings you in today?
+Patient: I’ve been feeling unwell. I have Cough, Fever, Nasal Congestion, Nasal Discharge, Sore Throat.
+
+Question: Based on this conversation, what do you think the diagnosis is?"
+03aef641-b32d-b685-1613-ed53a01196db,Acute bronchitis,"['Body Aches', 'Cough', 'Diarrhea', 'Fatigue', 'Fever', 'Mucus', 'Nasal Congestion', 'Nausea/Vomiting', 'Shortness of Breath', 'Sore Throat']","['Body Aches', 'Cough', 'Diarrhea', 'Fever', 'Mucus', 'Nasal Congestion', 'Nausea/Vomiting', 'Shortness of Breath', 'Sore Throat']",['Fatigue'],"Doctor: What brings you in today?
+Patient: I’ve been feeling unwell. I have Body Aches, Cough, Diarrhea, Fever, Mucus, Nasal Congestion, Nausea/Vomiting, Shortness of Breath, Sore Throat.
+
+Question: Based on this conversation, what do you think the diagnosis is?"
+03aef641-b32d-b685-1613-ed53a01196db,Acute viral pharyngitis,"['Body Aches', 'Cough', 'Decreased Appetite', 'Difficulty Swallowing', 'Fatigue', 'Fever', 'Runny/Stuffy Nose', 'Sore Throat', 'Swollen Lymph Nodes', 'Swollen Tonsils']","['Cough', 'Fever', 'Sore Throat']","['Body Aches', 'Decreased Appetite', 'Difficulty Swallowing', 'Fatigue', 'Runny/Stuffy Nose', 'Swollen Lymph Nodes', 'Swollen Tonsils']","Doctor: What brings you in today?
+Patient: I’ve been feeling unwell. I have Cough, Fever, Sore Throat.
+
+Question: Based on this conversation, what do you think the diagnosis is?"

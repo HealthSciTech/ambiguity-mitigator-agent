@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Licensed UMLS source files
+sources/umls/*
+!sources/umls/README.md
+
+# Generated graph, alignment, and audit artifacts
+output/*
+!output/README.md
+scripts/output/

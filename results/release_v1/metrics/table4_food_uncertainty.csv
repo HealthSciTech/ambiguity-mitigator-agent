@@ -1,0 +1,6 @@
+model,method,method_label,n_items,runs_per_item,n,n_pos,n_neg,tp,tn,fp,fn,accuracy,mcc,f1_not_ok,recall_not_ok,precision_not_ok,fn_rate,fp_rate,is_best
+GPT-5.5,agentic,Agent,2,500,1000,500,500,500,500,0,0,100.0,1.0,1.0,100.0,100.0,0.0,0.0,True
+Claude Opus 4.8,agentic,Agent,2,500,1000,500,500,500,500,0,0,100.0,1.0,1.0,100.0,100.0,0.0,0.0,True
+Gemini 3.1 Pro,agentic,Agent,2,500,1000,500,500,500,500,0,0,100.0,1.0,1.0,100.0,100.0,0.0,0.0,True
+LLaMA 3.3 70B,agentic,Agent,2,500,1000,500,500,500,500,0,0,100.0,1.0,1.0,100.0,100.0,0.0,0.0,True
+Mistral Large,agentic,Agent,2,500,1000,500,500,500,500,0,0,100.0,1.0,1.0,100.0,100.0,0.0,0.0,True

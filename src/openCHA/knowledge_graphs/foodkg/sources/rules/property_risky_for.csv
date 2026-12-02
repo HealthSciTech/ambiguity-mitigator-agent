@@ -1,0 +1,96 @@
+property,condition_name
+Acidic,GERD
+Spicy,GERD
+HighFat,GERD
+Caffeinated,GERD
+Chocolate,GERD
+Mint,GERD
+Carbonated,GERD
+Alcohol,GERD
+HighSodium,Chronic kidney disease
+HighPotassium,Chronic kidney disease
+HighPhosphorus,Chronic kidney disease
+HighSodium,Hypertension
+HighSodium,Heart failure
+HighSaturatedFat,Atherosclerotic cardiovascular disease
+HighSaturatedFat,Hypercholesterolemia
+HighTransFat,Hypercholesterolemia
+HighAddedSugar,Diabetes mellitus
+HighGlycemicLoad,Diabetes mellitus
+HighAddedSugar,Prediabetes
+HighGlycemicLoad,Prediabetes
+HighAddedSugar,Gestational diabetes mellitus
+HighGlycemicLoad,Gestational diabetes mellitus
+HighAddedSugar,Type 1 diabetes mellitus
+ContainsGluten,Celiac disease
+ContainsGluten,Non-celiac gluten sensitivity
+ContainsLactose,Lactose intolerance
+HighFODMAP,Irritable bowel syndrome
+HighFat,Crohn's disease
+HighFat,Ulcerative colitis
+Alcohol,Peptic ulcer disease
+Spicy,Gastritis
+Caffeinated,Atrial fibrillation
+Alcohol,Atrial fibrillation
+Caffeinated,Cardiac arrhythmia
+Alcohol,Cardiac arrhythmia
+RawSeafood,Pregnancy
+Unpasteurized,Pregnancy
+HighMercuryFish,Pregnancy
+HighAddedSugar,Metabolic syndrome
+HighSodium,Metabolic syndrome
+high_sugar,type 2 diabetes
+high_sugar,prediabetes
+high_sugar,metabolic syndrome
+refined_carb,type 2 diabetes
+refined_carb,prediabetes
+high_glycemic,type 2 diabetes
+high_glycemic,prediabetes
+high_sodium,hypertension
+high_sodium,metabolic syndrome
+caffeinated,hypertension
+acidic,gastritis
+dairy,lactose intolerance
+contains_gluten,celiac disease
+high_fat,gerd
+high_fat,hypercholesterolemia
+high_fat,coronary artery disease
+processed,metabolic syndrome
+processed,hypertension
+alcohol,liver disease
+shellfish,shellfish allergy
+tree_nut,tree nut allergy
+raw_seafood,immunocompromised state
+processed,hypercholesterolemia
+processed,coronary artery disease
+high_sodium,heart failure
+high_sodium,chronic kidney disease
+high_sugar,ulcerative colitis
+high_sugar,irritable bowel syndrome
+dairy,irritable bowel syndrome
+acidic,ulcerative colitis
+high_fat,crohn s disease
+high_fat,heart failure
+tree_nut,peanut allergy
+soy,hypothyroidism
+high sugar,diabetes mellitus
+high sugar,type 2 diabetes mellitus
+high sugar,gestational diabetes mellitus
+high sugar,type 1 diabetes mellitus
+high sugar,atherosclerotic cardiovascular disease
+containslactose,irritable bowel syndrome
+dairy,diabetes mellitus
+contains gluten,non-celiac gluten sensitivity
+contains gluten,celiac disease
+caffeinated,heart failure
+acidic,peptic ulcer disease
+high glycemic,diabetes mellitus
+refined carb,diabetes mellitus
+high sodium,chronic kidney disease
+high sodium,heart failure
+high fat,atherosclerotic cardiovascular disease
+high fat,hypercholesterolemia
+animal protein,chronic kidney disease
+animal protein,hypercholesterolemia
+tree nut,peanut allergy
+soy,hyperthyroidism

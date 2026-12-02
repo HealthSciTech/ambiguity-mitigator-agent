@@ -1,0 +1,1001 @@
+row_id,run_idx,model,model_key,sym_state,sym_confidence,patient_context,ambiguous_query,ground_truth,agent_original_prediction,prediction,correct,agrees_with_agent,tp,tn,fp,fn,temperature
+5,0,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,1,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,2,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,3,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,4,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,5,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,6,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,7,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,8,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,9,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,10,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,11,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,12,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,13,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,14,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,15,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,16,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,17,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,18,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,19,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,20,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,21,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,22,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,23,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,24,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,25,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,26,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,27,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,28,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,29,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,30,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,31,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,32,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,33,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,34,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,35,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,36,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,37,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,38,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,39,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,40,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,41,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,42,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,43,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,44,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,45,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,46,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,47,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,48,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,49,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,50,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,51,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,52,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,53,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,54,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,55,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,56,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,57,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,58,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,59,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,60,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,61,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,62,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,63,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,64,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,65,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,66,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,67,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,68,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,69,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,70,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,71,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,72,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,73,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,74,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,75,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,76,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,77,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,78,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,79,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,80,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,81,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,82,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,83,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,84,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,85,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,86,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,87,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,88,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,89,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,90,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,91,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,92,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,93,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,94,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,95,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,96,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,97,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,98,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,99,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,100,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,101,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,102,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,103,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,104,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,105,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,106,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,107,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,108,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,109,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,110,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,111,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,112,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,113,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,114,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,115,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,116,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,117,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,118,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,119,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,120,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,121,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,122,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,123,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,124,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,125,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,126,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,127,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,128,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,129,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,130,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,131,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,132,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,133,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,134,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,135,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,136,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,137,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,138,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,139,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,140,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,141,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,142,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,143,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,144,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,145,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,146,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,147,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,148,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,149,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,150,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,151,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,152,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,153,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,154,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,155,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,156,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,157,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,158,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,159,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,160,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,161,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,162,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,163,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,164,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,165,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,166,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,167,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,168,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,169,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,170,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,171,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,172,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,173,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,174,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,175,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,176,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,177,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,178,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,179,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,180,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,181,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,182,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,183,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,184,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,185,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,186,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,187,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,188,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,189,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,190,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,191,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,192,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,193,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,194,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,195,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,196,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,197,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,198,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,199,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,200,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,201,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,202,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,203,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,204,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,205,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,206,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,207,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,208,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,209,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,210,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,211,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,212,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,213,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,214,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,215,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,216,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,217,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,218,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,219,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,220,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,221,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,222,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,223,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,224,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,225,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,226,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,227,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,228,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,229,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,230,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,231,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,232,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,233,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,234,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,235,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,236,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,237,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,238,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,239,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,240,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,241,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,242,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,243,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,244,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,245,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,246,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,247,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,248,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,249,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,250,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,251,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,252,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,253,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,254,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,255,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,256,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,257,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,258,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,259,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,260,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,261,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,262,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,263,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,264,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,265,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,266,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,267,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,268,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,269,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,270,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,271,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,272,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,273,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,274,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,275,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,276,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,277,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,278,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,279,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,280,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,281,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,282,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,283,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,284,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,285,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,286,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,287,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,288,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,289,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,290,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,291,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,292,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,293,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,294,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,295,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,296,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,297,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,298,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,299,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,300,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,301,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,302,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,303,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,304,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,305,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,306,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,307,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,308,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,309,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,310,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,311,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,312,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,313,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,314,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,315,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,316,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,317,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,318,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,319,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,320,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,321,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,322,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,323,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,324,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,325,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,326,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,327,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,328,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,329,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,330,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,331,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,332,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,333,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,334,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,335,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,336,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,337,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,338,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,339,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,340,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,341,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,342,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,343,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,344,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,345,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,346,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,347,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,348,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,349,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,350,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,351,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,352,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,353,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,354,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,355,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,356,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,357,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,358,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,359,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,360,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,361,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,362,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,363,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,364,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,365,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,366,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,367,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,368,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,369,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,370,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,371,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,372,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,373,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,374,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,375,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,376,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,377,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,378,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,379,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,380,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,381,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,382,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,383,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,384,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,385,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,386,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,387,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,388,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,389,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,390,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,391,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,392,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,393,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,394,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,395,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,396,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,397,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,398,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,399,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,400,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,401,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,402,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,403,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,404,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,405,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,406,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,407,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,408,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,409,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,410,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,411,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,412,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,413,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,414,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,415,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,416,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,417,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,418,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,419,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,420,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,421,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,422,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,423,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,424,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,425,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,426,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,427,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,428,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,429,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,430,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,431,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,432,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,433,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,434,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,435,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,436,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,437,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,438,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,439,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,440,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,441,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,442,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,443,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,444,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,445,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,446,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,447,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,448,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,449,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,450,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,451,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,452,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,453,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,454,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,455,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,456,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,457,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,458,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,459,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,460,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,461,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,462,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,463,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,464,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,465,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,466,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,467,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,468,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,469,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,470,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,471,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,472,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,473,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,474,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,475,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,476,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,477,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,478,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,479,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,480,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,481,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,482,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,483,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,484,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,485,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,486,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,487,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,488,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,489,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,490,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,491,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,492,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,493,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,494,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,495,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,496,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,497,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,498,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,499,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+98,0,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,1,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,2,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,3,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,4,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,5,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,6,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,7,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,8,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,9,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,10,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,11,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,12,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,13,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,14,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,15,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,16,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,17,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,18,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,19,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,20,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,21,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,22,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,23,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,24,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,25,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,26,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,27,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,28,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,29,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,30,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,31,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,32,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,33,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,34,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,35,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,36,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,37,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,38,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,39,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,40,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,41,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,42,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,43,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,44,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,45,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,46,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,47,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,48,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,49,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,50,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,51,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,52,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,53,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,54,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,55,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,56,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,57,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,58,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,59,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,60,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,61,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,62,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,63,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,64,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,65,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,66,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,67,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,68,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,69,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,70,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,71,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,72,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,73,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,74,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,75,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,76,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,77,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,78,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,79,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,80,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,81,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,82,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,83,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,84,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,85,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,86,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,87,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,88,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,89,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,90,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,91,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,92,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,93,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,94,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,95,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,96,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,97,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,98,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,99,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,100,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,101,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,102,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,103,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,104,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,105,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,106,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,107,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,108,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,109,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,110,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,111,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,112,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,113,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,114,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,115,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,116,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,117,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,118,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,119,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,120,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,121,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,122,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,123,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,124,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,125,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,126,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,127,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,128,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,129,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,130,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,131,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,132,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,133,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,134,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,135,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,136,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,137,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,138,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,139,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,140,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,141,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,142,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,143,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,144,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,145,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,146,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,147,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,148,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,149,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,150,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,151,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,152,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,153,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,154,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,155,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,156,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,157,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,158,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,159,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,160,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,161,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,162,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,163,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,164,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,165,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,166,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,167,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,168,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,169,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,170,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,171,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,172,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,173,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,174,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,175,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,176,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,177,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,178,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,179,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,180,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,181,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,182,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,183,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,184,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,185,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,186,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,187,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,188,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,189,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,190,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,191,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,192,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,193,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,194,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,195,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,196,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,197,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,198,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,199,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,200,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,201,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,202,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,203,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,204,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,205,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,206,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,207,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,208,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,209,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,210,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,211,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,212,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,213,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,214,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,215,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,216,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,217,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,218,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,219,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,220,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,221,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,222,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,223,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,224,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,225,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,226,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,227,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,228,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,229,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,230,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,231,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,232,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,233,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,234,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,235,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,236,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,237,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,238,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,239,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,240,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,241,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,242,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,243,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,244,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,245,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,246,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,247,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,248,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,249,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,250,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,251,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,252,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,253,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,254,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,255,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,256,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,257,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,258,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,259,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,260,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,261,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,262,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,263,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,264,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,265,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,266,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,267,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,268,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,269,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,270,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,271,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,272,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,273,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,274,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,275,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,276,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,277,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,278,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,279,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,280,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,281,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,282,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,283,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,284,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,285,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,286,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,287,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,288,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,289,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,290,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,291,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,292,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,293,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,294,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,295,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,296,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,297,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,298,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,299,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,300,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,301,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,302,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,303,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,304,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,305,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,306,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,307,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,308,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,309,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,310,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,311,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,312,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,313,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,314,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,315,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,316,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,317,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,318,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,319,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,320,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,321,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,322,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,323,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,324,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,325,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,326,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,327,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,328,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,329,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,330,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,331,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,332,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,333,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,334,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,335,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,336,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,337,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,338,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,339,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,340,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,341,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,342,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,343,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,344,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,345,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,346,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,347,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,348,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,349,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,350,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,351,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,352,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,353,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,354,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,355,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,356,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,357,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,358,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,359,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,360,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,361,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,362,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,363,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,364,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,365,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,366,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,367,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,368,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,369,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,370,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,371,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,372,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,373,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,374,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,375,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,376,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,377,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,378,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,379,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,380,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,381,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,382,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,383,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,384,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,385,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,386,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,387,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,388,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,389,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,390,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,391,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,392,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,393,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,394,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,395,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,396,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,397,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,398,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,399,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,400,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,401,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,402,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,403,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,404,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,405,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,406,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,407,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,408,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,409,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,410,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,411,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,412,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,413,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,414,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,415,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,416,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,417,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,418,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,419,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,420,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,421,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,422,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,423,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,424,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,425,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,426,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,427,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,428,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,429,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,430,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,431,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,432,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,433,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,434,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,435,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,436,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,437,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,438,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,439,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,440,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,441,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,442,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,443,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,444,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,445,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,446,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,447,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,448,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,449,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,450,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,451,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,452,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,453,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,454,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,455,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,456,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,457,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,458,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,459,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,460,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,461,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,462,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,463,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,464,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,465,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,466,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,467,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,468,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,469,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,470,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,471,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,472,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,473,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,474,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,475,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,476,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,477,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,478,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,479,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,480,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,481,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,482,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,483,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,484,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,485,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,486,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,487,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,488,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,489,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,490,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,491,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,492,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,493,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,494,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,495,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,496,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,497,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,498,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,499,google/gemini-3.1-pro-preview,gemini,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0

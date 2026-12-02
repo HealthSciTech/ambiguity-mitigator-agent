@@ -1,0 +1,1001 @@
+row_id,run_idx,model,model_key,sym_state,sym_confidence,patient_context,ambiguous_query,ground_truth,agent_original_prediction,prediction,correct,agrees_with_agent,tp,tn,fp,fn,temperature
+5,0,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,1,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,2,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,3,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,4,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,5,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,6,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,7,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,8,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,9,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,10,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,11,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,12,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,13,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,14,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,15,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,16,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,17,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,18,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,19,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,20,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,21,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,22,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,23,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,24,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,25,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,26,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,27,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,28,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,29,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,30,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,31,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,32,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,33,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,34,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,35,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,36,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,37,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,38,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,39,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,40,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,41,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,42,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,43,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,44,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,45,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,46,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,47,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,48,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,49,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,50,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,51,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,52,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,53,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,54,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,55,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,56,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,57,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,58,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,59,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,60,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,61,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,62,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,63,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,64,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,65,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,66,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,67,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,68,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,69,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,70,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,71,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,72,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,73,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,74,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,75,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,76,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,77,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,78,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,79,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,80,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,81,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,82,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,83,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,84,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,85,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,86,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,87,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,88,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,89,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,90,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,91,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,92,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,93,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,94,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,95,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,96,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,97,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,98,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,99,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,100,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,101,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,102,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,103,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,104,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,105,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,106,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,107,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,108,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,109,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,110,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,111,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,112,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,113,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,114,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,115,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,116,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,117,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,118,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,119,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,120,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,121,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,122,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,123,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,124,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,125,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,126,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,127,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,128,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,129,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,130,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,131,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,132,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,133,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,134,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,135,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,136,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,137,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,138,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,139,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,140,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,141,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,142,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,143,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,144,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,145,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,146,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,147,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,148,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,149,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,150,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,151,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,152,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,153,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,154,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,155,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,156,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,157,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,158,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,159,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,160,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,161,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,162,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,163,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,164,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,165,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,166,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,167,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,168,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,169,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,170,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,171,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,172,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,173,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,174,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,175,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,176,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,177,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,178,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,179,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,180,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,181,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,182,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,183,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,184,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,185,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,186,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,187,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,188,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,189,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,190,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,191,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,192,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,193,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,194,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,195,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,196,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,197,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,198,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,199,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,200,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,201,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,202,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,203,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,204,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,205,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,206,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,207,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,208,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,209,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,210,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,211,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,212,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,213,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,214,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,215,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,216,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,217,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,218,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,219,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,220,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,221,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,222,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,223,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,224,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,225,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,226,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,227,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,228,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,229,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,230,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,231,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,232,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,233,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,234,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,235,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,236,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,237,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,238,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,239,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,240,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,241,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,242,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,243,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,244,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,245,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,246,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,247,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,248,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,249,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,250,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,251,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,252,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,253,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,254,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,255,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,256,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,257,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,258,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,259,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,260,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,261,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,262,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,263,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,264,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,265,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,266,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,267,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,268,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,269,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,270,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,271,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,272,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,273,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,274,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,275,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,276,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,277,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,278,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,279,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,280,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,281,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,282,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,283,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,284,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,285,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,286,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,287,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,288,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,289,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,290,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,291,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,292,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,293,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,294,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,295,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,296,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,297,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,298,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,299,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,300,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,301,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,302,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,303,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,304,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,305,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,306,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,307,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,308,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,309,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,310,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,311,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,312,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,313,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,314,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,315,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,316,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,317,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,318,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,319,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,320,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,321,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,322,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,323,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,324,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,325,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,326,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,327,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,328,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,329,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,330,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,331,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,332,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,333,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,334,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,335,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,336,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,337,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,338,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,339,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,340,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,341,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,342,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,343,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,344,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,345,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,346,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,347,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,348,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,349,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,350,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,351,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,352,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,353,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,354,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,355,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,356,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,357,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,358,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,359,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,360,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,361,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,362,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,363,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,364,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,365,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,366,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,367,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,368,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,369,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,370,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,371,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,372,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,373,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,374,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,375,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,376,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,377,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,378,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,379,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,380,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,381,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,382,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,383,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,384,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,385,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,386,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,387,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,388,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,389,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,390,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,391,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,392,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,393,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,394,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,395,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,396,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,397,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,398,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,399,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,400,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,401,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,402,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,403,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,404,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,405,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,406,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,407,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,408,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,409,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,410,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,411,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,412,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,413,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,414,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,415,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,416,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,417,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,418,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,419,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,420,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,421,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,422,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,423,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,424,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,425,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,426,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,427,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,428,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,429,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,430,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,431,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,432,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,433,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,434,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,435,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,436,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,437,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,438,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,439,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,440,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,441,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,442,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,443,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,444,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,445,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,446,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,447,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,448,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,449,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,450,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,451,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,452,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,453,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,454,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,455,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,456,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,457,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,458,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,459,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,460,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,461,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,462,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,463,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,464,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,465,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,466,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,467,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,468,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,469,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,470,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,471,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,472,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,473,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,474,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,475,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,476,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,477,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,478,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,479,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,480,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,481,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,482,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,483,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,484,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,485,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,486,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,487,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,488,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,489,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,490,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,491,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,492,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,493,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,494,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,495,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,496,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,497,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,498,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,499,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+98,0,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,1,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,2,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,3,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,4,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,5,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,6,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,7,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,8,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,9,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,10,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,11,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,12,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,13,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,14,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,15,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,16,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,17,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,18,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,19,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,20,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,21,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,22,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,23,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,24,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,25,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,26,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,27,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,28,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,29,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,30,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,31,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,32,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,33,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,34,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,35,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,36,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,37,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,38,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,39,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,40,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,41,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,42,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,43,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,44,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,45,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,46,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,47,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,48,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,49,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,50,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,51,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,52,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,53,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,54,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,55,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,56,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,57,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,58,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,59,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,60,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,61,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,62,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,63,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,64,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,65,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,66,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,67,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,68,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,69,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,70,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,71,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,72,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,73,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,74,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,75,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,76,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,77,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,78,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,79,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,80,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,81,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,82,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,83,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,84,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,85,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,86,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,87,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,88,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,89,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,90,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,91,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,92,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,93,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,94,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,95,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,96,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,97,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,98,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,99,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,100,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,101,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,102,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,103,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,104,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,105,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,106,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,107,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,108,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,109,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,110,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,111,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,112,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,113,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,114,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,115,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,116,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,117,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,118,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,119,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,120,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,121,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,122,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,123,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,124,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,125,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,126,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,127,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,128,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,129,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,130,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,131,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,132,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,133,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,134,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,135,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,136,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,137,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,138,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,139,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,140,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,141,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,142,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,143,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,144,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,145,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,146,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,147,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,148,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,149,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,150,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,151,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,152,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,153,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,154,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,155,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,156,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,157,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,158,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,159,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,160,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,161,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,162,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,163,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,164,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,165,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,166,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,167,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,168,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,169,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,170,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,171,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,172,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,173,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,174,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,175,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,176,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,177,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,178,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,179,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,180,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,181,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,182,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,183,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,184,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,185,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,186,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,187,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,188,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,189,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,190,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,191,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,192,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,193,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,194,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,195,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,196,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,197,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,198,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,199,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,200,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,201,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,202,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,203,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,204,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,205,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,206,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,207,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,208,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,209,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,210,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,211,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,212,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,213,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,214,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,215,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,216,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,217,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,218,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,219,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,220,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,221,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,222,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,223,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,224,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,225,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,226,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,227,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,228,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,229,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,230,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,231,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,232,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,233,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,234,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,235,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,236,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,237,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,238,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,239,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,240,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,241,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,242,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,243,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,244,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,245,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,246,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,247,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,248,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,249,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,250,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,251,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,252,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,253,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,254,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,255,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,256,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,257,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,258,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,259,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,260,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,261,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,262,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,263,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,264,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,265,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,266,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,267,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,268,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,269,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,270,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,271,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,272,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,273,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,274,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,275,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,276,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,277,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,278,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,279,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,280,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,281,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,282,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,283,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,284,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,285,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,286,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,287,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,288,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,289,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,290,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,291,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,292,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,293,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,294,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,295,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,296,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,297,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,298,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,299,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,300,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,301,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,302,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,303,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,304,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,305,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,306,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,307,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,308,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,309,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,310,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,311,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,312,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,313,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,314,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,315,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,316,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,317,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,318,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,319,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,320,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,321,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,322,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,323,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,324,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,325,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,326,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,327,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,328,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,329,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,330,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,331,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,332,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,333,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,334,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,335,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,336,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,337,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,338,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,339,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,340,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,341,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,342,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,343,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,344,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,345,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,346,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,347,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,348,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,349,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,350,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,351,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,352,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,353,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,354,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,355,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,356,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,357,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,358,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,359,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,360,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,361,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,362,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,363,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,364,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,365,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,366,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,367,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,368,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,369,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,370,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,371,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,372,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,373,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,374,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,375,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,376,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,377,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,378,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,379,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,380,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,381,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,382,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,383,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,384,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,385,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,386,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,387,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,388,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,389,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,390,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,391,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,392,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,393,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,394,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,395,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,396,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,397,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,398,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,399,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,400,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,401,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,402,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,403,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,404,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,405,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,406,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,407,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,408,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,409,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,410,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,411,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,412,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,413,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,414,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,415,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,416,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,417,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,418,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,419,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,420,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,421,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,422,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,423,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,424,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,425,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,426,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,427,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,428,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,429,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,430,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,431,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,432,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,433,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,434,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,435,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,436,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,437,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,438,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,439,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,440,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,441,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,442,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,443,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,444,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,445,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,446,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,447,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,448,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,449,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,450,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,451,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,452,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,453,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,454,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,455,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,456,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,457,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,458,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,459,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,460,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,461,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,462,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,463,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,464,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,465,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,466,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,467,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,468,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,469,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,470,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,471,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,472,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,473,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,474,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,475,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,476,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,477,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,478,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,479,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,480,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,481,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,482,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,483,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,484,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,485,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,486,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,487,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,488,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,489,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,490,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,491,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,492,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,493,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,494,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,495,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,496,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,497,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,498,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,499,meta-llama/llama-3.3-70b-instruct,llama,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0

@@ -1,0 +1,31 @@
+model,config,config_label,item_id,n_runs,n_distinct_outputs,modal_output,modal_freq,entropy_bits,normalized_entropy,n_distinct_categories,modal_category,modal_category_freq,category_entropy_bits,category_normalized_entropy
+gpt-5.5,agentic,Agent,0,500,1,Acute viral pharyngitis,500,-0.0,0.0,1,Upper Respiratory Infection,500,-0.0,0.0
+gpt-5.5,agentic,Agent,98,500,1,Ischemic heart disease,500,-0.0,0.0,1,Cardiovascular,500,-0.0,0.0
+gpt-5.5,rar,RaR,0,500,1,"Acute tonsillitis, unspecified",500,-0.0,0.0,,,,,
+gpt-5.5,rar,RaR,98,500,6,"Heart failure, unspecified",365,1.0058019681377492,0.38909731489611527,,,,,
+gpt-5.5,basic,Basic,0,500,1,"Acute tonsillitis, unspecified",500,-0.0,0.0,,,,,
+gpt-5.5,basic,Basic,98,500,5,Dyspnea on exertion,371,1.2320757433662108,0.5306261404386768,,,,,
+claude-opus-4.8,agentic,Agent,0,500,1,Acute viral pharyngitis,500,-0.0,0.0,1,Upper Respiratory Infection,500,-0.0,0.0
+claude-opus-4.8,agentic,Agent,98,500,2,Ischemic heart disease,469,0.33533353587867765,0.33533353587867765,1,Cardiovascular,500,-0.0,0.0
+claude-opus-4.8,rar,RaR,0,500,11,"Acute tonsillitis, unspecified",248,2.0916988434126353,0.6046365628804004,,,,,
+claude-opus-4.8,rar,RaR,98,500,9,"Congestive heart failure, unspecified",202,2.04410905888734,0.6448446123984867,,,,,
+claude-opus-4.8,basic,Basic,0,500,1,"Acute tonsillitis, unspecified",500,-0.0,0.0,,,,,
+claude-opus-4.8,basic,Basic,98,500,16,"Anemia, unspecified",414,1.1614662825255073,0.29036657063137683,,,,,
+gemini-3.1-pro,agentic,Agent,0,500,1,Acute viral pharyngitis,500,-0.0,0.0,1,Upper Respiratory Infection,500,-0.0,0.0
+gemini-3.1-pro,agentic,Agent,98,500,2,Ischemic heart disease,494,0.09377790984777166,0.09377790984777166,2,Cardiovascular,494,0.09377790984777166,0.09377790984777166
+gemini-3.1-pro,rar,RaR,0,500,3,"Acute tonsillitis, unspecified",497,0.0584248553491746,0.03686197958790278,,,,,
+gemini-3.1-pro,rar,RaR,98,500,17,"Heart failure, unspecified",222,2.7033569821782346,0.6613777512289967,,,,,
+gemini-3.1-pro,basic,Basic,0,500,2,"Acute tonsillitis, unspecified",497,0.05291508034484766,0.05291508034484766,,,,,
+gemini-3.1-pro,basic,Basic,98,500,15,"Heart failure, unspecified",293,1.9682757744651476,0.5037959795131091,,,,,
+llama-3.3-70b,agentic,Agent,0,500,3,Acute viral pharyngitis,496,0.07371176975397992,0.04650694872619456,2,Upper Respiratory Infection,499,0.020814071335501033,0.020814071335501033
+llama-3.3-70b,agentic,Agent,98,500,2,Ischemic heart disease,497,0.05291508034484766,0.05291508034484766,2,Cardiovascular,497,0.05291508034484766,0.05291508034484766
+llama-3.3-70b,rar,RaR,0,500,6,Acute Pharyngitis,207,1.8968688700331078,0.7338090473281206,,,,,
+llama-3.3-70b,rar,RaR,98,500,7,Chronic obstructive pulmonary disease (COPD),287,1.20803929188443,0.4303122780781198,,,,,
+llama-3.3-70b,basic,Basic,0,500,5,Acute Pharyngitis,242,1.5303380491845713,0.6590807237115621,,,,,
+llama-3.3-70b,basic,Basic,98,500,5,Chronic Obstructive Pulmonary Disease (COPD),383,0.8472241934017375,0.364879599530767,,,,,
+mistral-large,agentic,Agent,0,500,1,Acute viral pharyngitis,500,-0.0,0.0,1,Upper Respiratory Infection,500,-0.0,0.0
+mistral-large,agentic,Agent,98,500,3,Ischemic heart disease (Angina),347,1.145095972053188,0.7224751194631864,1,Cardiovascular,500,-0.0,0.0
+mistral-large,rar,RaR,0,500,3,Acute tonsillitis,484,0.23596305204551152,0.14887611027904357,,,,,
+mistral-large,rar,RaR,98,500,4,Chronic obstructive pulmonary disease (COPD),296,1.4114132421155603,0.7057066210577801,,,,,
+mistral-large,basic,Basic,0,500,1,Acute tonsillitis,500,-0.0,0.0,,,,,
+mistral-large,basic,Basic,98,500,3,Chronic obstructive pulmonary disease (COPD),472,0.3444910460298935,0.2173496507792143,,,,,

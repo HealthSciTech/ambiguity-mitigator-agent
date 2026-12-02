@@ -1,0 +1,11 @@
+# Explicit dataset-term → UMLS-CUI decisions.
+#
+# Use this file only when ordinary normalized-name and alias matching is
+# ambiguous. Each CUI must exist in nodes_strict.csv with the expected
+# Diagnosis or Symptom label. Keep the file frozen for held-out evaluation and
+# document the UMLS release used to verify the mappings.
+
+"anxiety": "C0860603"
+"decreased communication": "C0566003"
+"joint redness": "C0240085"
+"malignant neoplasm of breast": "C0006142"

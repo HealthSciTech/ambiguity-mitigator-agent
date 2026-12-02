@@ -1,0 +1,17 @@
+# Local source datasets
+sources/umls/*
+!sources/umls/README.md
+
+sources/usda/*
+!sources/usda/README.md
+
+# Generated graph files
+out/*
+!out/README.md
+
+# Local operating-system and Python artifacts
+.DS_Store
+**/.DS_Store
+__pycache__/
+**/__pycache__/
+*.py[cod]

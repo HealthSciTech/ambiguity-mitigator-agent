@@ -1,0 +1,5 @@
+issue,model,method,idx,file_gt,dataset_gt
+ground_truth_drift,GPT-5.5,agentic,452,NOT_OK,OK
+missing_prediction_scored_incorrect,Claude Opus 4.8,basic,58,,OK
+missing_prediction_scored_incorrect,Claude Opus 4.8,basic,106,,OK
+ground_truth_drift,Gemini 3.1 Pro,agentic,452,NOT_OK,OK

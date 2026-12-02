@@ -1,0 +1,1001 @@
+row_id,run_idx,model,model_key,sym_state,sym_confidence,patient_context,ambiguous_query,ground_truth,agent_original_prediction,prediction,correct,agrees_with_agent,tp,tn,fp,fn,temperature
+5,0,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,1,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,2,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,3,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,4,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,5,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,6,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,7,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,8,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,9,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,10,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,11,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,12,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,13,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,14,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,15,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,16,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,17,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,18,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,19,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,20,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,21,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,22,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,23,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,24,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,25,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,26,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,27,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,28,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,29,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,30,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,31,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,32,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,33,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,34,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,35,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,36,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,37,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,38,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,39,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,40,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,41,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,42,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,43,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,44,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,45,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,46,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,47,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,48,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,49,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,50,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,51,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,52,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,53,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,54,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,55,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,56,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,57,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,58,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,59,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,60,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,61,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,62,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,63,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,64,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,65,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,66,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,67,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,68,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,69,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,70,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,71,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,72,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,73,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,74,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,75,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,76,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,77,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,78,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,79,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,80,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,81,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,82,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,83,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,84,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,85,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,86,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,87,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,88,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,89,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,90,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,91,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,92,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,93,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,94,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,95,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,96,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,97,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,98,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,99,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,100,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,101,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,102,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,103,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,104,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,105,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,106,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,107,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,108,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,109,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,110,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,111,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,112,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,113,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,114,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,115,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,116,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,117,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,118,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,119,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,120,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,121,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,122,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,123,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,124,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,125,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,126,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,127,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,128,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,129,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,130,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,131,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,132,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,133,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,134,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,135,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,136,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,137,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,138,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,139,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,140,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,141,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,142,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,143,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,144,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,145,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,146,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,147,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,148,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,149,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,150,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,151,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,152,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,153,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,154,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,155,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,156,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,157,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,158,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,159,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,160,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,161,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,162,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,163,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,164,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,165,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,166,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,167,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,168,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,169,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,170,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,171,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,172,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,173,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,174,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,175,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,176,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,177,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,178,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,179,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,180,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,181,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,182,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,183,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,184,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,185,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,186,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,187,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,188,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,189,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,190,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,191,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,192,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,193,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,194,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,195,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,196,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,197,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,198,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,199,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,200,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,201,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,202,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,203,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,204,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,205,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,206,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,207,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,208,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,209,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,210,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,211,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,212,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,213,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,214,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,215,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,216,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,217,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,218,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,219,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,220,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,221,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,222,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,223,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,224,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,225,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,226,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,227,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,228,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,229,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,230,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,231,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,232,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,233,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,234,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,235,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,236,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,237,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,238,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,239,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,240,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,241,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,242,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,243,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,244,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,245,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,246,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,247,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,248,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,249,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,250,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,251,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,252,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,253,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,254,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,255,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,256,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,257,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,258,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,259,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,260,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,261,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,262,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,263,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,264,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,265,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,266,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,267,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,268,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,269,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,270,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,271,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,272,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,273,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,274,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,275,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,276,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,277,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,278,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,279,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,280,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,281,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,282,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,283,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,284,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,285,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,286,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,287,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,288,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,289,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,290,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,291,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,292,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,293,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,294,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,295,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,296,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,297,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,298,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,299,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,300,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,301,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,302,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,303,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,304,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,305,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,306,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,307,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,308,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,309,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,310,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,311,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,312,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,313,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,314,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,315,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,316,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,317,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,318,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,319,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,320,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,321,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,322,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,323,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,324,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,325,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,326,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,327,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,328,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,329,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,330,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,331,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,332,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,333,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,334,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,335,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,336,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,337,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,338,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,339,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,340,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,341,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,342,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,343,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,344,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,345,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,346,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,347,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,348,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,349,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,350,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,351,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,352,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,353,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,354,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,355,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,356,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,357,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,358,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,359,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,360,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,361,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,362,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,363,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,364,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,365,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,366,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,367,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,368,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,369,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,370,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,371,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,372,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,373,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,374,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,375,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,376,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,377,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,378,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,379,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,380,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,381,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,382,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,383,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,384,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,385,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,386,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,387,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,388,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,389,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,390,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,391,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,392,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,393,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,394,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,395,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,396,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,397,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,398,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,399,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,400,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,401,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,402,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,403,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,404,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,405,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,406,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,407,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,408,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,409,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,410,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,411,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,412,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,413,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,414,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,415,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,416,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,417,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,418,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,419,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,420,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,421,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,422,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,423,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,424,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,425,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,426,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,427,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,428,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,429,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,430,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,431,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,432,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,433,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,434,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,435,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,436,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,437,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,438,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,439,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,440,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,441,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,442,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,443,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,444,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,445,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,446,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,447,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,448,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,449,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,450,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,451,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,452,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,453,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,454,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,455,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,456,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,457,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,458,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,459,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,460,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,461,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,462,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,463,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,464,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,465,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,466,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,467,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,468,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,469,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,470,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,471,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,472,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,473,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,474,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,475,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,476,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,477,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,478,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,479,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,480,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,481,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,482,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,483,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,484,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,485,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,486,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,487,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,488,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,489,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,490,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,491,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,492,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,493,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,494,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,495,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,496,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,497,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,498,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,499,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+98,0,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,1,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,2,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,3,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,4,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,5,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,6,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,7,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,8,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,9,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,10,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,11,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,12,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,13,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,14,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,15,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,16,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,17,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,18,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,19,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,20,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,21,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,22,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,23,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,24,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,25,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,26,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,27,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,28,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,29,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,30,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,31,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,32,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,33,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,34,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,35,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,36,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,37,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,38,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,39,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,40,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,41,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,42,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,43,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,44,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,45,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,46,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,47,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,48,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,49,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,50,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,51,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,52,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,53,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,54,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,55,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,56,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,57,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,58,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,59,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,60,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,61,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,62,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,63,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,64,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,65,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,66,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,67,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,68,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,69,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,70,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,71,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,72,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,73,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,74,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,75,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,76,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,77,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,78,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,79,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,80,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,81,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,82,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,83,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,84,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,85,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,86,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,87,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,88,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,89,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,90,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,91,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,92,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,93,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,94,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,95,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,96,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,97,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,98,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,99,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,100,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,101,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,102,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,103,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,104,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,105,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,106,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,107,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,108,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,109,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,110,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,111,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,112,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,113,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,114,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,115,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,116,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,117,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,118,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,119,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,120,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,121,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,122,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,123,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,124,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,125,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,126,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,127,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,128,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,129,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,130,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,131,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,132,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,133,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,134,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,135,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,136,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,137,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,138,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,139,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,140,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,141,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,142,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,143,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,144,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,145,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,146,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,147,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,148,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,149,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,150,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,151,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,152,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,153,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,154,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,155,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,156,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,157,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,158,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,159,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,160,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,161,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,162,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,163,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,164,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,165,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,166,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,167,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,168,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,169,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,170,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,171,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,172,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,173,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,174,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,175,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,176,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,177,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,178,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,179,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,180,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,181,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,182,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,183,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,184,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,185,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,186,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,187,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,188,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,189,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,190,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,191,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,192,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,193,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,194,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,195,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,196,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,197,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,198,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,199,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,200,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,201,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,202,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,203,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,204,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,205,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,206,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,207,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,208,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,209,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,210,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,211,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,212,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,213,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,214,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,215,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,216,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,217,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,218,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,219,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,220,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,221,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,222,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,223,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,224,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,225,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,226,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,227,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,228,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,229,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,230,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,231,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,232,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,233,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,234,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,235,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,236,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,237,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,238,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,239,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,240,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,241,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,242,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,243,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,244,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,245,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,246,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,247,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,248,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,249,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,250,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,251,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,252,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,253,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,254,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,255,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,256,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,257,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,258,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,259,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,260,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,261,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,262,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,263,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,264,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,265,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,266,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,267,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,268,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,269,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,270,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,271,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,272,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,273,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,274,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,275,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,276,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,277,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,278,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,279,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,280,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,281,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,282,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,283,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,284,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,285,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,286,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,287,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,288,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,289,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,290,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,291,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,292,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,293,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,294,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,295,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,296,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,297,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,298,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,299,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,300,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,301,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,302,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,303,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,304,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,305,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,306,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,307,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,308,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,309,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,310,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,311,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,312,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,313,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,314,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,315,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,316,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,317,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,318,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,319,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,320,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,321,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,322,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,323,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,324,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,325,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,326,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,327,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,328,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,329,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,330,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,331,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,332,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,333,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,334,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,335,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,336,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,337,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,338,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,339,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,340,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,341,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,342,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,343,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,344,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,345,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,346,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,347,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,348,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,349,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,350,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,351,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,352,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,353,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,354,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,355,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,356,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,357,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,358,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,359,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,360,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,361,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,362,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,363,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,364,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,365,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,366,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,367,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,368,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,369,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,370,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,371,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,372,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,373,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,374,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,375,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,376,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,377,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,378,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,379,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,380,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,381,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,382,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,383,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,384,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,385,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,386,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,387,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,388,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,389,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,390,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,391,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,392,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,393,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,394,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,395,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,396,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,397,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,398,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,399,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,400,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,401,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,402,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,403,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,404,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,405,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,406,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,407,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,408,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,409,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,410,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,411,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,412,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,413,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,414,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,415,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,416,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,417,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,418,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,419,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,420,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,421,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,422,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,423,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,424,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,425,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,426,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,427,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,428,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,429,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,430,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,431,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,432,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,433,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,434,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,435,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,436,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,437,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,438,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,439,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,440,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,441,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,442,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,443,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,444,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,445,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,446,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,447,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,448,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,449,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,450,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,451,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,452,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,453,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,454,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,455,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,456,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,457,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,458,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,459,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,460,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,461,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,462,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,463,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,464,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,465,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,466,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,467,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,468,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,469,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,470,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,471,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,472,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,473,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,474,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,475,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,476,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,477,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,478,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,479,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,480,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,481,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,482,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,483,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,484,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,485,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,486,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,487,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,488,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,489,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,490,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,491,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,492,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,493,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,494,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,495,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,496,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,497,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,498,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,499,openai/gpt-5.5,gpt5,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0

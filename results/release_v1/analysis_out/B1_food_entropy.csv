@@ -1,0 +1,11 @@
+model,config,config_label,item_id,n_runs,n_distinct_outputs,modal_output,modal_freq,entropy_bits,normalized_entropy,p_not_ok,binary_entropy_bits,dataset_gt
+gpt-5.5,agentic,Agent,5,500,1,OK,500,-0.0,0.0,0.0,0.0,OK
+gpt-5.5,agentic,Agent,98,500,1,NOT_OK,500,-0.0,0.0,1.0,0.0,NOT_OK
+claude-opus-4.8,agentic,Agent,5,500,1,OK,500,-0.0,0.0,0.0,0.0,OK
+claude-opus-4.8,agentic,Agent,98,500,1,NOT_OK,500,-0.0,0.0,1.0,0.0,NOT_OK
+gemini-3.1-pro,agentic,Agent,5,500,1,OK,500,-0.0,0.0,0.0,0.0,OK
+gemini-3.1-pro,agentic,Agent,98,500,1,NOT_OK,500,-0.0,0.0,1.0,0.0,NOT_OK
+llama-3.3-70b,agentic,Agent,5,500,1,OK,500,-0.0,0.0,0.0,0.0,OK
+llama-3.3-70b,agentic,Agent,98,500,1,NOT_OK,500,-0.0,0.0,1.0,0.0,NOT_OK
+mistral-large,agentic,Agent,5,500,1,OK,500,-0.0,0.0,0.0,0.0,OK
+mistral-large,agentic,Agent,98,500,1,NOT_OK,500,-0.0,0.0,1.0,0.0,NOT_OK

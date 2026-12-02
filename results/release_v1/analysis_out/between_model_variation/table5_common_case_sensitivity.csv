@@ -1,0 +1,7 @@
+metric,agent_lowest_sd_full_set,agent_lowest_range_full_set,agent_mean_beats_both_full_set,agent_lowest_sd_common_set,agent_lowest_range_common_set,agent_mean_beats_both_common_set
+cat_at_1,True,True,True,True,True,True
+icd_at_1,True,True,True,True,True,True
+exact_at_1,False,False,True,False,False,True
+rec5_cat,True,True,False,True,True,True
+rec5_icd,True,True,True,True,True,True
+rec5_exact,True,True,True,True,True,True

@@ -1,0 +1,2023 @@
+diagnosis_name,icd10,category,provenance,independently_verified
+Abnormal sexual function,R37,Other,UMLS_2025AA_author_checked,false
+Abnormal weight gain,R63.5,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Abscess of Face,L02.01,Dermatological,UMLS_2025AA_author_checked,false
+Accidental opioid poisoning/overdose,T40.2X1A,Other,UMLS_2025AA_author_checked,false
+Achalasia,K22.0,Other,UMLS_2025AA_author_checked,false
+Achalasia of cardia,K22.0,Other,UMLS_2025AA_author_checked,false
+Achalasia of esophagus,K22.0,Other,UMLS_2025AA_author_checked,false
+ACHM 3,H53.51,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Acute amebic dysentery,A06.0,Other,UMLS_2025AA_author_checked,false
+Acute angle-closure glaucoma,H40.20,Other,UMLS_2025AA_author_checked,false
+"Acute angle-closure glaucoma, unspecified",H40.20,Other,UMLS_2025AA_author_checked,false
+"Acute angle-closure glaucoma, unspecified eye",H40.219,Other,UMLS_2025AA_author_checked,false
+Acute anterior uveitis,H20.00,Other,UMLS_2025AA_author_checked,false
+Acute appendicitis,K35.80,Other,UMLS_2025AA_author_checked,false
+"Acute appendicitis, unspecified",K35.80,Other,UMLS_2025AA_author_checked,false
+Acute bacterial lymphadenitis,L04.9,Other,UMLS_2025AA_author_checked,false
+Acute bacterial meningitis,G00.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Acute bacterial prostatitis (if male),N41.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Acute bacterial rhinosinusitis,J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute bacterial rhinosinusitis (acute sinusitis),J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute bacterial rhinosinusitis / acute sinusitis, unspecified",J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute bacterial rhinosinusitis with complications,J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute bacterial rhinosinusitis with facial cellulitis,J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute bacterial rhinosinusitis with periorbital cellulitis,J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute bacterial rhinosinusitis with periorbital involvement,J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute bacterial sinusitis,J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute bacterial sinusitis (acute rhinosinusitis),J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute bacterial sinusitis (rhinosinusitis),J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute bacterial sinusitis, unspecified",J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute bronchiolitis due to respiratory syncytial virus (RSV),J21.0,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Acute bronchiolitis, unspecified",J21.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+Acute bronchitis,J20.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+Acute bronchitis with asthma exacerbation,J20.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+Acute Bronchitis with Gastrointestinal Symptoms,J20.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Acute bronchitis, unspecified",J20.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+Acute bronchospasm,J98.01,Lower Respiratory,UMLS_2025AA_author_checked,false
+Acute cerebrovascular accident (stroke),I63.9,Cardiovascular,UMLS_2025AA_author_checked,false
+"Acute cerebrovascular accident (stroke), unspecified",I63.9,Cardiovascular,UMLS_2025AA_author_checked,false
+"Acute cerebrovascular accident, unspecified",I63.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Acute cerebrovascular disease,I67.89,Cardiovascular,UMLS_2025AA_author_checked,false
+Acute cerebrovascular disease (Stroke),I63.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Acute conjunctivitis,H10.33,Other,UMLS_2025AA_author_checked,false
+"Acute conjunctivitis, unspecified",H10.30,Other,UMLS_2025AA_author_checked,false
+Acute coronary syndrome,I24.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Acute coronary syndrome (ACS),I24.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Acute coronary syndrome (unstable angina or myocardial infarction),I24.9,Cardiovascular,UMLS_2025AA_author_checked,false
+"Acute coronary syndrome / acute ischemic heart disease, unspecified",I24.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Acute cough,R05.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute cystitis,N30.00,Urinary Tract,UMLS_2025AA_author_checked,false
+Acute cystitis (urinary tract infection),N30.90,Urinary Tract,UMLS_2025AA_author_checked,false
+Acute cystitis (urinary tract infection) without hematuria,N30.00,Urinary Tract,UMLS_2025AA_author_checked,false
+Acute cystitis with hematuria,N30.01,Urinary Tract,UMLS_2025AA_author_checked,false
+Acute cystitis without hematuria,N30.00,Urinary Tract,UMLS_2025AA_author_checked,false
+Acute decompensated heart failure,I50.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Acute decompensated heart failure with pulmonary edema,I50.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Acute encephalopathy,G93.40,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Acute encephalopathy, unspecified",G93.40,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Acute epiglottitis,J05.10,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute epiglottitis without obstruction,J05.10,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute ethmoidal sinusitis,J01.20,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute ethmoidal sinusitis, unspecified",J01.20,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute febrile illness, unspecified",R50.9,Other,UMLS_2025AA_author_checked,false
+Acute frontal sinusitis,J01.10,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute frontal sinusitis, unspecified",J01.10,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute gastritis,K29.00,Other,UMLS_2025AA_author_checked,false
+Acute gastritis without bleeding,K29.00,Other,UMLS_2025AA_author_checked,false
+"Acute gastritis, unspecified",K29.00,Other,UMLS_2025AA_author_checked,false
+Acute gastroenteritis,K52.9,Other,UMLS_2025AA_author_checked,false
+"Acute gastroenteritis due to viral agent, unspecified",A08.4,Other,UMLS_2025AA_author_checked,false
+Acute gastroenteritis due to viral infection,A08.4,Other,UMLS_2025AA_author_checked,false
+Acute gastroenteritis with dehydration,K52.9,Other,UMLS_2025AA_author_checked,false
+"Acute gastroenteritis, unspecified",K52.9,Other,UMLS_2025AA_author_checked,false
+"Acute gastroenteritis, unspecified (viral)",A09,Other,UMLS_2025AA_author_checked,false
+"Acute gastroenteritis, viral",A08.4,Other,UMLS_2025AA_author_checked,false
+"Acute gout, unspecified site",M10.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+Acute HIV infection,B20,Other,UMLS_2025AA_author_checked,false
+Acute HIV infection (primary HIV),B20,Other,UMLS_2025AA_author_checked,false
+Acute HIV infection / HIV disease,B20,Other,UMLS_2025AA_author_checked,false
+Acute HIV infection syndrome,B20,Other,UMLS_2025AA_author_checked,false
+Acute human immunodeficiency virus infection syndrome,B20,Other,UMLS_2025AA_author_checked,false
+Acute hypercapnic respiratory failure,J96.02,Lower Respiratory,UMLS_2025AA_author_checked,false
+Acute infectious gastroenteritis,A09,Other,UMLS_2025AA_author_checked,false
+"Acute infectious gastroenteritis and colitis, unspecified",A09,Other,UMLS_2025AA_author_checked,false
+"Acute infectious gastroenteritis, unspecified",A09,Other,UMLS_2025AA_author_checked,false
+Acute infectious gastroenteritis/colitis,A09,Other,UMLS_2025AA_author_checked,false
+Acute infectious mononucleosis,B27.90,Other,UMLS_2025AA_author_checked,false
+Acute infective cystitis,N30.00,Urinary Tract,UMLS_2025AA_author_checked,false
+Acute intermittent porphyria,E80.21,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Acute interstitial nephritis,N10,Urinary Tract,UMLS_2025AA_author_checked,false
+Acute intoxication due to alcohol,F10.129,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Acute intracranial process,G93.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Acute iridocyclitis,H20.00,Other,UMLS_2025AA_author_checked,false
+Acute iridocyclitis (Anterior uveitis),H20.00,Other,UMLS_2025AA_author_checked,false
+"Acute iridocyclitis (anterior uveitis), unspecified eye",H20.00,Other,UMLS_2025AA_author_checked,false
+"Acute iridocyclitis / anterior uveitis, unspecified",H20.00,Other,UMLS_2025AA_author_checked,false
+"Acute iridocyclitis, unspecified",H20.00,Other,UMLS_2025AA_author_checked,false
+"Acute iridocyclitis, unspecified eye",H20.00,Other,UMLS_2025AA_author_checked,false
+"Acute ischemic heart disease, unspecified",I24.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Acute ischemic stroke,I63.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Acute ischemic stroke (cerebrovascular accident),I63.9,Cardiovascular,UMLS_2025AA_author_checked,false
+"Acute ischemic stroke, unspecified",I63.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Acute kidney injury, unspecified",N17.9,Urinary Tract,UMLS_2025AA_author_checked,false
+Acute laryngitis,J04.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute laryngitis and tracheitis,J04.2,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute laryngopharyngitis,J06.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute Lower Respiratory Infection,J22,Lower Respiratory,UMLS_2025AA_author_checked,false
+Acute lymphadenitis,L04.9,Other,UMLS_2025AA_author_checked,false
+"Acute lymphadenitis, unspecified",L04.9,Other,UMLS_2025AA_author_checked,false
+Acute maxillary sinusitis,J01.00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute maxillary sinusitis, unspecified",J01.00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute metabolic encephalopathy,G93.41,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Acute myocardial infarction,I21.9,Cardiovascular,UMLS_2025AA_author_checked,false
+"Acute myocardial infarction, unspecified",I21.9,Cardiovascular,UMLS_2025AA_author_checked,false
+"Acute myocarditis, unspecified",I40.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Acute nasopharyngitis,J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute nasopharyngitis (allergic rhinitis),J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute nasopharyngitis (common cold),J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute nasopharyngitis (rhinitis),J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute nasopharyngitis (vasomotor/non-allergic rhinitis),J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute nasopharyngitis (viral),J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute nasopharyngitis / common cold,J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute nasopharyngitis [common cold],J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute nasopharyngitis common cold,J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute nasopharyngitis with periorbital cellulitis,J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute nasopharyngitis, common cold",J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute nasopharyngitis/common cold,J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute nephritic syndrome (glomerulonephritis),N00.9,Urinary Tract,UMLS_2025AA_author_checked,false
+"Acute non-recurrent sinusitis, unspecified",J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute on chronic systolic (congestive) heart failure,I50.23,Cardiovascular,UMLS_2025AA_author_checked,false
+Acute on chronic systolic heart failure,I50.23,Cardiovascular,UMLS_2025AA_author_checked,false
+Acute pansinusitis,J01.40,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute pansinusitis, unspecified",J01.40,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute pelvic inflammatory disease,N73.0,Other,UMLS_2025AA_author_checked,false
+"Acute pelvic inflammatory disease, unspecified",N73.0,Other,UMLS_2025AA_author_checked,false
+Acute pharyngitis,J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute pharyngitis (sore throat),J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute pharyngitis (sore throat), unspecified",J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute pharyngitis (streptococcal),J02.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute pharyngitis (viral or bacterial),J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute pharyngitis (viral upper respiratory infection),J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute pharyngitis (viral),J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute pharyngitis (viral), unspecified",J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute pharyngitis due to other specified organisms,J02.8,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute pharyngitis due to other specified organisms (Viral pharyngitis),J02.8,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute pharyngitis due to Streptococcus,J02.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute pharyngitis due to Streptococcus (strep throat),J02.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute pharyngitis due to Streptococcus, unspecified",J02.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute pharyngitis, unspecified",J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute pharyngitis, unspecified (likely viral pharyngitis)",J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute pharyngitis, unspecified (sore throat)",J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute pharyngitis, unspecified (viral pharyngitis)",J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute pharyngitis, unspecified (viral sore throat)",J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute pharyngitis, unspecified (viral)",J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute pharyngitis/tonsillitis,J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute prostatitis,N41.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Acute pulmonary edema,J81.0,Lower Respiratory,UMLS_2025AA_author_checked,false
+Acute pyelonephritis,N10,Urinary Tract,UMLS_2025AA_author_checked,false
+Acute respiratory distress,R06.00,Lower Respiratory,UMLS_2025AA_author_checked,false
+Acute respiratory distress syndrome,J80,Lower Respiratory,UMLS_2025AA_author_checked,false
+Acute respiratory distress syndrome (ARDS),J80,Lower Respiratory,UMLS_2025AA_author_checked,false
+Acute respiratory failure,J96.00,Lower Respiratory,UMLS_2025AA_author_checked,false
+Acute respiratory failure with hypercapnia,J96.02,Lower Respiratory,UMLS_2025AA_author_checked,false
+Acute respiratory failure with hypoxia,J96.01,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Acute respiratory failure, unspecified whether with hypoxia or hypercapnia",J96.00,Lower Respiratory,UMLS_2025AA_author_checked,false
+Acute Respiratory Infection,J22,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Acute respiratory infection, unspecified",J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute rheumatic fever,I00,Cardiovascular,UMLS_2025AA_author_checked,false
+Acute rheumatic fever with arthritis,I00,Cardiovascular,UMLS_2025AA_author_checked,false
+"Acute rheumatic fever, unspecified",I00,Cardiovascular,UMLS_2025AA_author_checked,false
+Acute rhinitis,J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute rhinitis (allergic or viral),J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute rhinitis (allergic rhinitis),J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute rhinitis (allergic),J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute rhinitis (allergic/nonallergic),J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute rhinitis (common cold),J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute rhinitis (common cold/upper respiratory infection),J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute rhinitis (nasopharyngitis),J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute rhinitis (viral),J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute rhinitis/nasopharyngitis,J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute rhinosinusitis,J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute rhinosinusitis (acute bacterial sinusitis),J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute rhinosinusitis (acute upper respiratory infection),J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute rhinosinusitis (bacterial),J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute rhinosinusitis (maxillary),J01.00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute rhinosinusitis (viral upper respiratory infection),J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute rhinosinusitis (viral),J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute rhinosinusitis with complications,J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute rhinosinusitis with periorbital cellulitis,J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute rhinosinusitis, bacterial",J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute rhinosinusitis, unspecified",J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute sialadenitis,K11.20,Dental,UMLS_2025AA_author_checked,false
+Acute sialadenitis (salivary gland infection),K11.20,Other,UMLS_2025AA_author_checked,false
+Acute sialadenitis (salivary gland inflammation),K11.20,Dental,UMLS_2025AA_author_checked,false
+Acute sialoadenitis,K11.20,Dental,UMLS_2025AA_author_checked,false
+Acute sialoadenitis / parotitis,K11.20,Dental,UMLS_2025AA_author_checked,false
+Acute Sinusitis,J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute sinusitis (acute rhinosinusitis),J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute sinusitis (acute rhinosinusitis), unspecified",J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute sinusitis (rhinosinusitis),J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute sinusitis (rhinosinusitis), unspecified",J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute sinusitis with facial swelling,J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute sinusitis with pharyngitis,J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute sinusitis, unspecified",J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute sphenoid sinusitis,J01.30,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute sphenoidal sinusitis,J01.30,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute streptococcal pharyngitis,J02.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute streptococcal pharyngitis (strep throat),J02.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute streptococcal tonsillitis,J03.00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute streptococcal tonsillitis, unspecified",J03.00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute Tonsillitis,J03.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute tonsillitis due to other specified organisms,J03.80,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute tonsillitis, unspecified",J03.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute tonsillitis, unspecified (likely viral)",J03.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute tonsillitis, unspecified, uncomplicated",J03.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute upper respiratory infection,J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute upper respiratory infection (common cold),J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute upper respiratory infection (common cold), unspecified",J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute upper respiratory infection (viral rhinosinusitis),J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute upper respiratory infection (viral syndrome),J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute upper respiratory infection (viral URI/common cold),J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute upper respiratory infection (viral),J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute upper respiratory infection (viral), unspecified",J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute upper respiratory infection (viral, unspecified)",J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute upper respiratory infection, unspecified",J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute upper respiratory infection, unspecified (common cold)",J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute upper respiratory infection, unspecified (common cold/viral URI)",J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute upper respiratory infection, unspecified (viral URI)",J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute upper respiratory infection, unspecified (viral URI/common cold)",J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute upper respiratory infection, unspecified (viral)",J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute urinary retention,R33.8,Urinary Tract,UMLS_2025AA_author_checked,false
+Acute viral conjunctivitis,B30.9,Other,UMLS_2025AA_author_checked,false
+Acute viral gastroenteritis,A08.4,Other,UMLS_2025AA_author_checked,false
+Acute Viral Hepatitis,B17.9,Other,UMLS_2025AA_author_checked,false
+"Acute viral hepatitis, unspecified",B17.9,Other,UMLS_2025AA_author_checked,false
+"Acute viral illness, unspecified",B34.9,Other,UMLS_2025AA_author_checked,false
+"Acute viral infection, unspecified",B34.9,Other,UMLS_2025AA_author_checked,false
+"Acute viral infection, unspecified (e.g., COVID-19)",B34.9,Other,UMLS_2025AA_author_checked,false
+Acute viral laryngotracheitis,J04.2,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral lymphadenitis,I88.9,Haematological,UMLS_2025AA_author_checked,false
+Acute viral meningitis,A87.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Acute viral nasopharyngitis,J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral nasopharyngitis (rhinitis),J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral pharyngitis,J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral pharyngitis (common cold),J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral pharyngitis (common cold/upper respiratory infection),J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral pharyngitis (common cold/URI),J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute viral pharyngitis (e.g., common cold, adenovirus)",J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute viral pharyngitis (e.g., infectious mononucleosis)",J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral pharyngitis (other specified),J02.8,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral pharyngitis (upper respiratory infection / common cold),J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral pharyngitis (upper respiratory infection),J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral pharyngitis (viral upper respiratory infection),J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute viral pharyngitis, unspecified",J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral pharyngitis/tonsillitis,J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral pharyngitis/tonsillitis (common upper respiratory infection),J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral pharyngitis/tonsillitis (upper respiratory infection),J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral respiratory infection (viral syndrome),J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral rhinitis,J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral rhinitis (common cold),J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral rhinitis (viral pharyngitis/sinusitis),J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral rhinopharyngitis,J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral rhinopharyngitis (common cold),J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral rhinosinusitis,J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral rhinosinusitis (common cold),J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral sinusitis,J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral sinusitis (upper respiratory infection),J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral syndrome,B34.9,Other,UMLS_2025AA_author_checked,false
+Acute viral tonsillitis,J03.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral upper respiratory infection,J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral upper respiratory infection (common cold / acute nasopharyngitis),J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral upper respiratory infection (common cold or influenza-like illness),J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral upper respiratory infection (common cold),J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral upper respiratory infection (viral syndrome),J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral upper respiratory infection / acute nasopharyngitis,J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Acute viral upper respiratory infection / common cold,J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Acute viral upper respiratory infection, unspecified",J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Adenoviral Infection,B34.0,Other,UMLS_2025AA_author_checked,false
+Adenoviral Pharyngoconjunctival Fever,B30.2,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Adenoviral Pneumonia,J12.0,Lower Respiratory,UMLS_2025AA_author_checked,false
+Adenovirus infection,B34.0,Other,UMLS_2025AA_author_checked,false
+"Adenovirus infection, unspecified",B34.0,Other,UMLS_2025AA_author_checked,false
+"Adenovirus infection, unspecified site",B34.0,Other,UMLS_2025AA_author_checked,false
+Adenovirus/enterovirus infection (acute viral syndrome),B34.9,Other,UMLS_2025AA_author_checked,false
+Adjustment Disorder with Depressed Mood,F43.21,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Adrenal insufficiency, unspecified",E27.40,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Adrenocortical insufficiency, unspecified",E27.40,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Adult-onset Still's disease,M06.1,Musculoskeletal,UMLS_2025AA_author_checked,false
+Adverse effect of antidepressant (SSRI/SNRI) medication,T43.205A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Adverse effect of antidepressants (SSRI/SNRI side effects),T43.205A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Adverse effect of CNS depressant medication,T42.7X5A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Adverse effect of diuretics, initial encounter",T50.2X5A,Other,UMLS_2025AA_author_checked,false
+Adverse effect of medication (drug-induced),T50.905A,Other,UMLS_2025AA_author_checked,false
+"Adverse effect of medication (e.g., SSRI), unspecified",T50.905A,Other,UMLS_2025AA_author_checked,false
+"Adverse effect of medication (e.g., SSRI/opioid)",T50.905A,Other,UMLS_2025AA_author_checked,false
+"Adverse effect of medication, initial encounter",T88.7XXA,Other,UMLS_2025AA_author_checked,false
+Adverse effect of opioid analgesic (drug side effect),T40.2X5A,Other,UMLS_2025AA_author_checked,false
+Adverse effect of sedative/hypnotic medication,T42.71XA,Other,UMLS_2025AA_author_checked,false
+Adverse effect of selective serotonin reuptake inhibitor,T43.225A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Adverse effect of selective serotonin reuptake inhibitor (SSRI),T43.225A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Adverse effect of selective serotonin reuptake inhibitors (SSRIs),T43.225A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Adverse effect of selective serotonin reuptake inhibitors, initial encounter",T43.221A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Adverse effect of serotonin-norepinephrine reuptake inhibitors (SNRIs),T43.215A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Age-related cognitive decline,R41.81,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Alcohol dependence,F10.20,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Alcohol intoxication,F10.129,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Alcohol intoxication with delirium,F10.921,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Alcohol intoxication, unspecified",F10.129,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Alcohol poisoning (toxic effect of alcohol),T51.0X1A,Other,UMLS_2025AA_author_checked,false
+"Alcohol use, unspecified with intoxication, uncomplicated",F10.129,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Alcohol use, unspecified with intoxication, unspecified",F10.929,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Alcohol Withdrawal,F10.239,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Allergic angioedema,T78.3XXA,Other,UMLS_2025AA_author_checked,false
+Allergic angioedema with urticaria,T78.3XXA,Dermatological,UMLS_2025AA_author_checked,false
+allergic contact dermatitis,L23.9,Dermatological,UMLS_2025AA_author_checked,false
+Allergic contact dermatitis due to drugs in contact with the skin,L23.3,Dermatological,UMLS_2025AA_author_checked,false
+Allergic contact dermatitis of face,L23.9,Dermatological,UMLS_2025AA_author_checked,false
+"Allergic contact dermatitis, unspecified cause",L23.9,Dermatological,UMLS_2025AA_author_checked,false
+Allergic reaction,T78.40XA,Other,UMLS_2025AA_author_checked,false
+"Allergic reaction (allergy, unspecified)",T78.40XA,Other,UMLS_2025AA_author_checked,false
+Allergic reaction (angioedema),T78.3XXA,Other,UMLS_2025AA_author_checked,false
+"Allergic reaction (e.g., angioedema or urticaria)",T78.40XA,Other,UMLS_2025AA_author_checked,false
+"Allergic reaction (e.g., angioedema)",T78.40XA,Other,UMLS_2025AA_author_checked,false
+Allergic reaction / Angioedema,T78.3XXA,Other,UMLS_2025AA_author_checked,false
+Allergic reaction with angioedema,T78.3XXA,Other,UMLS_2025AA_author_checked,false
+"Allergic reaction, unspecified",T78.40XA,Other,UMLS_2025AA_author_checked,false
+Allergic rhinitis,J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Allergic rhinitis caused by pollen,J30.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Allergic rhinitis due to pollen,J30.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Allergic rhinitis with acute sinusitis,J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Allergic rhinitis with angioedema,J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Allergic rhinitis with facial angioedema,J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Allergic rhinitis with facial edema,J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Allergic rhinitis with facial swelling,J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Allergic rhinitis with other symptoms,J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Allergic rhinitis with pharyngeal irritation,J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Allergic rhinitis with pharyngitis,J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Allergic rhinitis with postnasal drip,J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Allergic Rhinitis with Reactive Lymphadenopathy,J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Allergic rhinitis with secondary infection,J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Allergic rhinitis with sinus involvement,J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Allergic rhinitis with sinusitis,J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Allergic rhinitis, unspecified",J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Allergic rhinitis/postnasal drip,J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Allergic urticaria,L50.0,Dermatological,UMLS_2025AA_author_checked,false
+"Allergy, unspecified",T78.40XA,Other,UMLS_2025AA_author_checked,false
+"Allergy, unspecified, initial encounter",T78.40XA,Other,UMLS_2025AA_author_checked,false
+Altered Mental Status,R41.82,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Altered mental status, unspecified",R41.82,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Alzheimer disease, unspecified",G30.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Alzheimer's disease,G30.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Alzheimer's disease (dementia),G30.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Alzheimer's disease / dementia,G30.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Alzheimer's disease, unspecified",G30.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Amebiasis,A06.9,Other,UMLS_2025AA_author_checked,false
+Amebiasis (amebic dysentery),A06.0,Other,UMLS_2025AA_author_checked,false
+Amebiasis (Entamoeba histolytica infection),A06.9,Other,UMLS_2025AA_author_checked,false
+"Anaphylactic reaction, unspecified",T78.2XXA,Other,UMLS_2025AA_author_checked,false
+Anaphylaxis,T78.2XXA,Other,UMLS_2025AA_author_checked,false
+Anaphylaxis (if systemic symptoms present),T78.2XXA,Other,UMLS_2025AA_author_checked,false
+"Anaphylaxis or severe allergic reaction (e.g., food allergy)",T78.2XXA,Other,UMLS_2025AA_author_checked,false
+Androgen Deficiency (Male Hypogonadism),E29.1,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Anemia,D64.9,Haematological,UMLS_2025AA_author_checked,false
+Anemia (not listed but plausible),D64.9,Haematological,UMLS_2025AA_author_checked,false
+Anemia (not listed),D64.9,Haematological,UMLS_2025AA_author_checked,false
+Anemia of chronic disease,D63.8,Haematological,UMLS_2025AA_author_checked,false
+"Anemia, unspecified",D64.9,Haematological,UMLS_2025AA_author_checked,false
+Angina pectoris,I20.9,Cardiovascular,UMLS_2025AA_author_checked,false
+"Angina pectoris, unspecified",I20.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Angioedema,T78.3XXA,Dermatological,UMLS_2025AA_author_checked,false
+Angioedema (allergic reaction),T78.3XXA,Dermatological,UMLS_2025AA_author_checked,false
+Angioedema (allergic/idiopathic),T78.3XXA,Dermatological,UMLS_2025AA_author_checked,false
+"Angioedema, initial encounter",T78.3XXA,Dermatological,UMLS_2025AA_author_checked,false
+"Angioedema, unspecified",T78.3XXA,Dermatological,UMLS_2025AA_author_checked,false
+Angioneurotic edema,T78.3XXA,Dermatological,UMLS_2025AA_author_checked,false
+Angioneurotic edema (angioedema),T78.3XXA,Dermatological,UMLS_2025AA_author_checked,false
+"Angioneurotic edema, initial encounter",T78.3XXA,Dermatological,UMLS_2025AA_author_checked,false
+Anorexia (decreased appetite),R63.0,Other,UMLS_2025AA_author_checked,false
+Anorexia (loss of appetite),R63.0,Other,UMLS_2025AA_author_checked,false
+"Anorexia (loss of appetite), unspecified",R63.0,Other,UMLS_2025AA_author_checked,false
+"Anorexia (loss of appetite, symptom)",R63.0,Other,UMLS_2025AA_author_checked,false
+Anorexia Nervosa,F50.00,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Anorexia nervosa, unspecified",F50.00,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Anterior uveitis (iritis),H20.00,Other,UMLS_2025AA_author_checked,false
+"Anterior uveitis (iritis), unspecified",H20.9,Other,UMLS_2025AA_author_checked,false
+"Anterior uveitis (iritis), unspecified eye",H20.9,Other,UMLS_2025AA_author_checked,false
+Antidepressant discontinuation syndrome,T43.205A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Anxiety,F41.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Anxiety Disorder,F41.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Anxiety disorder, unspecified",F41.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Anxiety or panic disorder,F41.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Anxiety/panic attack,F41.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Anxiety/panic disorder,F41.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Aortic dissection,I71.00,Cardiovascular,UMLS_2025AA_author_checked,false
+Aphasia,R47.01,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Aphasia following cerebral infarction,I69.320,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Aphasia following cerebral infarction (stroke),I69.320,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Aphasia, unspecified",R47.01,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Appendicitis,K37,Other,UMLS_2025AA_author_checked,false
+Arrhythmogenic Right Ventricular Cardiomyopathy 11,I42.8,Cardiovascular,UMLS_2025AA_author_checked,false
+Arrhythmogenic Right Ventricular Cardiomyopathy 5,I42.8,Cardiovascular,UMLS_2025AA_author_checked,false
+Arteritis,I77.6,Cardiovascular,UMLS_2025AA_author_checked,false
+"Arteritis, Familial Granulomatous, with Juvenile Polyarthritis",M30.8,Cardiovascular,UMLS_2025AA_author_checked,false
+Arthritis due to Lyme disease,A69.23,Musculoskeletal,UMLS_2025AA_author_checked,false
+"Arthritis, unspecified",M19.90,Musculoskeletal,UMLS_2025AA_author_checked,false
+Asperger's syndrome,F84.5,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Asthma,J45.909,Lower Respiratory,UMLS_2025AA_author_checked,false
+Asthma (exacerbation),J45.901,Lower Respiratory,UMLS_2025AA_author_checked,false
+Asthma Exacerbation,J45.901,Lower Respiratory,UMLS_2025AA_author_checked,false
+Asthma exacerbation (not listed),J45.901,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Asthma exacerbation, unspecified severity",J45.901,Lower Respiratory,UMLS_2025AA_author_checked,false
+Asthma with acute exacerbation,J45.901,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Asthma with acute exacerbation, unspecified",J45.901,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Asthma with acute exacerbation, unspecified asthma severity",J45.901,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Asthma with acute exacerbation, unspecified severity",J45.901,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Asthma, uncomplicated",J45.909,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Asthma, uncomplicated, unspecified",J45.909,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Asthma, unspecified",J45.909,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Asthma, unspecified type",J45.909,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Asthma, unspecified type, uncomplicated",J45.909,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Asthma, unspecified with acute exacerbation",J45.901,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Asthma, unspecified, uncomplicated",J45.909,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Asthma, unspecified, with (acute) exacerbation",J45.901,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Asthma, unspecified, with acute exacerbation",J45.901,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Asthma, unspecified, with exacerbation",J45.901,Lower Respiratory,UMLS_2025AA_author_checked,false
+Asthma/COPD exacerbation,J44.1,Lower Respiratory,UMLS_2025AA_author_checked,false
+Atelectasis,J98.11,Lower Respiratory,UMLS_2025AA_author_checked,false
+Atherosclerotic heart disease of native coronary artery,I25.10,Cardiovascular,UMLS_2025AA_author_checked,false
+Atherosclerotic heart disease of native coronary artery with unspecified angina pectoris,I25.119,Cardiovascular,UMLS_2025AA_author_checked,false
+Atherosclerotic heart disease of native coronary artery without angina pectoris,I25.10,Cardiovascular,UMLS_2025AA_author_checked,false
+Atopic dermatitis,L20.9,Dermatological,UMLS_2025AA_author_checked,false
+Atopic Dermatitis (Eczema),L20.9,Dermatological,UMLS_2025AA_author_checked,false
+"Atopic dermatitis, unspecified",L20.9,Dermatological,UMLS_2025AA_author_checked,false
+Attention and concentration deficit,R41.840,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Attention Deficit Hyperactivity Disorder,F90.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Attention Deficit Hyperactivity Disorder (ADHD),F90.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Attention deficit hyperactivity disorder, predominantly inattentive type",F90.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Attention-Deficit Hyperactivity Disorder,F90.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Attention-deficit hyperactivity disorder, predominantly inattentive type",F90.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Attention-deficit hyperactivity disorder, unspecified type",F90.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Attention-Deficit/Hyperactivity Disorder,F90.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Attention-Deficit/Hyperactivity Disorder (ADHD),F90.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Attention-Deficit/Hyperactivity Disorder (ADHD), predominantly inattentive type",F90.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Attention-Deficit/Hyperactivity Disorder, Combined Type",F90.2,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Attention-Deficit/Hyperactivity Disorder, predominantly inattentive type",F90.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Attention-deficit/hyperactivity disorder, unspecified type",F90.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Atypical pneumonia (Mycoplasma),J15.7,Lower Respiratory,UMLS_2025AA_author_checked,false
+Autism Spectrum Disorder,F84.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Autism Spectrum Disorder (ASD),F84.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Autistic disorder,F84.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Autistic disorder (autism spectrum disorder),F84.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Autoimmune Encephalitis,G04.81,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Autonomic dysreflexia,G90.4,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Autosomal dominant hereditary hemochromatosis (disorder),E83.110,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Autosomal Dominant Pachydermoperiostoses,Q78.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+Autosomal dominant spastic paraplegia type 12,G11.4,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Autosomal dominant spastic paraplegia type 41,G11.4,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Autosomal recessive spastic ataxia with leukoencephalopathy,G11.1,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Avoidant personality disorder,F60.6,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+B-cell expansion with nuclear factor kappa light chain enhancer of activated B cells and T-cell anergy disease (disorder),D81.9,Haematological,UMLS_2025AA_author_checked,false
+Bacterial colitis,A04.9,Other,UMLS_2025AA_author_checked,false
+"Bacterial colitis, unspecified",A04.9,Other,UMLS_2025AA_author_checked,false
+"Bacterial enteritis (e.g., infectious gastroenteritis)",A04.9,Other,UMLS_2025AA_author_checked,false
+"Bacterial enteritis (e.g., Salmonella/Campylobacter)",A04.9,Other,UMLS_2025AA_author_checked,false
+"Bacterial enteritis, unspecified",A04.9,Other,UMLS_2025AA_author_checked,false
+Bacterial food poisoning (foodborne intoxication),A05.9,Other,UMLS_2025AA_author_checked,false
+"Bacterial food poisoning, unspecified",A05.9,Other,UMLS_2025AA_author_checked,false
+"Bacterial foodborne infection (e.g., Salmonella, Campylobacter)",A05.9,Other,UMLS_2025AA_author_checked,false
+"Bacterial foodborne intoxication, unspecified",A05.9,Other,UMLS_2025AA_author_checked,false
+Bacterial gastroenteritis,A04.9,Other,UMLS_2025AA_author_checked,false
+Bacterial gastroenteritis (dysentery),A09,Other,UMLS_2025AA_author_checked,false
+"Bacterial gastroenteritis (e.g., Salmonella or Campylobacter)",A04.9,Other,UMLS_2025AA_author_checked,false
+"Bacterial gastroenteritis (e.g., Salmonella, Campylobacter)",A04.9,Other,UMLS_2025AA_author_checked,false
+"Bacterial gastroenteritis (e.g., Shigella, Campylobacter)",A04.9,Other,UMLS_2025AA_author_checked,false
+Bacterial gastroenteritis (foodborne),A05.9,Other,UMLS_2025AA_author_checked,false
+Bacterial gastroenteritis (infectious),A04.9,Other,UMLS_2025AA_author_checked,false
+"Bacterial gastroenteritis, unspecified",A04.9,Other,UMLS_2025AA_author_checked,false
+Bacterial infection NOS,A49.9,Other,UMLS_2025AA_author_checked,false
+"Bacterial infection, unspecified",A49.9,Other,UMLS_2025AA_author_checked,false
+"Bacterial intestinal infection, unspecified",A04.9,Other,UMLS_2025AA_author_checked,false
+Bacterial lymphadenitis (acute),L04.9,Other,UMLS_2025AA_author_checked,false
+Bacterial meningitis,G00.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Bacterial meningitis, unspecified",G00.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Bacterial Pharyngitis,J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Bacterial pharyngitis (e.g., strep throat)",J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Bacterial Pneumonia,J15.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Bacterial pneumonia, unspecified organism",J15.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+Bacterial Sinusitis,J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Bacterial sinusitis with complications (e.g., preseptal cellulitis)",J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Bacterial sinusitis, unspecified",J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Benign Familial Polycythemia,D75.0,Haematological,UMLS_2025AA_author_checked,false
+Benign prostatic hyperplasia,N40.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Benign prostatic hyperplasia (BPH) with lower urinary tract symptoms,N40.1,Urinary Tract,UMLS_2025AA_author_checked,false
+Benign prostatic hyperplasia with lower urinary tract symptoms,N40.1,Urinary Tract,UMLS_2025AA_author_checked,false
+Benign prostatic hyperplasia without lower urinary tract symptoms,N40.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Benzodiazepine intoxication,F13.929,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Benzodiazepine intoxication/overdose,T42.4X1A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Benzodiazepine or sedative-hypnotic overdose,T42.4X1A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Benzodiazepine poisoning or overdose, accidental",T42.4X1A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Benzodiazepine Withdrawal,F13.239,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Benzodiazepine/sedative poisoning,T42.4X1A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Biliary calculus,K80.20,Other,UMLS_2025AA_author_checked,false
+Bipolar Disorder,F31.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Bipolar Disorder, Current Episode Depressed",F31.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Bipolar disorder, current episode manic",F31.10,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Bipolar disorder, current episode manic without psychotic features, unspecified",F31.10,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Bipolar disorder, unspecified",F31.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Bladder Calculi,N21.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Bladder calculus,N21.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Bladder Cancer,C67.9,Other,UMLS_2025AA_author_checked,false
+Bladder pain syndrome / overactive bladder,N32.81,Urinary Tract,UMLS_2025AA_author_checked,false
+Bleeding from anus,K62.5,Other,UMLS_2025AA_author_checked,false
+Borderline Personality Disorder,F60.3,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Botulism,A05.1,Other,UMLS_2025AA_author_checked,false
+Bowel obstruction,K56.60,Other,UMLS_2025AA_author_checked,false
+Brain Injury,S06.9X9A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Bronchiectasis,J47.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+Bronchitis,J40,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Bronchitis, acute",J20.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+Calculus in bladder,N21.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Calculus of bladder,N21.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Calculus of kidney,N20.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Calculus of kidney (nephrolithiasis),N20.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Calculus of ureter,N20.1,Urinary Tract,UMLS_2025AA_author_checked,false
+Calculus of ureter (ureterolithiasis),N20.1,Urinary Tract,UMLS_2025AA_author_checked,false
+Calculus of urinary bladder,N21.0,Urinary Tract,UMLS_2025AA_author_checked,false
+"Calculus of urinary tract, unspecified",N20.9,Urinary Tract,UMLS_2025AA_author_checked,false
+Campylobacter enteritis,A04.5,Other,UMLS_2025AA_author_checked,false
+Campylobacteriosis,A04.5,Other,UMLS_2025AA_author_checked,false
+Cancer,C80.1,Other,UMLS_2025AA_author_checked,false
+Candidiasis of mouth (oral thrush),B37.0,Other,UMLS_2025AA_author_checked,false
+Carbon dioxide retention (hypercapnia),R06.89,Lower Respiratory,UMLS_2025AA_author_checked,false
+Carbon monoxide poisoning,T58.94XA,Other,UMLS_2025AA_author_checked,false
+Carcinoid syndrome,E34.0,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Cardiomyopathy,I42.9,Cardiovascular,UMLS_2025AA_author_checked,false
+"Cardiomyopathy, Familial Hypertrophic",I42.1,Cardiovascular,UMLS_2025AA_author_checked,false
+"Cardiomyopathy, Familial Hypertrophic, 13",I42.1,Cardiovascular,UMLS_2025AA_author_checked,false
+"Cardiomyopathy, Familial Hypertrophic, 15",I42.2,Cardiovascular,UMLS_2025AA_author_checked,false
+"Cardiomyopathy, unspecified",I42.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Cat-scratch disease,A28.1,Other,UMLS_2025AA_author_checked,false
+Cavernous sinus thrombosis,G08,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Celiac disease,K90.0,Other,UMLS_2025AA_author_checked,false
+"Celiac disease with possible respiratory complications (e.g., pulmonary involvement)",K90.0,Other,UMLS_2025AA_author_checked,false
+Cellulitis,L03.90,Dermatological,UMLS_2025AA_author_checked,false
+Cellulitis of face,L03.211,Dermatological,UMLS_2025AA_author_checked,false
+Cellulitis of orbit,H05.019,Other,UMLS_2025AA_author_checked,false
+"Cellulitis of orbit, unspecified",H05.019,Dermatological,UMLS_2025AA_author_checked,false
+"Cellulitis of orbit, unspecified eye",H05.019,Other,UMLS_2025AA_author_checked,false
+"Cellulitis of orbit, unspecified orbit",H05.019,Dermatological,UMLS_2025AA_author_checked,false
+Cellulitis of the face,L03.211,Dermatological,UMLS_2025AA_author_checked,false
+Cellulitis of unspecified orbit,H05.019,Dermatological,UMLS_2025AA_author_checked,false
+Cellulitis of unspecified part of limb,L03.119,Dermatological,UMLS_2025AA_author_checked,false
+"Cellulitis, unspecified",L03.90,Dermatological,UMLS_2025AA_author_checked,false
+Cerebral infarction,I63.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Cerebral infarction (stroke),I63.9,Cardiovascular,UMLS_2025AA_author_checked,false
+"Cerebral infarction (stroke), unspecified",I63.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Cerebral infarction, unspecified",I63.9,Cardiovascular,UMLS_2025AA_author_checked,false
+"Cerebral infarction, unspecified (acute stroke)",I63.9,Cardiovascular,UMLS_2025AA_author_checked,false
+"Cerebral infarction, unspecified (stroke)",I63.9,Cardiovascular,UMLS_2025AA_author_checked,false
+"Cerebral infarction, unspecified stroke",I63.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Cerebrospinal Fluid (CSF) Leak,G96.00,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Cerebrospinal fluid leak,G96.00,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Cerebrovascular accident (stroke),I63.9,Cardiovascular,UMLS_2025AA_author_checked,false
+"Chest pain, unspecified",R07.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Child attention deficit disorder,F90.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Childhood asthma,J45.909,Lower Respiratory,UMLS_2025AA_author_checked,false
+Childhood disintegrative disorder,F84.3,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Chondrocostal junction syndrome,M94.0,Musculoskeletal,UMLS_2025AA_author_checked,false
+Chondrocostal junction syndrome (costochondritis),M94.0,Musculoskeletal,UMLS_2025AA_author_checked,false
+Chondrocostal junction syndrome (Tietze syndrome),M94.0,Musculoskeletal,UMLS_2025AA_author_checked,false
+Chondrocostal junction syndrome (Tietze syndrome/costochondritis),M94.0,Musculoskeletal,UMLS_2025AA_author_checked,false
+Chondrocostal junction syndrome (Tietze/costochondritis),M94.0,Musculoskeletal,UMLS_2025AA_author_checked,false
+Chronic Allergic Rhinitis,J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Chronic congestive heart failure,I50.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Chronic fatigue syndrome,R53.82,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Chronic Heart Failure,I50.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Chronic interstitial cystitis without hematuria,N30.10,Urinary Tract,UMLS_2025AA_author_checked,false
+Chronic Intestinal Pseudo-obstruction,K59.8,Other,UMLS_2025AA_author_checked,false
+Chronic intractable migraine without aura,G43.719,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Chronic ischemic heart disease, unspecified",I25.9,Cardiovascular,UMLS_2025AA_author_checked,false
+"Chronic ischemic heart disease, unspecified (coronary artery disease)",I25.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Chronic Kidney Disease,N18.9,Urinary Tract,UMLS_2025AA_author_checked,false
+Chronic kidney disease with fluid overload,N18.9,Urinary Tract,UMLS_2025AA_author_checked,false
+"Chronic kidney disease, unspecified",N18.9,Urinary Tract,UMLS_2025AA_author_checked,false
+"Chronic kidney disease, unspecified (renal failure/nephrotic syndrome)",N18.9,Urinary Tract,UMLS_2025AA_author_checked,false
+"Chronic lymphadenitis, unspecified",I88.1,Haematological,UMLS_2025AA_author_checked,false
+Chronic maxillary sinusitis,J32.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Chronic migraine,G43.709,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Chronic nasal congestion / allergic rhinitis,J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Chronic nasal congestion / chronic rhinitis,J31.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Chronic nasal congestion / nasal obstruction,J34.89,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Chronic nasal congestion / rhinitis,J31.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Chronic nasal congestion due to allergic rhinitis,J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Chronic nasal obstruction,J34.89,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Chronic nasal obstruction (deviated septum),J34.2,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Chronic obstructive bronchitis,J44.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+Chronic obstructive bronchitis (disorder),J44.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+Chronic obstructive pulmonary disease,J44.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+Chronic obstructive pulmonary disease (COPD),J44.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+Chronic obstructive pulmonary disease (COPD) exacerbation,J44.1,Lower Respiratory,UMLS_2025AA_author_checked,false
+Chronic obstructive pulmonary disease (COPD) with acute exacerbation,J44.1,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Chronic obstructive pulmonary disease (COPD), unspecified",J44.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+Chronic obstructive pulmonary disease with (acute) exacerbation,J44.1,Lower Respiratory,UMLS_2025AA_author_checked,false
+Chronic obstructive pulmonary disease with (acute) lower respiratory infection,J44.0,Lower Respiratory,UMLS_2025AA_author_checked,false
+Chronic obstructive pulmonary disease with acute exacerbation,J44.1,Lower Respiratory,UMLS_2025AA_author_checked,false
+Chronic obstructive pulmonary disease with acute lower respiratory infection,J44.0,Lower Respiratory,UMLS_2025AA_author_checked,false
+Chronic obstructive pulmonary disease with cor pulmonale,J44.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+Chronic obstructive pulmonary disease with exacerbation,J44.1,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Chronic obstructive pulmonary disease, unspecified",J44.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+Chronic Pain Syndrome,G89.4,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Chronic rhinitis,J31.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Chronic rhinitis / nasal congestion,J31.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Chronic rhinitis, unspecified",J31.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Chronic rhinitis/nasal congestion,J31.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Chronic rhinosinusitis,J32.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Chronic sinusitis,J32.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Chronic sinusitis with nasal polyps,J32.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Chronic sinusitis, unspecified",J32.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Chronic systolic (congestive) heart failure,I50.22,Cardiovascular,UMLS_2025AA_author_checked,false
+Chronic tonsillitis,J35.01,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Chronic Traumatic Encephalopathy,F07.81,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Chronic venous insufficiency of lower extremity,I87.2,Cardiovascular,UMLS_2025AA_author_checked,false
+Cirrhosis,K74.60,Other,UMLS_2025AA_author_checked,false
+Cirrhosis of liver,K74.60,Other,UMLS_2025AA_author_checked,false
+"Cirrhosis of liver, unspecified",K74.60,Other,UMLS_2025AA_author_checked,false
+Clostridioides difficile colitis,A04.7,Other,UMLS_2025AA_author_checked,false
+Clostridioides difficile infection,A04.7,Other,UMLS_2025AA_author_checked,false
+Clostridioides difficile infection (C. diff),A04.7,Other,UMLS_2025AA_author_checked,false
+Clostridium difficile enterocolitis,A04.7,Other,UMLS_2025AA_author_checked,false
+Cluster headache,G44.009,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Cluster headache syndrome, unspecified",G44.009,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Cluster headache syndrome, unspecified, not intractable",G44.009,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Cluster headache, unspecified",G44.009,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Cluster headache, unspecified, not intractable",G44.009,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Cognitive communication deficit,R41.841,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Cognitive symptoms due to depression,F32.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Colorectal cancer,C18.9,Other,UMLS_2025AA_author_checked,false
+Common cold,J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Common cold (acute nasopharyngitis),J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Common cold (acute upper respiratory infection),J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Common cold (acute viral nasopharyngitis),J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Common cold (acute viral upper respiratory infection),J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Common Cold (Viral Upper Respiratory Infection),J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Common cold, unspecified",J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Common cold/viral URI,J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Community-Acquired Pneumonia,J18.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Community-acquired pneumonia, unspecified organism",J18.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+Complicated Acute Sinusitis,J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Concussion,S06.0X0A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Concussion without loss of consciousness, initial encounter",S06.0X0A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Concussion, unspecified, initial encounter",S06.0X0A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Cone-Rod Dystrophy 5,H35.54,Other,UMLS_2025AA_author_checked,false
+Congenital central hypothyroidism due to thyrotropin-releasing hormone receptor deficiency,E03.1,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Congestive Heart Failure,I50.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Congestive heart failure (CHF),I50.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Congestive heart failure (left-sided heart failure),I50.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Congestive heart failure (left-sided),I50.1,Cardiovascular,UMLS_2025AA_author_checked,false
+"Congestive heart failure (left-sided, progressing to biventricular)",I50.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Congestive heart failure (left-sided/pulmonary edema),I50.9,Cardiovascular,UMLS_2025AA_author_checked,false
+"Congestive heart failure, unspecified",I50.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Conjunctivitis,H10.9,Other,UMLS_2025AA_author_checked,false
+"Conjunctivitis, unspecified",H10.9,Other,UMLS_2025AA_author_checked,false
+Constipation,K59.00,Other,UMLS_2025AA_author_checked,false
+"Constipation, unspecified",K59.00,Other,UMLS_2025AA_author_checked,false
+Contact dermatitis,L25.9,Dermatological,UMLS_2025AA_author_checked,false
+"Contact dermatitis, unspecified",L25.9,Dermatological,UMLS_2025AA_author_checked,false
+"Contact dermatitis, unspecified cause",L25.9,Dermatological,UMLS_2025AA_author_checked,false
+Conversion Disorder (Functional Neurological Symptom Disorder),F44.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+COPD exacerbation,J44.1,Lower Respiratory,UMLS_2025AA_author_checked,false
+Cor pulmonale,I27.81,Cardiovascular,UMLS_2025AA_author_checked,false
+Cor pulmonale (chronic pulmonary heart disease),I27.81,Cardiovascular,UMLS_2025AA_author_checked,false
+Cor pulmonale (chronic),I27.81,Cardiovascular,UMLS_2025AA_author_checked,false
+"Cor pulmonale, unspecified",I27.81,Cardiovascular,UMLS_2025AA_author_checked,false
+Corneal abrasion,S05.00XA,Other,UMLS_2025AA_author_checked,false
+Corneal abrasion or foreign body,S05.00XA,Other,UMLS_2025AA_author_checked,false
+Corneal abrasion or ulcer,H16.9,Other,UMLS_2025AA_author_checked,false
+"Corneal abrasion, unspecified eye",S05.00XA,Other,UMLS_2025AA_author_checked,false
+Coronary artery disease,I25.10,Cardiovascular,UMLS_2025AA_author_checked,false
+Coronary artery disease (atherosclerotic heart disease of native coronary artery without angina pectoris),I25.10,Cardiovascular,UMLS_2025AA_author_checked,false
+Coronary artery disease (atherosclerotic heart disease without angina),I25.10,Cardiovascular,UMLS_2025AA_author_checked,false
+Coronary artery disease (atherosclerotic heart disease),I25.10,Cardiovascular,UMLS_2025AA_author_checked,false
+"Coronary artery disease (atherosclerotic heart disease), unspecified",I25.10,Cardiovascular,UMLS_2025AA_author_checked,false
+Coronary artery disease (CAD),I25.10,Cardiovascular,UMLS_2025AA_author_checked,false
+Coronary artery disease (CAD) with angina,I25.119,Cardiovascular,UMLS_2025AA_author_checked,false
+Coronary artery disease (ischemic heart disease),I25.10,Cardiovascular,UMLS_2025AA_author_checked,false
+Coronary artery disease / angina pectoris,I25.10,Cardiovascular,UMLS_2025AA_author_checked,false
+"Coronary artery disease, native vessel",I25.10,Cardiovascular,UMLS_2025AA_author_checked,false
+"Coronary artery disease, unspecified",I25.10,Cardiovascular,UMLS_2025AA_author_checked,false
+Coronary atherosclerosis (coronary artery disease),I25.10,Cardiovascular,UMLS_2025AA_author_checked,false
+Coronary atherosclerosis / stable angina pectoris,I25.10,Cardiovascular,UMLS_2025AA_author_checked,false
+Coronary atherosclerosis of native coronary artery without angina pectoris,I25.10,Cardiovascular,UMLS_2025AA_author_checked,false
+Coronavirus Disease 2019,U07.1,Lower Respiratory,UMLS_2025AA_author_checked,false
+Coronavirus disease 2019 (COVID-19),U07.1,Lower Respiratory,UMLS_2025AA_author_checked,false
+Costochondritis,M94.0,Musculoskeletal,UMLS_2025AA_author_checked,false
+Costochondritis (chest wall pain),M94.0,Musculoskeletal,UMLS_2025AA_author_checked,false
+Costochondritis (musculoskeletal chest pain),M94.0,Musculoskeletal,UMLS_2025AA_author_checked,false
+Costochondritis / musculoskeletal chest pain,M94.0,Musculoskeletal,UMLS_2025AA_author_checked,false
+Cough,R05.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Cough variant asthma,J45.909,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Cough, unspecified",R05.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+COVID-19,U07.1,Lower Respiratory,UMLS_2025AA_author_checked,false
+COVID-19 (Coronavirus disease),U07.1,Lower Respiratory,UMLS_2025AA_author_checked,false
+COVID-19 (not in candidate set),U07.1,Lower Respiratory,UMLS_2025AA_author_checked,false
+COVID-19 (SARS-CoV-2 infection),U07.1,Lower Respiratory,UMLS_2025AA_author_checked,false
+"COVID-19, virus identified",U07.1,Lower Respiratory,UMLS_2025AA_author_checked,false
+"COVID-19, virus not identified",U07.1,Lower Respiratory,UMLS_2025AA_author_checked,false
+COVID/flu,U07.1,Lower Respiratory,UMLS_2025AA_author_checked,false
+Crohn's disease,K50.90,Other,UMLS_2025AA_author_checked,false
+"Crohn's disease, unspecified",K50.90,Other,UMLS_2025AA_author_checked,false
+"Crohn's disease, unspecified, without complications",K50.90,Other,UMLS_2025AA_author_checked,false
+"Cushing syndrome, unspecified",E24.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Cushing's syndrome,E24.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Cushing's syndrome, unspecified",E24.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Cutaneous abscess / drug reaction (adverse effect),L02.91,Dermatological,UMLS_2025AA_author_checked,false
+Cyclothymic disorder,F34.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Cystic Disease Of Lung,J98.4,Lower Respiratory,UMLS_2025AA_author_checked,false
+Cystic fibrosis,E84.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Cystic fibrosis, unspecified",E84.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Cystitis,N30.90,Urinary Tract,UMLS_2025AA_author_checked,false
+Cystitis (Lower Urinary Tract Infection),N30.90,Urinary Tract,UMLS_2025AA_author_checked,false
+Cystitis (urinary tract infection),N30.90,Urinary Tract,UMLS_2025AA_author_checked,false
+"Cystitis, unspecified",N30.90,Urinary Tract,UMLS_2025AA_author_checked,false
+"Cystitis, unspecified without hematuria",N30.90,Urinary Tract,UMLS_2025AA_author_checked,false
+"Cystitis, unspecified, without hematuria",N30.90,Urinary Tract,UMLS_2025AA_author_checked,false
+Cytomegaloviral disease,B25.9,Other,UMLS_2025AA_author_checked,false
+"Cytomegaloviral disease, unspecified",B25.9,Other,UMLS_2025AA_author_checked,false
+Cytomegaloviral mononucleosis,B27.10,Other,UMLS_2025AA_author_checked,false
+Cytomegaloviral mononucleosis without complication,B27.10,Other,UMLS_2025AA_author_checked,false
+Cytomegalovirus (CMV) Infection,B25.9,Other,UMLS_2025AA_author_checked,false
+Cytomegalovirus disease,B25.9,Other,UMLS_2025AA_author_checked,false
+Cytomegalovirus infection,B25.9,Other,UMLS_2025AA_author_checked,false
+"Cytomegalovirus infection, unspecified",B25.9,Other,UMLS_2025AA_author_checked,false
+Dacryocystitis (acute),H04.301,Other,UMLS_2025AA_author_checked,false
+Deconditioning,R53.81,Other,UMLS_2025AA_author_checked,false
+Deconditioning (exercise intolerance),R53.81,Other,UMLS_2025AA_author_checked,false
+Deconditioning / general physical debility,R53.81,Other,UMLS_2025AA_author_checked,false
+Deconditioning / lack of physical exercise,Z72.3,Other,UMLS_2025AA_author_checked,false
+Deconditioning / muscle weakness (generalized),M62.81,Musculoskeletal,UMLS_2025AA_author_checked,false
+Deconditioning / obesity-related dyspnea,R06.00,Lower Respiratory,UMLS_2025AA_author_checked,false
+Deconditioning / Other forms of dyspnea,R06.09,Lower Respiratory,UMLS_2025AA_author_checked,false
+Deconditioning / other lack of physical exercise,Z72.3,Other,UMLS_2025AA_author_checked,false
+Deconditioning / shortness of breath,R53.81,Other,UMLS_2025AA_author_checked,false
+Deconditioning/general weakness,R53.1,Other,UMLS_2025AA_author_checked,false
+Deconditioning/obesity-related dyspnea,R06.00,Lower Respiratory,UMLS_2025AA_author_checked,false
+Decreased libido,R68.82,Other,UMLS_2025AA_author_checked,false
+Decreased libido (unspecified),R68.82,Other,UMLS_2025AA_author_checked,false
+Deficiency of aromatic-L-amino-acid decarboxylase,E70.81,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Dehydration,E86.0,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Delirium,R41.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Delirium (acute confusional state),F05,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Delirium Due to Another Medical Condition,F05,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Delirium due to known physiological condition,F05,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Delirium due to underlying systemic condition,F05,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Delirium, unspecified",F05,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Delirium, unspecified etiology",R41.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Dementia,F03.90,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Dementia due to Alzheimer's Disease,G30.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Dementia in other diseases classified elsewhere,F02.80,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Dementia in other diseases classified elsewhere, unspecified severity",F02.80,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Dementia with Behavioral Disturbance,F03.91,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Dementia with Lewy bodies,G31.83,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Dementia, unspecified",F03.90,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Dementia, unspecified (e.g., Alzheimer's-type)",F03.90,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Dementia, unspecified, without behavioral disturbance",F03.90,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Dengue fever,A90,Other,UMLS_2025AA_author_checked,false
+Dental abscess,K04.7,Dental,UMLS_2025AA_author_checked,false
+"Dental abscess (e.g., maxillary odontogenic infection)",K04.7,Dental,UMLS_2025AA_author_checked,false
+"Dental abscess (e.g., periapical or periodontal)",K04.7,Dental,UMLS_2025AA_author_checked,false
+Dental abscess (periapical abscess),K04.7,Dental,UMLS_2025AA_author_checked,false
+Dental abscess (periapical or periodontal),K04.7,Dental,UMLS_2025AA_author_checked,false
+Dental abscess / periapical abscess without sinus,K04.7,Dental,UMLS_2025AA_author_checked,false
+Dental abscess of maxillary sinus,K04.7,Dental,UMLS_2025AA_author_checked,false
+Dental abscess of right and left maxilla,K04.7,Dental,UMLS_2025AA_author_checked,false
+Dental abscess or infection,K04.7,Dental,UMLS_2025AA_author_checked,false
+Dental abscess with facial cellulitis,K04.7,Dental,UMLS_2025AA_author_checked,false
+Dental abscess with facial swelling,K04.7,Dental,UMLS_2025AA_author_checked,false
+Dental abscess with secondary sinus involvement,K04.6,Dental,UMLS_2025AA_author_checked,false
+Dental abscess with secondary sinusitis,K04.7,Dental,UMLS_2025AA_author_checked,false
+Dental abscess with sinus involvement,K04.6,Dental,UMLS_2025AA_author_checked,false
+"Dental abscess, unspecified",K04.7,Dental,UMLS_2025AA_author_checked,false
+Dental Infection,K04.7,Dental,UMLS_2025AA_author_checked,false
+Dental infection (periapical abscess),K04.7,Dental,UMLS_2025AA_author_checked,false
+Dental/periapical abscess,K04.7,Dental,UMLS_2025AA_author_checked,false
+Depression,F32.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Depression with cognitive impairment (pseudodementia),F32.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Depression with Somatic Symptoms,F32.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Depression, unspecified",F32.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Depressive Disorder,F32.A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Depressive disorder due to another medical condition,F06.31,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Depressive disorder due to another medical condition with major depressive-like episode,F06.32,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Depressive disorder, unspecified",F32.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Depressive episode,F32.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Depressive episode with cognitive impairment,F32.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Depressive episode, unspecified",F32.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Dermatitis due to substances taken internally,L27.9,Dermatological,UMLS_2025AA_author_checked,false
+"Dermatitis, unspecified",L30.9,Dermatological,UMLS_2025AA_author_checked,false
+"Dermatophytosis, unspecified",B35.9,Dermatological,UMLS_2025AA_author_checked,false
+Developmental Disorder,F89,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Developmental Disorder of Speech and Language, Unspecified",F80.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Developmental Language Disorder (Expressive Language Disorder),F80.1,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Developmental language disorder / Mixed receptive-expressive language disorder,F80.2,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Deviated nasal septum,J34.2,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Deviated Septum,J34.2,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Diabetes insipidus,E23.2,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Diabetes mellitus,E11.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Diabetes mellitus with polyuria,E11.69,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Diabetes mellitus, type 2",E11.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Diabetes mellitus, type 2 without complications",E11.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Diabetes mellitus, type 2, without complications",E11.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Diabetic ketoacidosis,E13.10,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Diaphragmatic paralysis,J98.6,Lower Respiratory,UMLS_2025AA_author_checked,false
+Diarrhea and gastroenteritis of presumed infectious origin,A09,Other,UMLS_2025AA_author_checked,false
+Diastolic (congestive) heart failure,I50.30,Cardiovascular,UMLS_2025AA_author_checked,false
+Dilated cardiomyopathy,I42.0,Cardiovascular,UMLS_2025AA_author_checked,false
+"Disorientation, unspecified",R41.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Diverticular disease,K57.90,Other,UMLS_2025AA_author_checked,false
+Diverticulitis,K57.92,Other,UMLS_2025AA_author_checked,false
+"Diverticulitis of intestine, part unspecified, without perforation or abscess",K57.92,Other,UMLS_2025AA_author_checked,false
+Drug eruption,L27.0,Dermatological,UMLS_2025AA_author_checked,false
+Drug eruption (Adverse cutaneous drug reaction),L27.0,Dermatological,UMLS_2025AA_author_checked,false
+"Drug eruption, unspecified",L27.0,Dermatological,UMLS_2025AA_author_checked,false
+Drug or alcohol intoxication,F19.929,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Drug or opioid intoxication/overdose,T40.2X1A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Drug overdose, intentional or accidental",T50.901A,Other,UMLS_2025AA_author_checked,false
+Dry Eye Syndrome,H04.129,Other,UMLS_2025AA_author_checked,false
+Dysentery,A09,Other,UMLS_2025AA_author_checked,false
+Dysphagia,R13.10,Other,UMLS_2025AA_author_checked,false
+Dysphagia due to Neurological Disorder,R13.10,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Dysphagia, unspecified",R13.10,Other,UMLS_2025AA_author_checked,false
+Dyspnea on exertion,R06.00,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Dyspnea, unspecified",R06.00,Lower Respiratory,UMLS_2025AA_author_checked,false
+Dysuria,R30.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Early bacterial infection,A49.9,Other,UMLS_2025AA_author_checked,false
+Early HIV infection,B20,Other,UMLS_2025AA_author_checked,false
+Early HIV infection (acute retroviral syndrome),B20,Other,UMLS_2025AA_author_checked,false
+Ectopic pregnancy,O00.90,Other,UMLS_2025AA_author_checked,false
+"Ectopic pregnancy, unspecified",O00.90,Other,UMLS_2025AA_author_checked,false
+Eczema,L30.9,Dermatological,UMLS_2025AA_author_checked,false
+Eczema (Atopic Dermatitis),L20.9,Dermatological,UMLS_2025AA_author_checked,false
+"Edema, unspecified (fluid retention)",R60.9,Other,UMLS_2025AA_author_checked,false
+Electrolyte/metabolic disturbance,E87.8,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Encephalitis,G04.90,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Encephalitis, myelitis and encephalomyelitis, unspecified",G04.90,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Encephalitis, unspecified",G04.90,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Encephalopathy,G93.40,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Encephalopathy, unspecified",G93.40,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Enlarged lymph nodes, unspecified",R59.9,Haematological,UMLS_2025AA_author_checked,false
+Enlarged prostate with lower urinary tract symptoms,N40.1,Urinary Tract,UMLS_2025AA_author_checked,false
+Enterocolitis due to Clostridioides difficile,A04.7,Other,UMLS_2025AA_author_checked,false
+"Enterocolitis due to Clostridioides difficile, not specified as recurrent",A04.72,Other,UMLS_2025AA_author_checked,false
+"Enteroviral infection, unspecified",B34.1,Other,UMLS_2025AA_author_checked,false
+Enterovirus infection,B34.1,Other,UMLS_2025AA_author_checked,false
+"Enterovirus infection, unspecified",B34.1,Other,UMLS_2025AA_author_checked,false
+"Enterovirus infection, unspecified site",B34.1,Other,UMLS_2025AA_author_checked,false
+Eosinophilic esophagitis,K20.0,Other,UMLS_2025AA_author_checked,false
+Eosinophilic gastroenteritis with respiratory symptoms,K52.81,Other,UMLS_2025AA_author_checked,false
+Epiglottitis,J05.10,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Epiglottitis, acute",J05.10,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Epiglottitis, unspecified",J05.10,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Episodic ataxia type 3,G11.1,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Erectile dysfunction, unspecified",N52.9,Other,UMLS_2025AA_author_checked,false
+Erysipelas,A46,Dermatological,UMLS_2025AA_author_checked,false
+Erythema,L53.9,Dermatological,UMLS_2025AA_author_checked,false
+Erythema infectiosum (Fifth disease),B08.3,Dermatological,UMLS_2025AA_author_checked,false
+"Erythema, nonspecific skin eruption",R21,Dermatological,UMLS_2025AA_author_checked,false
+"Erythema, unspecified",L53.9,Dermatological,UMLS_2025AA_author_checked,false
+"Erythema, unspecified (rash)",L53.9,Dermatological,UMLS_2025AA_author_checked,false
+"Erythematous condition, unspecified",L53.9,Dermatological,UMLS_2025AA_author_checked,false
+"Erythrocytosis, Familial, 4",D75.0,Haematological,UMLS_2025AA_author_checked,false
+Erythroderma (exfoliative dermatitis),L26,Dermatological,UMLS_2025AA_author_checked,false
+Esophageal Cancer,C15.9,Other,UMLS_2025AA_author_checked,false
+Esophageal candidiasis,B37.81,Other,UMLS_2025AA_author_checked,false
+Esophageal carcinoma,C15.9,Other,UMLS_2025AA_author_checked,false
+Esophageal Disorder,K22.9,Other,UMLS_2025AA_author_checked,false
+"Esophageal Disorder, Unspecified",K22.9,Other,UMLS_2025AA_author_checked,false
+Esophageal dysphagia,R13.10,Other,UMLS_2025AA_author_checked,false
+Esophageal malignancy,C15.9,Other,UMLS_2025AA_author_checked,false
+Esophageal motility disorder,K22.4,Other,UMLS_2025AA_author_checked,false
+"Esophageal motility disorder (e.g., achalasia)",K22.4,Other,UMLS_2025AA_author_checked,false
+"Esophageal neoplasm, unspecified",C15.9,Other,UMLS_2025AA_author_checked,false
+Esophageal obstruction,K22.2,Other,UMLS_2025AA_author_checked,false
+Esophageal obstruction / stricture,K22.2,Other,UMLS_2025AA_author_checked,false
+Esophageal obstruction or stricture,K22.2,Other,UMLS_2025AA_author_checked,false
+Esophageal obstruction/stricture,K22.2,Other,UMLS_2025AA_author_checked,false
+Esophageal stricture,K22.2,Other,UMLS_2025AA_author_checked,false
+"Esophageal stricture, unspecified",K22.2,Other,UMLS_2025AA_author_checked,false
+Esophagitis,K20.9,Other,UMLS_2025AA_author_checked,false
+"Esophagitis (e.g., eosinophilic, infectious, or pill-induced)",K20.90,Other,UMLS_2025AA_author_checked,false
+Esophagitis (infectious or inflammatory),K20.90,Other,UMLS_2025AA_author_checked,false
+"Esophagitis, unspecified",K20.90,Other,UMLS_2025AA_author_checked,false
+"Esophagitis, unspecified without bleeding",K20.9,Other,UMLS_2025AA_author_checked,false
+Essential (primary) hypertension,I10,Cardiovascular,UMLS_2025AA_author_checked,false
+Ethmoidal Sinusitis,J32.2,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Eustachian tube disorder, unspecified",H69.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Eustachian tube dysfunction,H69.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Eustachian tube dysfunction, unspecified ear",H69.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Expressive Language Disorder,F80.1,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Facial cellulitis,L03.211,Dermatological,UMLS_2025AA_author_checked,false
+Facial cellulitis secondary to sinusitis,L03.211,Dermatological,UMLS_2025AA_author_checked,false
+Familial Alzheimer's disease of early onset,G30.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Familial Granulomatous, with Juvenile Polyarthritis",M04.8,Musculoskeletal,UMLS_2025AA_author_checked,false
+Familial Hypertrophic,I42.1,Cardiovascular,UMLS_2025AA_author_checked,false
+Familial Hypertrophic Cardiomyopathy,I42.1,Cardiovascular,UMLS_2025AA_author_checked,false
+Familial Hypertrophic Cardiomyopathy Type 17,I42.1,Cardiovascular,UMLS_2025AA_author_checked,false
+"Familial Hypertrophic Cardiomyopathy, 13",I42.1,Cardiovascular,UMLS_2025AA_author_checked,false
+"Familial Hypertrophic, 13",I42.2,Cardiovascular,UMLS_2025AA_author_checked,false
+"Familial Hypertrophic, 15",I42.1,Cardiovascular,UMLS_2025AA_author_checked,false
+Familial Mediterranean Fever,E85.0,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Familial Mediterranean Fever, Autosomal Dominant",E85.0,Other,UMLS_2025AA_author_checked,false
+Fatal familial insomnia,A81.83,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Fatigue,R53.83,Other,UMLS_2025AA_author_checked,false
+"Fatigue, unspecified",R53.83,Other,UMLS_2025AA_author_checked,false
+"Fatigue, unspecified (malaise and fatigue)",R53.83,Other,UMLS_2025AA_author_checked,false
+"Female pelvic inflammatory disease, unspecified",N73.9,Other,UMLS_2025AA_author_checked,false
+Fever of other and unknown origin,R50.9,Other,UMLS_2025AA_author_checked,false
+Fever of unknown origin,R50.9,Other,UMLS_2025AA_author_checked,false
+"Fever, unspecified",R50.9,Other,UMLS_2025AA_author_checked,false
+Fibromyalgia,M79.7,Musculoskeletal,UMLS_2025AA_author_checked,false
+Fluid overload,E87.70,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Fluid overload, unspecified",E87.70,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Food intolerance, unspecified",K90.49,Other,UMLS_2025AA_author_checked,false
+Food poisoning,A05.9,Other,UMLS_2025AA_author_checked,false
+Food poisoning (bacterial foodborne intoxication),A05.9,Other,UMLS_2025AA_author_checked,false
+Food poisoning (foodborne intoxication),A05.9,Other,UMLS_2025AA_author_checked,false
+"Food poisoning, unspecified",A05.9,Other,UMLS_2025AA_author_checked,false
+"Foodborne bacterial intoxication, unspecified",A05.9,Other,UMLS_2025AA_author_checked,false
+Foodborne illness,A05.9,Other,UMLS_2025AA_author_checked,false
+Foodborne infection,A05.9,Other,UMLS_2025AA_author_checked,false
+"Foodborne intoxication (e.g., Staphylococcus aureus or Bacillus cereus)",A05.9,Other,UMLS_2025AA_author_checked,false
+Foodborne intoxication (food poisoning),A05.9,Other,UMLS_2025AA_author_checked,false
+"Foodborne intoxication, unspecified",A05.9,Other,UMLS_2025AA_author_checked,false
+Frequency of micturition,R35.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Frontal lobe and executive function deficit,R41.844,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Frontal Sinusitis,J01.10,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Frontotemporal dementia,G31.09,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Functional diarrhea,K59.1,Other,UMLS_2025AA_author_checked,false
+"Gastritis, unspecified",K29.70,Other,UMLS_2025AA_author_checked,false
+"Gastritis, unspecified, without bleeding",K29.70,Other,UMLS_2025AA_author_checked,false
+Gastro-esophageal reflux disease,K21.9,Other,UMLS_2025AA_author_checked,false
+Gastro-esophageal reflux disease with esophagitis,K21.0,Other,UMLS_2025AA_author_checked,false
+"Gastro-esophageal reflux disease with esophagitis, without bleeding",K21.0,Other,UMLS_2025AA_author_checked,false
+Gastro-esophageal reflux disease without esophagitis,K21.9,Other,UMLS_2025AA_author_checked,false
+Gastroenteritis,K52.9,Other,UMLS_2025AA_author_checked,false
+Gastroenteritis (viral or bacterial),A09,Other,UMLS_2025AA_author_checked,false
+Gastroenteritis (viral or bacterial) with possible reactive airway involvement,A09,Other,UMLS_2025AA_author_checked,false
+Gastroenteritis and colitis due to Norovirus,A08.11,Other,UMLS_2025AA_author_checked,false
+Gastroenteritis and colitis due to viral agent,A08.4,Other,UMLS_2025AA_author_checked,false
+"Gastroenteritis and colitis due to viral agent, unspecified",A09,Other,UMLS_2025AA_author_checked,false
+Gastroenteritis and colitis due to virus,A08.4,Other,UMLS_2025AA_author_checked,false
+"Gastroenteritis and colitis due to virus, unspecified",A09,Other,UMLS_2025AA_author_checked,false
+Gastroenteritis and colitis of unspecified origin,A09,Other,UMLS_2025AA_author_checked,false
+"Gastroenteritis and colitis, unspecified",A09,Other,UMLS_2025AA_author_checked,false
+Gastroenteritis due to other specified bacteria,A04.8,Other,UMLS_2025AA_author_checked,false
+Gastroenteritis with respiratory symptoms,A09,Other,UMLS_2025AA_author_checked,false
+"Gastroenteritis, unspecified",K52.9,Other,UMLS_2025AA_author_checked,false
+"Gastroenteritis, unspecified (viral)",A09,Other,UMLS_2025AA_author_checked,false
+"Gastroenteritis, viral",A08.4,Other,UMLS_2025AA_author_checked,false
+Gastroesophageal reflux disease,K21.9,Other,UMLS_2025AA_author_checked,false
+Gastroesophageal reflux disease (GERD),K21.9,Other,UMLS_2025AA_author_checked,false
+Gastroesophageal Reflux Disease (GERD) with associated symptoms,K21.9,Other,UMLS_2025AA_author_checked,false
+Gastroesophageal reflux disease (GERD) with cough,K21.9,Other,UMLS_2025AA_author_checked,false
+Gastroesophageal reflux disease (GERD) with esophageal stricture,K21.9,Other,UMLS_2025AA_author_checked,false
+Gastroesophageal reflux disease (GERD) with esophagitis,K21.0,Other,UMLS_2025AA_author_checked,false
+Gastroesophageal Reflux Disease (GERD) with Gastroenteritis,K21.9,Other,UMLS_2025AA_author_checked,false
+Gastroesophageal reflux disease (GERD) without esophagitis,K21.9,Other,UMLS_2025AA_author_checked,false
+Gastroesophageal reflux disease with esophagitis,K21.0,Other,UMLS_2025AA_author_checked,false
+Gastroesophageal reflux disease without esophagitis,K21.9,Other,UMLS_2025AA_author_checked,false
+"Gastrointestinal allergy, unspecified",K52.29,Other,UMLS_2025AA_author_checked,false
+Gastrointestinal Cancer,C26.9,Other,UMLS_2025AA_author_checked,false
+Gastrointestinal Infection,K52.9,Other,UMLS_2025AA_author_checked,false
+"Gastrointestinal malignancy (e.g., colorectal cancer)",C18.9,Other,UMLS_2025AA_author_checked,false
+Generalized anxiety disorder,F41.1,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Generalized Anxiety Disorder with Somatic Symptoms,F41.1,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Generalized anxiety disorder, unspecified",F41.1,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Generalized enlarged lymph nodes,R59.1,Haematological,UMLS_2025AA_author_checked,false
+Generalized skin eruption due to drugs and medicaments taken internally (Drug eruption),L27.0,Dermatological,UMLS_2025AA_author_checked,false
+"Giant cell arteritis, unspecified",M31.6,Cardiovascular,UMLS_2025AA_author_checked,false
+Giardiasis,A07.1,Other,UMLS_2025AA_author_checked,false
+Global Developmental Delay,F88,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Globus pharyngeus,R09.89,Other,UMLS_2025AA_author_checked,false
+Gout,M10.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+"Gout, unspecified",M10.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+Guillain-Barre syndrome,G61.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Guillain-Barré syndrome,G61.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Harmful pattern of use of opioid,F11.10,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Headache, unspecified",R51.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Heart failure,I50.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Heart failure with preserved ejection fraction,I50.30,Cardiovascular,UMLS_2025AA_author_checked,false
+Heart failure with reduced ejection fraction,I50.20,Cardiovascular,UMLS_2025AA_author_checked,false
+"Heart failure, unspecified",I50.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Hematochezia,K92.1,Other,UMLS_2025AA_author_checked,false
+Hemochromatosis type 3,E83.111,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Hepatic Cirrhosis,K74.60,Other,UMLS_2025AA_author_checked,false
+Hepatic cirrhosis with fluid retention,K74.60,Other,UMLS_2025AA_author_checked,false
+Hepatic encephalopathy,K72.90,Other,UMLS_2025AA_author_checked,false
+Hereditary acrodermatitis enteropathica,E83.2,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Herpes zoster ophthalmicus,B02.30,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Herpes zoster ophthalmicus, unspecified",B02.30,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Heterozygous Osmed,Q77.8,Musculoskeletal,UMLS_2025AA_author_checked,false
+HIV Disease,B20,Other,UMLS_2025AA_author_checked,false
+HIV infection,B20,Other,UMLS_2025AA_author_checked,false
+"HIV infection, acute",B20,Other,UMLS_2025AA_author_checked,false
+Hodgkin Lymphoma,C81.90,Haematological,UMLS_2025AA_author_checked,false
+"Hodgkin lymphoma, unspecified",C81.90,Haematological,UMLS_2025AA_author_checked,false
+"Hodgkin lymphoma, unspecified, unspecified site",C81.90,Haematological,UMLS_2025AA_author_checked,false
+Human immunodeficiency virus [HIV] disease,B20,Other,UMLS_2025AA_author_checked,false
+Human immunodeficiency virus disease,B20,Other,UMLS_2025AA_author_checked,false
+Hydronephrosis,N13.30,Urinary Tract,UMLS_2025AA_author_checked,false
+Hydronephrosis with renal and ureteral calculous obstruction,N13.2,Urinary Tract,UMLS_2025AA_author_checked,false
+Hypercalcemia,E83.52,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Hyperhidrosis,R61,Dermatological,UMLS_2025AA_author_checked,false
+Hyperinsulinism,E16.1,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Hyperprolactinemia,E22.1,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Hyperprolactinemia (e.g., pituitary prolactinoma)",E22.1,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Hypertension,I10,Cardiovascular,UMLS_2025AA_author_checked,false
+"Hypertension, unspecified",I10,Cardiovascular,UMLS_2025AA_author_checked,false
+Hypertensive encephalopathy,I67.4,Cardiovascular,UMLS_2025AA_author_checked,false
+Hypertensive heart disease with heart failure,I11.0,Cardiovascular,UMLS_2025AA_author_checked,false
+Hyperthyroidism,E05.90,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Hyperthyroidism (thyrotoxicosis),E05.90,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Hyperthyroidism, unspecified",E05.90,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Hyperthyroidism, unspecified without thyrotoxic crisis or storm",E05.90,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Hypertrophy of nasal turbinates / deviated nasal septum,J34.2,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Hypertrophy of tonsils,J35.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Hypertrophy of tonsils and adenoids,J35.3,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Hypertrophy of tonsils with hypertrophy of adenoids,J35.3,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Hypoactive sexual desire disorder,F52.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Hypoglycemia,E16.2,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Hypoglycemia, unspecified",E16.2,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Hypogonadism,E29.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Hypogonadism (testosterone deficiency),E29.1,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Hypogonadism, male",E29.1,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Hypogonadism, male (or female, if applicable)",E29.1,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Hyponatremia,E87.1,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Hypopharyngeal cancer,C13.9,Other,UMLS_2025AA_author_checked,false
+Hypopituitarism,E23.0,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Hypothyroidism,E03.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Hypothyroidism (myxedema),E03.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Hypothyroidism, unspecified",E03.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Hypoxemia / hypoxic encephalopathy,G93.1,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Hypoxemia / Respiratory failure,J96.90,Lower Respiratory,UMLS_2025AA_author_checked,false
+Hypoxic brain injury,G93.1,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Hypoxic encephalopathy,G93.1,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Hypoxic encephalopathy due to respiratory failure,G93.1,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Hypoxic-ischemic encephalopathy,G93.1,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Hypoxic-ischemic encephalopathy / metabolic encephalopathy,G93.40,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Idiopathic atrophic hypothyroidism,E03.4,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Illness, unspecified",R69,Other,UMLS_2025AA_author_checked,false
+Impacted molars,K01.1,Dental,UMLS_2025AA_author_checked,false
+Infectious Arthritis,M00.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+Infectious colitis,A09,Other,UMLS_2025AA_author_checked,false
+"Infectious colitis (e.g., bacterial, parasitic)",A09,Other,UMLS_2025AA_author_checked,false
+"Infectious colitis, enteritis, or gastroenteritis",A09,Other,UMLS_2025AA_author_checked,false
+Infectious diarrhea,A09,Other,UMLS_2025AA_author_checked,false
+"Infectious disease, unspecified",B99.9,Other,UMLS_2025AA_author_checked,false
+"Infectious enteritis, unspecified",A09,Other,UMLS_2025AA_author_checked,false
+Infectious esophagitis,K20.8,Other,UMLS_2025AA_author_checked,false
+Infectious gastroenteritis,A09,Other,UMLS_2025AA_author_checked,false
+"Infectious gastroenteritis and colitis, unspecified",A09,Other,UMLS_2025AA_author_checked,false
+"Infectious gastroenteritis, unspecified",A09,Other,UMLS_2025AA_author_checked,false
+Infectious gastroenteritis/colitis,A09,Other,UMLS_2025AA_author_checked,false
+Infectious mononucleosis,B27.90,Other,UMLS_2025AA_author_checked,false
+Infectious mononucleosis (EBV),B27.00,Other,UMLS_2025AA_author_checked,false
+Infectious mononucleosis (Epstein-Barr virus),B27.00,Other,UMLS_2025AA_author_checked,false
+Infectious mononucleosis due to Epstein-Barr virus,B27.00,Other,UMLS_2025AA_author_checked,false
+"Infectious mononucleosis, unspecified",B27.90,Other,UMLS_2025AA_author_checked,false
+"Infectious mononucleosis, unspecified without complication",B27.90,Other,UMLS_2025AA_author_checked,false
+"Infectious mononucleosis, unspecified, without complication",B27.90,Other,UMLS_2025AA_author_checked,false
+Infectious pharyngitis/tonsillitis,J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Inflammatory bowel disease,K52.9,Other,UMLS_2025AA_author_checked,false
+Inflammatory bowel disease (Crohn's disease or Ulcerative colitis),K52.9,Other,UMLS_2025AA_author_checked,false
+Inflammatory bowel disease (Crohn's disease),K50.90,Other,UMLS_2025AA_author_checked,false
+Inflammatory bowel disease (Crohn's/ulcerative colitis),K52.9,Other,UMLS_2025AA_author_checked,false
+"Inflammatory bowel disease (e.g., Crohn's disease or ulcerative colitis)",K52.9,Other,UMLS_2025AA_author_checked,false
+"Inflammatory bowel disease (e.g., Crohn's disease or ulcerative colitis) flare",K52.9,Other,UMLS_2025AA_author_checked,false
+"Inflammatory bowel disease (e.g., Crohn's disease or ulcerative colitis) with flare",K52.9,Other,UMLS_2025AA_author_checked,false
+"Inflammatory bowel disease (e.g., Ulcerative colitis or Crohn's disease)",K52.9,Other,UMLS_2025AA_author_checked,false
+"Inflammatory bowel disease (e.g., ulcerative colitis, Crohn's disease)",K52.9,Other,UMLS_2025AA_author_checked,false
+"Inflammatory bowel disease (IBD), unspecified",K52.9,Other,UMLS_2025AA_author_checked,false
+Inflammatory bowel disease (ulcerative colitis flare),K51.90,Other,UMLS_2025AA_author_checked,false
+Inflammatory bowel disease (Ulcerative colitis),K51.90,Other,UMLS_2025AA_author_checked,false
+"Inflammatory bowel disease (Ulcerative colitis), unspecified",K51.90,Other,UMLS_2025AA_author_checked,false
+"Inflammatory bowel disease, unspecified",K52.9,Other,UMLS_2025AA_author_checked,false
+Inflammatory diarrhea,K52.9,Other,UMLS_2025AA_author_checked,false
+"Inflammatory disease of female pelvic organs, unspecified",N73.9,Other,UMLS_2025AA_author_checked,false
+"Inflammatory disease of prostate, unspecified",N41.9,Urinary Tract,UMLS_2025AA_author_checked,false
+Inflammatory disorder due to increased blood urate level,M10.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+Influenza,J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza (Flu),J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza (flu), unspecified virus with respiratory manifestations",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza (if considered in family),J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza (not in candidate set),J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza (seasonal flu),J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza due to identified influenza virus,J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza due to identified novel influenza A virus,J09.X2,Lower Respiratory,UMLS_2025AA_author_checked,false
+Influenza due to identified novel influenza A virus with other respiratory manifestations,J09.X2,Lower Respiratory,UMLS_2025AA_author_checked,false
+Influenza due to other identified influenza virus,J10.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza due to other identified influenza virus with other respiratory manifestations,J10.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza due to unidentified influenza virus,J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza due to unidentified influenza virus with other manifestations,J11.89,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza due to unidentified influenza virus with other respiratory manifestations,J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza with both respiratory and gastrointestinal symptoms,J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza with complications,J11.89,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza with Encephalopathy,J11.81,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza with gastrointestinal and respiratory manifestations,J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza with gastrointestinal and respiratory symptoms,J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza with gastrointestinal manifestations,J11.2,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza with gastrointestinal symptoms,J11.2,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza with other manifestations,J11.89,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza with other manifestations, virus not identified",J11.89,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza with other respiratory and gastrointestinal manifestations,J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza with other respiratory manifestations,J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza with other respiratory manifestations, unidentified virus",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza with other respiratory manifestations, unspecified",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza with other respiratory manifestations, unspecified influenza virus",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza with other respiratory manifestations, unspecified virus",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza with other respiratory manifestations, virus not identified",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza with pharyngitis,J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza with pneumonia,J11.00,Lower Respiratory,UMLS_2025AA_author_checked,false
+Influenza with respiratory and gastrointestinal manifestations,J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza with respiratory and gastrointestinal symptoms,J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza with respiratory and other manifestations,J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza with respiratory and systemic symptoms,J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza with respiratory manifestations,J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza with respiratory manifestations, unspecified",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza with respiratory manifestations, unspecified influenza virus",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza with respiratory manifestations, unspecified virus",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza with respiratory manifestations, virus not identified",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza with respiratory symptoms,J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza with Sinusitis,J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza, uncomplicated",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza, unidentified virus, with other respiratory manifestations",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza, unspecified",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza, unspecified (with other manifestations)",J11.89,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza, unspecified type, with other respiratory manifestations",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza, unspecified virus",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza, unspecified virus type",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza, unspecified virus with other respiratory and gastrointestinal symptoms",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza, unspecified virus with other respiratory manifestations",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza, unspecified virus, with other respiratory manifestations",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza, unspecified, uncomplicated",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza, unspecified, with other respiratory manifestations",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza, virus not identified",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza, virus not identified, with other respiratory manifestations",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza-like illness,J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza-like illness (not listed),J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza-like illness / influenza with respiratory manifestations,J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Influenza-like illness / influenza, unspecified",J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza/COVID,J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza/COVID (if included),J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza/COVID-like illness,J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Influenza/COVID-like viral syndrome,J11.1,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Injury of conjunctiva and corneal abrasion without foreign body, unspecified eye, initial encounter",S05.00XA,Other,UMLS_2025AA_author_checked,false
+Insect bite (nonvenomous) of face,S00.86XA,Dermatological,UMLS_2025AA_author_checked,false
+Insect Bite or Sting,T14.8,Dermatological,UMLS_2025AA_author_checked,false
+"Intellectual Developmental Disorder, X-Linked, Syndromic, Nascimento Type",F79,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Intellectual disabilities,F79,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Intellectual Disability,F79,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Intellectual Disability (Intellectual Developmental Disorder),F79,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Intellectual Disability (Intellectual Developmental Disorder), unspecified",F79,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Intellectual Disability, Unspecified",F79,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Interstitial cystitis,N30.10,Urinary Tract,UMLS_2025AA_author_checked,false
+Interstitial cystitis (bladder pain syndrome),N30.10,Urinary Tract,UMLS_2025AA_author_checked,false
+Interstitial cystitis (chronic),N30.10,Urinary Tract,UMLS_2025AA_author_checked,false
+Interstitial cystitis (chronic) without hematuria,N30.10,Urinary Tract,UMLS_2025AA_author_checked,false
+Interstitial cystitis (painful bladder syndrome),N30.10,Urinary Tract,UMLS_2025AA_author_checked,false
+Interstitial cystitis without hematuria,N30.10,Urinary Tract,UMLS_2025AA_author_checked,false
+"Interstitial cystitis, chronic",N30.10,Urinary Tract,UMLS_2025AA_author_checked,false
+"Interstitial cystitis, chronic, without hematuria",N30.10,Urinary Tract,UMLS_2025AA_author_checked,false
+Interstitial lung disease,J84.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+Interstitial lung disease (ILD),J84.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Interstitial lung disease, unspecified",J84.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Interstitial pulmonary disease, unspecified",J84.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+Intestinal obstruction,K56.60,Other,UMLS_2025AA_author_checked,false
+Intoxication,F10.929,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Intracerebral hemorrhage, unspecified",I61.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Intracranial and intraspinal phlebitis and thrombophlebitis,G08,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Intracranial and intraspinal phlebitis and thrombophlebitis (Cavernous sinus thrombosis),G08,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Intracranial and intraspinal phlebitis and thrombophlebitis (Septic cavernous sinus thrombosis),G08,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Intracranial hemorrhage,I62.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Intracranial neoplasm,D49.6,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Iridocyclitis (anterior uveitis), unspecified",H20.9,Other,UMLS_2025AA_author_checked,false
+Iridocyclitis (Uveitis),H20.9,Other,UMLS_2025AA_author_checked,false
+"Iridocyclitis, unspecified",H20.9,Other,UMLS_2025AA_author_checked,false
+Iritis,H20.9,Other,UMLS_2025AA_author_checked,false
+Iron deficiency anemia,D50.9,Haematological,UMLS_2025AA_author_checked,false
+"Iron deficiency anemia, unspecified",D50.9,Haematological,UMLS_2025AA_author_checked,false
+Irritable bowel syndrome,K58.9,Other,UMLS_2025AA_author_checked,false
+Irritable Bowel Syndrome (IBS),K58.9,Other,UMLS_2025AA_author_checked,false
+Irritable bowel syndrome (IBS) with constipation,K58.1,Other,UMLS_2025AA_author_checked,false
+Irritable bowel syndrome (IBS) with diarrhea,K58.0,Other,UMLS_2025AA_author_checked,false
+Irritable bowel syndrome with constipation,K58.1,Other,UMLS_2025AA_author_checked,false
+Irritable bowel syndrome with diarrhea,K58.0,Other,UMLS_2025AA_author_checked,false
+Irritable bowel syndrome with mucus,K58.9,Other,UMLS_2025AA_author_checked,false
+Irritable bowel syndrome with predominant diarrhea (IBS-D),K58.0,Other,UMLS_2025AA_author_checked,false
+"Irritable bowel syndrome, unspecified",K58.9,Other,UMLS_2025AA_author_checked,false
+Irritant contact dermatitis,L24.9,Dermatological,UMLS_2025AA_author_checked,false
+"Irritant contact dermatitis, unspecified cause",L24.9,Dermatological,UMLS_2025AA_author_checked,false
+Ischemic heart disease,I25.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Ischemic stroke,I63.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Ischemic stroke (cerebrovascular accident),I63.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Keratitis, unspecified",H16.9,Other,UMLS_2025AA_author_checked,false
+Kidney Infection,N10,Urinary Tract,UMLS_2025AA_author_checked,false
+Kidney Stone,N20.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Kidney Stones,N20.0,Urinary Tract,UMLS_2025AA_author_checked,false
+KTCN3,R69,Other,UMLS_2025AA_author_checked,false
+Language Disorder,F80.2,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Laryngitis,J04.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Laryngitis and tracheitis, unspecified",J04.2,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Laryngitis, unspecified",J04.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Laryngotracheitis, unspecified",J04.2,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Learning Disability,F81.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Learning Disorder,F81.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Left heart failure,I50.1,Cardiovascular,UMLS_2025AA_author_checked,false
+Left ventricular failure,I50.1,Cardiovascular,UMLS_2025AA_author_checked,false
+Left ventricular failure (acute),I50.1,Cardiovascular,UMLS_2025AA_author_checked,false
+Left ventricular failure (systolic heart failure),I50.20,Cardiovascular,UMLS_2025AA_author_checked,false
+Left ventricular failure with diastolic dysfunction,I50.30,Cardiovascular,UMLS_2025AA_author_checked,false
+"Left ventricular failure, unspecified",I50.1,Cardiovascular,UMLS_2025AA_author_checked,false
+Left ventricular systolic (heart) failure,I50.20,Cardiovascular,UMLS_2025AA_author_checked,false
+Left ventricular systolic dysfunction (heart failure with reduced ejection fraction),I50.20,Cardiovascular,UMLS_2025AA_author_checked,false
+Left ventricular systolic heart failure,I50.20,Cardiovascular,UMLS_2025AA_author_checked,false
+Left-sided heart failure,I50.1,Cardiovascular,UMLS_2025AA_author_checked,false
+Legionnaires' disease,A48.1,Lower Respiratory,UMLS_2025AA_author_checked,false
+Lewy Body Dementia,G31.83,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Lewy body disease,G31.83,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Lipomatosis dolorosa,E88.2,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Liver cirrhosis,K74.60,Other,UMLS_2025AA_author_checked,false
+"Localized bacterial infection (e.g., streptococcal pharyngitis)",J02.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Localized bacterial lymphadenitis,L04.9,Dermatological,UMLS_2025AA_author_checked,false
+Localized enlarged lymph nodes,R59.0,Haematological,UMLS_2025AA_author_checked,false
+Localized enlarged lymph nodes (lymphadenopathy),R59.0,Haematological,UMLS_2025AA_author_checked,false
+Localized enlarged lymph nodes (unspecified lymphadenopathy),R59.0,Haematological,UMLS_2025AA_author_checked,false
+"Localized swelling, mass and lump of head (facial swelling)",R22.0,Other,UMLS_2025AA_author_checked,false
+Loss of appetite,R63.0,Other,UMLS_2025AA_author_checked,false
+"Lower abdominal pain, unspecified",R10.30,Other,UMLS_2025AA_author_checked,false
+"Lower urinary tract infection, site not specified",N39.0,Urinary Tract,UMLS_2025AA_author_checked,false
+"Lower urinary tract infection, unspecified",N39.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Ludwig's angina,K12.2,Dental,UMLS_2025AA_author_checked,false
+Lupus,M32.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+Lyme arthritis,A69.23,Musculoskeletal,UMLS_2025AA_author_checked,false
+Lyme disease,A69.20,Other,UMLS_2025AA_author_checked,false
+"Lyme disease, unspecified",A69.20,Other,UMLS_2025AA_author_checked,false
+Lymphadenitis,I88.9,Haematological,UMLS_2025AA_author_checked,false
+Lymphadenitis of face,L04.0,Dermatological,UMLS_2025AA_author_checked,false
+"Lymphadenitis, unspecified",I88.9,Haematological,UMLS_2025AA_author_checked,false
+"Lymphadenopathy, unspecified",R59.9,Haematological,UMLS_2025AA_author_checked,false
+Lymphoma,C85.90,Haematological,UMLS_2025AA_author_checked,false
+"Lymphoma (e.g., Hodgkin or non-Hodgkin)",C85.90,Haematological,UMLS_2025AA_author_checked,false
+"Lymphoma (e.g., non-Hodgkin lymphoma)",C85.90,Haematological,UMLS_2025AA_author_checked,false
+Lymphoma (Non-Hodgkin),C85.90,Haematological,UMLS_2025AA_author_checked,false
+Lymphoma (unspecified),C85.90,Haematological,UMLS_2025AA_author_checked,false
+"Lymphoma, unspecified",C85.90,Haematological,UMLS_2025AA_author_checked,false
+Major Depressive Disorder,F32.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Major depressive disorder (pseudodementia),F32.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Major Depressive Disorder with Anxiety,F32.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Major Depressive Disorder with Anxiety and Somatic Symptoms,F32.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Major depressive disorder with cognitive disturbances,F32.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Major depressive disorder with cognitive impairment,F32.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Major Depressive Disorder, Recurrent, Moderate",F33.1,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Major Depressive Disorder, Single Episode",F32.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Major depressive disorder, single episode, moderate",F32.1,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Major depressive disorder, single episode, severe",F32.2,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Major depressive disorder, single episode, severe with psychotic features",F32.3,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Major depressive disorder, single episode, unspecified",F32.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Major depressive disorder, unspecified",F32.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Major neurocognitive disorder,F03.90,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Major neurocognitive disorder (dementia),F03.90,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Major neurocognitive disorder (Dementia), unspecified",F03.90,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Major neurocognitive disorder due to Alzheimer's disease,F02.80,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Major neurocognitive disorder due to another medical condition,F02.80,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Major neurocognitive disorder due to another medical condition (e.g., Lewy body dementia)",F02.80,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Major neurocognitive disorder due to traumatic brain injury,F02.80,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Major neurocognitive disorder due to vascular disease,F01.50,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Malaise,R53.81,Other,UMLS_2025AA_author_checked,false
+Malaise and fatigue,R53.81,Other,UMLS_2025AA_author_checked,false
+"Malaise and fatigue, unspecified",R53.83,Other,UMLS_2025AA_author_checked,false
+Malaria,B54,Other,UMLS_2025AA_author_checked,false
+"Male hypogonadism, unspecified",E29.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Malignant neoplasm of brain, unspecified",C71.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Malignant neoplasm of bronchus and lung, unspecified",C34.90,Lower Respiratory,UMLS_2025AA_author_checked,false
+Malignant neoplasm of colon,C18.9,Other,UMLS_2025AA_author_checked,false
+Malignant neoplasm of esophagus,C15.9,Other,UMLS_2025AA_author_checked,false
+"Malignant neoplasm of esophagus, unspecified",C15.9,Other,UMLS_2025AA_author_checked,false
+Malignant neoplasm of oropharynx,C10.9,Other,UMLS_2025AA_author_checked,false
+"Malignant neoplasm of oropharynx, unspecified",C10.9,Other,UMLS_2025AA_author_checked,false
+"Malignant neoplasm of stomach, unspecified",C16.9,Other,UMLS_2025AA_author_checked,false
+Malignant neoplasm of unspecified site,C80.1,Other,UMLS_2025AA_author_checked,false
+"Malignant neoplasm of unspecified site, unspecified",C80.1,Other,UMLS_2025AA_author_checked,false
+"Malignant neoplasm, unspecified",C80.1,Other,UMLS_2025AA_author_checked,false
+Maxillary Sinusitis,J01.00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Measles,B05.9,Other,UMLS_2025AA_author_checked,false
+Measles (Rubeola),B05.9,Other,UMLS_2025AA_author_checked,false
+Measles without complication,B05.9,Other,UMLS_2025AA_author_checked,false
+Medication adverse effect,T88.7XXA,Other,UMLS_2025AA_author_checked,false
+Medication effect,T88.7XXA,Other,UMLS_2025AA_author_checked,false
+Medication side effect / adverse drug reaction,T88.7XXA,Other,UMLS_2025AA_author_checked,false
+Medication side effects / Polypharmacy adverse drug reaction,T88.7XXA,Other,UMLS_2025AA_author_checked,false
+Meningitis,G03.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Meningitis (viral or bacterial),G03.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Meningitis (viral or bacterial, if suspected)",G03.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Meningitis or encephalitis,G03.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Meningitis, unspecified",G03.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Menopausal and female climacteric states,N95.1,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Metabolic disturbance,E88.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Metabolic encephalopathy,G93.41,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Metabolic encephalopathy (e.g., hypoglycemia, hepatic encephalopathy)",G93.41,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Metabolic encephalopathy (e.g., respiratory acidosis)",G93.41,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Metabolic Syndrome,E88.81,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Migraine,G43.909,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Migraine headache,G43.909,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Migraine with associated nasal symptoms,G43.909,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Migraine with associated symptoms,G43.909,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Migraine with aura,G43.109,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Migraine with aura (possible sinus involvement),G43.109,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Migraine with aura, intractable",G43.119,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Migraine with aura, not intractable",G43.109,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Migraine with aura, not intractable, without status migrainosus",G43.109,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Migraine with aura, unspecified",G43.109,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Migraine with cranial autonomic symptoms,G43.909,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Migraine with photophobia,G43.909,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Migraine with sinus symptoms,G43.909,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Migraine with sinus symptoms (sinus headache),G43.909,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Migraine without aura,G43.009,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Migraine without aura, intractable, with status migrainosus",G43.011,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Migraine without aura, not intractable, without status migrainosus",G43.009,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Migraine without status migrainosus, not intractable",G43.009,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Migraine, unspecified",G43.909,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Migraine, unspecified, not intractable",G43.909,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Migraine, unspecified, not intractable, without status migrainosus",G43.909,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Mild cognitive impairment,G31.84,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Mild cognitive impairment due to Alzheimer's disease,G31.84,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Mild cognitive impairment of uncertain or unknown etiology,G31.84,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Mild cognitive impairment, amnestic type",G31.84,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Mild cognitive impairment, so stated",G31.84,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Mild cognitive impairment, unspecified",G31.84,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Mitral valve disease (e.g., mitral stenosis/regurgitation)",I05.9,Cardiovascular,UMLS_2025AA_author_checked,false
+"Mitral valve disorder (e.g., mitral stenosis/regurgitation)",I34.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Mitral valve regurgitation,I34.0,Cardiovascular,UMLS_2025AA_author_checked,false
+Mitral valve stenosis,I05.0,Cardiovascular,UMLS_2025AA_author_checked,false
+Mixed Receptive-Expressive Language Disorder,F80.2,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Mononucleosis,B27.90,Other,UMLS_2025AA_author_checked,false
+"Mononucleosis, Unspecified",B27.90,Other,UMLS_2025AA_author_checked,false
+Multiple sclerosis,G35,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Multiple sclerosis (acute exacerbation),G35,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Mumps,B26.9,Other,UMLS_2025AA_author_checked,false
+Mumps (infectious parotitis),B26.9,Other,UMLS_2025AA_author_checked,false
+Mumps (parotitis),B26.9,Other,UMLS_2025AA_author_checked,false
+Mumps (viral parotitis),B26.9,Other,UMLS_2025AA_author_checked,false
+Mumps meningitis,B26.1,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Mumps with viral meningitis,B26.1,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Mumps without complication,B26.9,Other,UMLS_2025AA_author_checked,false
+"Mumps, unspecified",B26.9,Other,UMLS_2025AA_author_checked,false
+Musculoskeletal chest pain,M79.1,Musculoskeletal,UMLS_2025AA_author_checked,false
+Musculoskeletal chest pain (costochondritis),M94.0,Musculoskeletal,UMLS_2025AA_author_checked,false
+"Musculoskeletal chest pain (e.g., costochondritis)",M94.0,Musculoskeletal,UMLS_2025AA_author_checked,false
+Musculoskeletal Pain,M79.1,Musculoskeletal,UMLS_2025AA_author_checked,false
+"Musculoskeletal pain, unspecified",M79.1,Musculoskeletal,UMLS_2025AA_author_checked,false
+Myalgia,M79.10,Musculoskeletal,UMLS_2025AA_author_checked,false
+"Myalgia (body aches), unspecified site",M79.10,Musculoskeletal,UMLS_2025AA_author_checked,false
+Myalgia (muscle aches),M79.10,Musculoskeletal,UMLS_2025AA_author_checked,false
+"Myalgia and myositis, unspecified",M79.10,Musculoskeletal,UMLS_2025AA_author_checked,false
+"Myalgia, unspecified",M79.10,Musculoskeletal,UMLS_2025AA_author_checked,false
+"Myalgia, unspecified site",M79.10,Musculoskeletal,UMLS_2025AA_author_checked,false
+Myalgic encephalomyelitis/chronic fatigue syndrome,G93.32,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Myasthenia gravis,G70.00,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Myasthenia gravis without acute exacerbation,G70.00,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Mycoplasma pneumonia,J15.7,Lower Respiratory,UMLS_2025AA_author_checked,false
+Myocardial Infarction,I21.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Nasal congestion,R09.81,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Nasal congestion / chronic upper airway obstruction (deviated nasal septum),J34.2,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Nasal Polyp,J33.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Nasal polyp, unspecified",J33.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Nasal polyps,J33.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Nausea,R11.0,Other,UMLS_2025AA_author_checked,false
+"Nausea with vomiting, unspecified",R11.2,Other,UMLS_2025AA_author_checked,false
+Nephritis,N05.9,Urinary Tract,UMLS_2025AA_author_checked,false
+Nephrolithiasis,N20.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Nephrolithiasis (Kidney stones),N20.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Nephrolithiasis (kidney/ureteral stone),N20.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Nephrolithiasis (urinary calculus),N20.9,Urinary Tract,UMLS_2025AA_author_checked,false
+Nephrotic Syndrome,N04.9,Urinary Tract,UMLS_2025AA_author_checked,false
+Nephrotic syndrome with edema,N04.9,Urinary Tract,UMLS_2025AA_author_checked,false
+Nephrotic syndrome with unspecified morphologic changes,N04.9,Urinary Tract,UMLS_2025AA_author_checked,false
+Nephrotic syndrome with unspecified pathological lesion,N04.9,Urinary Tract,UMLS_2025AA_author_checked,false
+"Nephrotic syndrome, unspecified",N04.9,Urinary Tract,UMLS_2025AA_author_checked,false
+Neurocognitive disorder due to another medical condition,F09,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Neurodegenerative Disorder,G31.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Neurologic disease (unspecified),G96.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Non-allergic rhinitis (vasomotor rhinitis),J30.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Non-allergic rhinitis with eosinophilia syndrome (NARES),J31.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Non-Hodgkin lymphoma,C85.90,Haematological,UMLS_2025AA_author_checked,false
+"Non-Hodgkin lymphoma, unspecified",C85.90,Haematological,UMLS_2025AA_author_checked,false
+"Non-Hodgkin lymphoma, unspecified, unspecified site",C85.90,Haematological,UMLS_2025AA_author_checked,false
+Non-specific viral syndrome,B34.9,Other,UMLS_2025AA_author_checked,false
+Nonallergic rhinitis,J30.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Nonallergic rhinitis (vasomotor rhinitis),J30.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Nonallergic rhinitis with eosinophilia syndrome (NARES),J30.81,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Nonallergic rhinitis, unspecified",J30.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Noninfective gastroenteritis and colitis, unspecified",K52.9,Other,UMLS_2025AA_author_checked,false
+Nonrheumatic mitral (valve) insufficiency,I34.0,Cardiovascular,UMLS_2025AA_author_checked,false
+Nonspecific (localized) enlarged lymph nodes,R59.0,Haematological,UMLS_2025AA_author_checked,false
+"Nonspecific lymphadenitis, unspecified",I88.9,Haematological,UMLS_2025AA_author_checked,false
+Nonspecific lymphadenopathy,R59.9,Haematological,UMLS_2025AA_author_checked,false
+Nonspecific urethritis,N34.1,Urinary Tract,UMLS_2025AA_author_checked,false
+"Nontraumatic intracerebral hemorrhage, unspecified",I61.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Nontraumatic intracranial hemorrhage,I62.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Nontraumatic intracranial hemorrhage, unspecified",I62.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Nontraumatic subarachnoid hemorrhage, unspecified",I60.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Normal pressure hydrocephalus,G91.2,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Norovirus enteritis,A08.11,Other,UMLS_2025AA_author_checked,false
+Norovirus infection,A08.11,Other,UMLS_2025AA_author_checked,false
+Nucleotide binding oligomerization domain containing 2-associated autoinflammatory disease (disorder),M04.8,Other,UMLS_2025AA_author_checked,false
+Obesity,E66.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Obesity Hypoventilation Syndrome,E66.2,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Obesity, unspecified",E66.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Obstructive Sleep Apnea,G47.33,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Obstructive sleep apnea (adult),G47.33,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Obstructive sleep apnea (adult, pediatric)",G47.33,Lower Respiratory,UMLS_2025AA_author_checked,false
+Obstructive Sleep Apnea (OSA),G47.33,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Ocular surface disease (e.g., dry eye, corneal abrasion)",H04.129,Other,UMLS_2025AA_author_checked,false
+Opioid abuse,F11.10,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Opioid dependence,F11.20,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Opioid dependence with intoxication,F11.22,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Opioid dependence with intoxication, uncomplicated",F11.220,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Opioid dependence with withdrawal,F11.23,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Opioid dependence, uncomplicated",F11.20,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Opioid intoxication,F11.929,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Opioid intoxication / opioid-induced adverse effects,F11.929,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Opioid intoxication or overdose,T40.2X1A,Other,UMLS_2025AA_author_checked,false
+Opioid intoxication or overdose with respiratory depression,T40.2X1A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Opioid intoxication with delirium,F11.921,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Opioid intoxication/overdose,T40.2X1A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Opioid or sedative overdose with respiratory depression,T40.2X1A,Other,UMLS_2025AA_author_checked,false
+Opioid overdose,T40.2X1A,Other,UMLS_2025AA_author_checked,false
+Opioid overdose (accidental poisoning by opioids),T40.2X1A,Other,UMLS_2025AA_author_checked,false
+Opioid overdose / opioid poisoning with respiratory depression,T40.2X1A,Other,UMLS_2025AA_author_checked,false
+Opioid overdose or toxicity,T40.2X1A,Other,UMLS_2025AA_author_checked,false
+Opioid overdose/poisoning,T40.2X1A,Other,UMLS_2025AA_author_checked,false
+Opioid poisoning/toxicity,T40.2X1A,Other,UMLS_2025AA_author_checked,false
+Opioid toxicity,T40.2X1A,Other,UMLS_2025AA_author_checked,false
+Opioid toxicity/poisoning,T40.2X1A,Other,UMLS_2025AA_author_checked,false
+Opioid use disorder,F11.20,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Opioid use, unspecified with intoxication, unspecified",F11.929,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Opioid use, unspecified with withdrawal",F11.93,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Opioid withdrawal,F11.23,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Optic Neuritis,H46.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Oral or pharyngeal cancer,C14.0,Other,UMLS_2025AA_author_checked,false
+Oral Pharyngeal Cancer,C10.9,Other,UMLS_2025AA_author_checked,false
+Orbital cellulitis,H05.019,Other,UMLS_2025AA_author_checked,false
+Orbital cellulitis (complication of sinusitis),H05.011,Other,UMLS_2025AA_author_checked,false
+Orbital cellulitis (if facial swelling involves periorbital area),H05.019,Other,UMLS_2025AA_author_checked,false
+Orbital cellulitis (if facial swelling is periorbital),H05.019,Other,UMLS_2025AA_author_checked,false
+Orbital cellulitis (if swelling is periorbital),H05.019,Other,UMLS_2025AA_author_checked,false
+"Orbital cellulitis, unspecified",H05.019,Other,UMLS_2025AA_author_checked,false
+"Orbital cellulitis, unspecified orbit",H05.019,Other,UMLS_2025AA_author_checked,false
+Orbital or periorbital cellulitis,H05.019,Other,UMLS_2025AA_author_checked,false
+Oropharyngeal dysphagia,R13.12,Other,UMLS_2025AA_author_checked,false
+"Oropharyngeal dysphagia (e.g., neurologic or structural cause)",R13.10,Other,UMLS_2025AA_author_checked,false
+"Oropharyngeal dysphagia (e.g., neuromuscular cause)",R13.11,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Oropharyngeal squamous cell carcinoma,C10.9,Other,UMLS_2025AA_author_checked,false
+Osteoarthritis,M19.90,Musculoskeletal,UMLS_2025AA_author_checked,false
+Osteoarthritis of hip,M16.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+Osteoarthritis of joint of hand,M19.049,Musculoskeletal,UMLS_2025AA_author_checked,false
+Osteoarthritis of knee,M17.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+"Osteoarthritis, unspecified",M19.90,Musculoskeletal,UMLS_2025AA_author_checked,false
+"Osteoarthritis, unspecified site",M19.90,Musculoskeletal,UMLS_2025AA_author_checked,false
+Other,R69,Other,UMLS_2025AA_author_checked,false
+Other abnormalities of breathing,R06.89,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Other abnormalities of urination (frequency), polyuria",R35.8,Urinary Tract,UMLS_2025AA_author_checked,false
+Other causes of fatigue,R53.83,Other,UMLS_2025AA_author_checked,false
+Other chest pain,R07.89,Cardiovascular,UMLS_2025AA_author_checked,false
+Other dementia types,F03.90,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Other difficulties with micturition (urinary urgency),R39.15,Urinary Tract,UMLS_2025AA_author_checked,false
+Other fatigue,R53.83,Other,UMLS_2025AA_author_checked,false
+Other forms of dyspnea,R06.09,Lower Respiratory,UMLS_2025AA_author_checked,false
+Other forms of dyspnea (dyspnea on exertion),R06.09,Lower Respiratory,UMLS_2025AA_author_checked,false
+Other frontotemporal neurocognitive disorder,G31.09,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Other general symptoms and signs,R68.89,Other,UMLS_2025AA_author_checked,false
+Other iridocyclitis (uveitis/iritis),H20.9,Other,UMLS_2025AA_author_checked,false
+Other malaise,R53.81,Other,UMLS_2025AA_author_checked,false
+Other malaise and fatigue,R53.81,Other,UMLS_2025AA_author_checked,false
+"Other nonspecific fatigue causes (e.g., anemia, depression, chronic disease)",R53.83,Other,UMLS_2025AA_author_checked,false
+"Other nonspecific fatigue causes (e.g., anemia, depression, sleep disorder)",R53.83,Other,UMLS_2025AA_author_checked,false
+Other photophobia-related disorders,H53.14,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Other pulmonary embolism without acute cor pulmonale,I26.99,Cardiovascular,UMLS_2025AA_author_checked,false
+Other respiratory infection,J98.8,Lower Respiratory,UMLS_2025AA_author_checked,false
+Other seasonal allergic rhinitis,J30.2,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Other specified acute lower respiratory infections,J22,Lower Respiratory,UMLS_2025AA_author_checked,false
+Other specified anxiety disorder,F41.8,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Other specified arthritis,M13.80,Musculoskeletal,UMLS_2025AA_author_checked,false
+Other specified disorders of bladder,N32.89,Urinary Tract,UMLS_2025AA_author_checked,false
+Other specified disorders of nose and nasal sinuses,J34.89,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Other specified disorders of urinary system,N39.8,Urinary Tract,UMLS_2025AA_author_checked,false
+Other specified disorders of urinary system (urinary frequency),R35.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Other specified disorders of urinary system (urinary urgency),R39.15,Urinary Tract,UMLS_2025AA_author_checked,false
+Other specified headache syndrome,G44.89,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Other specified headache syndromes,G44.89,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Other specified mental disorder due to known physiological condition,F09,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Other specified viral infections characterized by skin and mucous membrane lesions,B08.8,Dermatological,UMLS_2025AA_author_checked,false
+"Other symbolic dysfunctions, not elsewhere classified",R48.8,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Other symptoms and signs involving cognitive functions and awareness,R41.89,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Other viral infections characterized by skin and mucous membrane lesions, unspecified",B09,Dermatological,UMLS_2025AA_author_checked,false
+Ovarian Cyst,N83.20,Other,UMLS_2025AA_author_checked,false
+Overactive bladder,N32.81,Urinary Tract,UMLS_2025AA_author_checked,false
+Overactive bladder syndrome,N32.81,Urinary Tract,UMLS_2025AA_author_checked,false
+"Overactive bladder, unspecified",N32.81,Urinary Tract,UMLS_2025AA_author_checked,false
+Overweight and obesity,E66.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Pain in throat,R07.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Pain in unspecified joint,M25.50,Musculoskeletal,UMLS_2025AA_author_checked,false
+Pain in unspecified joint (Arthralgia),M25.50,Musculoskeletal,UMLS_2025AA_author_checked,false
+Panic disorder,F41.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Panic disorder / anxiety-related chest pain,F41.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Panic disorder [episodic paroxysmal anxiety],F41.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Panic disorder, unspecified",F41.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Paralysis of diaphragm,J98.6,Lower Respiratory,UMLS_2025AA_author_checked,false
+Paroxysmal dystonic choreoathetosis with episodic ataxia and spasticity,G24.8,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Pelger-Huet-Like Anomaly and Episodic Fever with Abdominal Pain,R50.9,Other,UMLS_2025AA_author_checked,false
+Pelvic and perineal pain,R10.2,Other,UMLS_2025AA_author_checked,false
+Pelvic inflammatory disease,N73.9,Other,UMLS_2025AA_author_checked,false
+"Pelvic inflammatory disease, unspecified",N73.9,Other,UMLS_2025AA_author_checked,false
+Perennial allergic rhinitis,J30.89,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Perennial allergic rhinitis with seasonal variation,J30.2,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Periapical (dental) abscess,K04.7,Dental,UMLS_2025AA_author_checked,false
+Periapical (dental) abscess without sinus,K04.7,Dental,UMLS_2025AA_author_checked,false
+Periapical abscess,K04.7,Dental,UMLS_2025AA_author_checked,false
+Periapical abscess (dental abscess),K04.7,Dental,UMLS_2025AA_author_checked,false
+Periapical abscess (dental infection),K04.7,Dental,UMLS_2025AA_author_checked,false
+Periapical abscess without sinus,K04.7,Dental,UMLS_2025AA_author_checked,false
+Periapical abscess without sinus (dental abscess),K04.7,Dental,UMLS_2025AA_author_checked,false
+Periorbital (orbital) cellulitis,H05.019,Other,UMLS_2025AA_author_checked,false
+Periorbital (preseptal) cellulitis,L03.213,Dermatological,UMLS_2025AA_author_checked,false
+Periorbital cellulitis,L03.213,Dermatological,UMLS_2025AA_author_checked,false
+Periorbital cellulitis (if facial swelling is localized),L03.213,Dermatological,UMLS_2025AA_author_checked,false
+Periorbital/facial cellulitis,L03.211,Dermatological,UMLS_2025AA_author_checked,false
+Periorbital/orbital cellulitis,L03.213,Dermatological,UMLS_2025AA_author_checked,false
+Peritonsillar abscess,J36,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Personality change due to known physiological condition,F07.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Personality disorder, unspecified",F60.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Pertussis,A37.90,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Pervasive Developmental Disorder, Unspecified",F84.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+PGM1-related congenital disorder of glycosylation,E74.818,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Pharyngitis,J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Pharyngitis (sore throat),J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Pharyngitis, acute",J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Pharyngitis, unspecified",J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Pharyngoconjunctival Fever,B30.2,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Pharyngoconjunctival fever (Adenovirus),B30.2,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Photophobia,H53.14,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Photophobia (visual discomfort), unspecified eye",H53.14,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Photophobia / visual discomfort,H53.14,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Photophobia due to acute iritis,H20.00,Other,UMLS_2025AA_author_checked,false
+Photophobia due to eye strain or refractive error,H53.14,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Photophobia due to other disorders of the eye,H53.14,Other,UMLS_2025AA_author_checked,false
+"Photophobia, unspecified",H53.14,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Photophobia, unspecified eye",H53.149,Other,UMLS_2025AA_author_checked,false
+Physical deconditioning / malaise,R53.81,Other,UMLS_2025AA_author_checked,false
+"Pituitary Dysfunction, unspecified",E23.7,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Pleural effusion,J90,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Pleural effusion, not elsewhere classified",J90,Lower Respiratory,UMLS_2025AA_author_checked,false
+Pneumonia,J18.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+Pneumonia due to adenovirus,J12.0,Lower Respiratory,UMLS_2025AA_author_checked,false
+Pneumonia due to other specified infectious organism,J16.8,Lower Respiratory,UMLS_2025AA_author_checked,false
+Pneumonia with volume overload,J18.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Pneumonia, unspecified",J18.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Pneumonia, unspecified organism",J18.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Poisoning by benzodiazepines, accidental, initial encounter",T42.4X1A,Other,UMLS_2025AA_author_checked,false
+"Poisoning by other opioids, accidental (unintentional), initial encounter",T40.2X1A,Other,UMLS_2025AA_author_checked,false
+Polycystic ovarian syndrome,E28.2,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Polycystic ovary syndrome,E28.2,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Polycystic Ovary Syndrome (PCOS),E28.2,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Post-nasal drip syndrome,R09.82,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Post-Traumatic Stress Disorder,F43.10,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Postconcussion syndrome,F07.81,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Postconcussional syndrome,F07.81,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Postconcussive Syndrome,F07.81,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Posterior reversible encephalopathy syndrome,I67.83,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Posterior reversible encephalopathy syndrome (PRES),I67.83,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Postnasal drip syndrome,R09.82,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Postural Orthostatic Tachycardia Syndrome (POTS),I49.8,Cardiovascular,UMLS_2025AA_author_checked,false
+Pregnancy (early),Z34.90,Other,UMLS_2025AA_author_checked,false
+"Pregnancy (early, if applicable)",Z33.1,Other,UMLS_2025AA_author_checked,false
+Pregnancy with nausea and vomiting,O21.0,Other,UMLS_2025AA_author_checked,false
+Pregnancy-Related Morning Sickness,O21.0,Other,UMLS_2025AA_author_checked,false
+Pregnancy-related nausea and vomiting,O21.9,Other,UMLS_2025AA_author_checked,false
+"Pregnant state, incidental",Z33.1,Other,UMLS_2025AA_author_checked,false
+Premenstrual dysphoric disorder,F32.81,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Premenstrual dysphoric disorder (PMDD),F32.81,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Premenstrual syndrome,N94.3,Other,UMLS_2025AA_author_checked,false
+Premenstrual tension syndrome,N94.3,Other,UMLS_2025AA_author_checked,false
+Preseptal cellulitis,H05.019,Dermatological,UMLS_2025AA_author_checked,false
+Primary (simple) snoring,R06.83,Other,UMLS_2025AA_author_checked,false
+Primary adrenocortical insufficiency (Addison's disease),E27.1,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Primary angle-closure glaucoma, acute",H40.211,Other,UMLS_2025AA_author_checked,false
+Primary fibromyalgia syndrome,M79.7,Musculoskeletal,UMLS_2025AA_author_checked,false
+Primary Hypertrophic Osteoarthropathy,M89.40,Musculoskeletal,UMLS_2025AA_author_checked,false
+"Primary Hypertrophic Osteoarthropathy, Autosomal Recessive Type 1",M89.40,Musculoskeletal,UMLS_2025AA_author_checked,false
+Primary progressive aphasia,G31.01,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Primary psychiatric disorder,F99,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Primary Snoring,R06.83,Other,UMLS_2025AA_author_checked,false
+Primary Snoring (Simple Snoring),R06.83,Other,UMLS_2025AA_author_checked,false
+Propionic acidemia,E71.121,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Prostatitis,N41.9,Urinary Tract,UMLS_2025AA_author_checked,false
+"Prostatitis, unspecified",N41.9,Urinary Tract,UMLS_2025AA_author_checked,false
+"Pruritus, unspecified",L29.9,Dermatological,UMLS_2025AA_author_checked,false
+Psoriasis,L40.9,Dermatological,UMLS_2025AA_author_checked,false
+"Psoriasis, unspecified",L40.9,Dermatological,UMLS_2025AA_author_checked,false
+Pulmonary edema,J81.1,Lower Respiratory,UMLS_2025AA_author_checked,false
+Pulmonary edema due to heart disease,I50.1,Cardiovascular,UMLS_2025AA_author_checked,false
+"Pulmonary edema, unspecified",J81.1,Lower Respiratory,UMLS_2025AA_author_checked,false
+Pulmonary embolism,I26.99,Cardiovascular,UMLS_2025AA_author_checked,false
+Pulmonary embolism without acute cor pulmonale,I26.99,Cardiovascular,UMLS_2025AA_author_checked,false
+"Pulmonary embolism, unspecified",I26.99,Cardiovascular,UMLS_2025AA_author_checked,false
+Pulmonary emphysema,J43.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+Pulmonary fibrosis,J84.10,Lower Respiratory,UMLS_2025AA_author_checked,false
+Pulmonary fibrosis (idiopathic),J84.112,Lower Respiratory,UMLS_2025AA_author_checked,false
+Pulmonary fibrosis (interstitial lung disease),J84.10,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Pulmonary heart disease, unspecified",I27.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Pulmonary hypertension,I27.20,Cardiovascular,UMLS_2025AA_author_checked,false
+"Pulmonary hypertension, unspecified",I27.20,Cardiovascular,UMLS_2025AA_author_checked,false
+Pyelonephritis,N12,Urinary Tract,UMLS_2025AA_author_checked,false
+Pyelonephritis (Kidney infection),N12,Urinary Tract,UMLS_2025AA_author_checked,false
+Rash and other nonspecific skin eruption,R21,Dermatological,UMLS_2025AA_author_checked,false
+Reactive arthritis,M02.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+"Reactive arthritis, unspecified site",M02.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+"Reactive arthropathy, unspecified",M02.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+Reactive attachment disorder of childhood,F94.1,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Reactive Lymphadenitis,I88.9,Haematological,UMLS_2025AA_author_checked,false
+Receptive Language Disorder,F80.2,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Recurrent urinary tract infection,N39.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Renal abscess,N15.1,Urinary Tract,UMLS_2025AA_author_checked,false
+Renal Colic,N23,Urinary Tract,UMLS_2025AA_author_checked,false
+"Renal colic, unspecified",N23,Urinary Tract,UMLS_2025AA_author_checked,false
+Renal Failure,N19,Urinary Tract,UMLS_2025AA_author_checked,false
+"Renal failure, unspecified",N19,Urinary Tract,UMLS_2025AA_author_checked,false
+Renal stone with infection,N20.0,Urinary Tract,UMLS_2025AA_author_checked,false
+"Respiratory abnormality, unspecified",R06.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+Respiratory acidosis,E87.2,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Respiratory failure with hypercapnia (CO2 retention causing encephalopathy),J96.92,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Respiratory failure, unspecified",J96.90,Lower Respiratory,UMLS_2025AA_author_checked,false
+Respiratory Syncytial Virus (RSV),B97.4,Lower Respiratory,UMLS_2025AA_author_checked,false
+Respiratory Syncytial Virus (RSV) Infection,B97.4,Lower Respiratory,UMLS_2025AA_author_checked,false
+Respiratory syncytial virus (RSV) pneumonia,J12.1,Lower Respiratory,UMLS_2025AA_author_checked,false
+Respiratory syncytial virus infection,B97.4,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Retention of urine, unspecified",R33.9,Urinary Tract,UMLS_2025AA_author_checked,false
+Retropharyngeal abscess,J39.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Retropharyngeal and parapharyngeal abscess,J39.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Reversible cognitive impairment,R41.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Rheumatoid arthritis,M06.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+"Rheumatoid arthritis, unspecified",M06.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+Rhinocerebral mucormycosis,B46.1,Other,UMLS_2025AA_author_checked,false
+Rosacea,L71.9,Dermatological,UMLS_2025AA_author_checked,false
+"Salivary gland disorder (e.g., sialadenitis or obstruction)",K11.9,Dental,UMLS_2025AA_author_checked,false
+"Salivary gland disorder (e.g., sialadenitis)",K11.20,Dental,UMLS_2025AA_author_checked,false
+Salmonella enteritis,A02.0,Other,UMLS_2025AA_author_checked,false
+Salmonella gastroenteritis,A02.0,Other,UMLS_2025AA_author_checked,false
+Salmonella Infection,A02.9,Other,UMLS_2025AA_author_checked,false
+"Salmonella infection, unspecified",A02.9,Other,UMLS_2025AA_author_checked,false
+Sarcoidosis,D86.9,Other,UMLS_2025AA_author_checked,false
+Scabies,B86,Dermatological,UMLS_2025AA_author_checked,false
+"Scarlet fever, uncomplicated",A38.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Schizoid Personality Disorder,F60.1,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Schizophrenia,F20.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Schizophrenia, unspecified",F20.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Seasonal allergic rhinitis,J30.2,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Seborrheic Dermatitis,L21.9,Dermatological,UMLS_2025AA_author_checked,false
+Sedative overdose,T42.7X1A,Other,UMLS_2025AA_author_checked,false
+"Sedative, hypnotic or anxiolytic intoxication",F13.929,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Sedative, hypnotic or anxiolytic intoxication with delirium",F13.921,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Sedative, hypnotic or anxiolytic use disorder",F13.10,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Sedative, hypnotic or anxiolytic use, unspecified with intoxication, unspecified",F13.929,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Sedative, hypnotic, or anxiolytic (benzodiazepine) intoxication",F13.929,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Sedative, hypnotic, or anxiolytic dependence",F13.20,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Sedative, hypnotic, or anxiolytic intoxication",F13.929,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Sedative, hypnotic, or anxiolytic intoxication with delirium",F13.921,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Sedative, hypnotic, or anxiolytic use with intoxication, unspecified",F13.929,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Sedative/hypnotic poisoning,T42.6X1A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Selective mutism,F94.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Sepsis,A41.9,Other,UMLS_2025AA_author_checked,false
+Sepsis due to gastrointestinal or respiratory infection,A41.9,Other,UMLS_2025AA_author_checked,false
+Sepsis with acute organ dysfunction,R65.20,Other,UMLS_2025AA_author_checked,false
+Sepsis with altered mental status,A41.9,Other,UMLS_2025AA_author_checked,false
+Sepsis with encephalopathy,A41.9,Other,UMLS_2025AA_author_checked,false
+"Sepsis, unspecified organism",A41.9,Other,UMLS_2025AA_author_checked,false
+Septic arthritis,M00.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+"Septic arthritis (pyogenic arthritis), unspecified joint",M00.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+"Septic arthritis, unspecified",M00.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+"Septic arthritis, unspecified joint",M00.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+Serotonin syndrome,T88.7XXA,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Severe Asthma,J45.50,Lower Respiratory,UMLS_2025AA_author_checked,false
+Severe Depressive Disorder with Psychotic Features,F32.3,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Shigellosis,A03.9,Other,UMLS_2025AA_author_checked,false
+"Shigellosis, unspecified",A03.9,Other,UMLS_2025AA_author_checked,false
+Shortness of breath,R06.02,Lower Respiratory,UMLS_2025AA_author_checked,false
+Shortness of breath (Dyspnea),R06.00,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Shortness of breath (dyspnea), unspecified",R06.00,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Shortness of breath, unspecified",R06.00,Lower Respiratory,UMLS_2025AA_author_checked,false
+Sialadenitis,K11.20,Dental,UMLS_2025AA_author_checked,false
+Sialadenitis (salivary gland infection),K11.20,Dental,UMLS_2025AA_author_checked,false
+Sialoadenitis,K11.20,Dental,UMLS_2025AA_author_checked,false
+Sideropenic dysphagia,D50.1,Haematological,UMLS_2025AA_author_checked,false
+Simple snoring,R06.83,Other,UMLS_2025AA_author_checked,false
+Sinus/postnasal drip,J34.89,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Sinusitis,J32.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Sinusitis (acute or chronic),J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Sinusitis (acute),J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Sinusitis due to other infectious organisms,J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Sinusitis, Acute",J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Sinusitis, unspecified",J32.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Sleep Apnea,G47.30,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Sleep apnea, unspecified",G47.30,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Sleep disorder,G47.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Sleep disorder, unspecified",G47.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Snoring,R06.83,Other,UMLS_2025AA_author_checked,false
+Snoring (primary),R06.83,Other,UMLS_2025AA_author_checked,false
+Social (Pragmatic) Communication Disorder,F80.82,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Social Anxiety Disorder,F40.10,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Social anxiety disorder (social phobia),F40.10,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Social anxiety disorder, unspecified",F40.10,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Social Communication Disorder,F80.82,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Social pragmatic communication disorder,F80.82,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Somatic symptom disorder,F45.1,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Specific Language Impairment (Developmental Language Disorder),F80.2,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Specific Language Impairment (SLI) / Developmental Language Disorder (DLD),F80.2,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Spinocerebellar ataxia type 4,G11.4,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Spinocerebellar ataxia type 42,G11.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Sterile multifocal osteomyelitis with periostitis and pustulosis,M86.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+"Stomatitis and related lesions, unspecified",K12.1,Dental,UMLS_2025AA_author_checked,false
+Strep Throat,J02.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Strep throat (Group A streptococcal pharyngitis),J02.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Strep throat (Group A Streptococcus pharyngitis),J02.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Strep throat (Streptococcal pharyngitis),J02.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Streptococcal (bacterial) tonsillitis,J03.00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Streptococcal pharyngitis,J02.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Streptococcal pharyngitis (acute streptococcal tonsillitis),J02.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Streptococcal pharyngitis (Strep throat),J02.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Streptococcal sore throat,J02.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Streptococcal tonsillitis,J03.00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Streptococcal tonsillitis, unspecified",J03.00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Stress and Anxiety,F41.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Stress and Anxiety, Unspecified",F41.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Stroke,I63.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Stroke (cerebrovascular accident),I63.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Stroke (posterior circulation),I63.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Stroke, not specified as hemorrhage or infarction",I63.9,Cardiovascular,UMLS_2025AA_author_checked,false
+"Stroke, unspecified",I63.9,Cardiovascular,UMLS_2025AA_author_checked,false
+Subarachnoid hemorrhage,I60.9,Cardiovascular,UMLS_2025AA_author_checked,false
+"Subarachnoid hemorrhage, unspecified",I60.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Substance intoxication or withdrawal,F19.90,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Substance Use Disorder (e.g., Alcohol or Drug-Induced)",F19.10,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Substance use disorder, unspecified",F19.10,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Substance Withdrawal,F19.239,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Substance/alcohol intoxication or withdrawal,F19.929,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Sunburn,L55.9,Dermatological,UMLS_2025AA_author_checked,false
+"Sunburn, unspecified",L55.9,Dermatological,UMLS_2025AA_author_checked,false
+Superior vena cava syndrome,I87.1,Cardiovascular,UMLS_2025AA_author_checked,false
+Systemic inflammatory response syndrome (SIRS) of non-infectious origin,R65.10,Other,UMLS_2025AA_author_checked,false
+Systemic inflammatory response syndrome (SIRS) of non-infectious origin without acute organ dysfunction,R65.10,Other,UMLS_2025AA_author_checked,false
+"Systemic inflammatory response syndrome (SIRS), unspecified",R65.10,Other,UMLS_2025AA_author_checked,false
+Systemic lupus erythematosus,M32.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+Systemic lupus erythematosus (SLE),M32.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+Systemic lupus erythematosus (SLE) with acute flare,M32.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+Systemic lupus erythematosus (SLE) with facial involvement,M32.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+"Systemic lupus erythematosus, unspecified",M32.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+"Systemic viral infection, unspecified",B34.9,Other,UMLS_2025AA_author_checked,false
+Temporal Arteritis,M31.6,Cardiovascular,UMLS_2025AA_author_checked,false
+Temporomandibular Joint Disorder,M26.60,Dental,UMLS_2025AA_author_checked,false
+Tension headache,G44.209,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Tension-type headache,G44.209,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Tension-type headache, unspecified",G44.209,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Tension-type headache, unspecified, not intractable",G44.209,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Testicular hypofunction,E29.1,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Testosterone deficiency (hypogonadism),E29.1,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Testosterone deficiency (male hypogonadism),E29.1,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+thyroid disease,E07.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Thyrotoxicosis, unspecified without thyrotoxic crisis or storm",E05.90,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Tietze's disease,M94.0,Musculoskeletal,UMLS_2025AA_author_checked,false
+Tinea corporis,B35.4,Dermatological,UMLS_2025AA_author_checked,false
+Tinea corporis (Ringworm),B35.4,Dermatological,UMLS_2025AA_author_checked,false
+Tongue or Pharynx Cancer,C02.9,Other,UMLS_2025AA_author_checked,false
+"Tongue or Pharynx Cancer, Unspecified",C14.8,Other,UMLS_2025AA_author_checked,false
+Tonsillitis,J03.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Tonsillitis, unspecified",J03.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Tooth Abscess,K04.7,Dental,UMLS_2025AA_author_checked,false
+"Toxic effect of carbon monoxide from unspecified source, accidental (unintentional), initial encounter",T58.94XA,Other,UMLS_2025AA_author_checked,false
+Toxic encephalopathy,G92.8,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Toxic encephalopathy (drug or substance toxicity),G92.8,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Toxic encephalopathy (drug/substance related),G92.8,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Toxic encephalopathy (e.g., drug overdose or poisoning)",G92.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Toxic encephalopathy / drug-induced CNS depression,G92.8,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Toxic-metabolic encephalopathy,G92.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Toxic/metabolic encephalopathy,G92.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Toxoplasmosis,B58.9,Other,UMLS_2025AA_author_checked,false
+"Toxoplasmosis, unspecified",B58.9,Other,UMLS_2025AA_author_checked,false
+"Transient cerebral ischemic attack, unspecified",G45.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Transient global amnesia,G45.4,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Transient ischemic attack,G45.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Transient ischemic attack (TIA),G45.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Transient ischemic attack (TIA), unspecified",G45.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Transient ischemic attack, unspecified",G45.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Trauma-related disorder,F43.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Traumatic brain injury,S06.9X0A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Traumatic brain injury, unspecified",S06.9X0A,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Traveler's diarrhea,A09,Other,UMLS_2025AA_author_checked,false
+Trigeminal neuralgia,G50.0,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Tuberculosis,A15.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+Type 1 diabetes mellitus without complications,E10.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Type 2 diabetes mellitus,E11.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Type 2 diabetes mellitus with hyperglycemia,E11.65,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Type 2 diabetes mellitus without complications,E11.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Ulcerative colitis,K51.90,Other,UMLS_2025AA_author_checked,false
+"Ulcerative colitis, unspecified",K51.90,Other,UMLS_2025AA_author_checked,false
+"Ulcerative colitis, unspecified with unspecified complications",K51.90,Other,UMLS_2025AA_author_checked,false
+"Ulcerative colitis, unspecified, without complications",K51.90,Other,UMLS_2025AA_author_checked,false
+Uncomplicated upper respiratory infection,J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Undifferentiated febrile illness,R50.9,Other,UMLS_2025AA_author_checked,false
+Unspecified acute and subacute iridocyclitis,H20.9,Other,UMLS_2025AA_author_checked,false
+Unspecified acute and subacute iridocyclitis / anterior uveitis,H20.00,Other,UMLS_2025AA_author_checked,false
+Unspecified acute conjunctivitis,H10.30,Other,UMLS_2025AA_author_checked,false
+"Unspecified acute conjunctivitis, unspecified eye",H10.30,Other,UMLS_2025AA_author_checked,false
+Unspecified acute lower respiratory infection,J22,Lower Respiratory,UMLS_2025AA_author_checked,false
+Unspecified acute upper respiratory infection,J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Unspecified allergy,T78.40XA,Other,UMLS_2025AA_author_checked,false
+Unspecified asthma with acute exacerbation,J45.901,Lower Respiratory,UMLS_2025AA_author_checked,false
+Unspecified asthma with exacerbation,J45.901,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Unspecified asthma, uncomplicated",J45.909,Lower Respiratory,UMLS_2025AA_author_checked,false
+Unspecified cirrhosis of liver,K74.60,Other,UMLS_2025AA_author_checked,false
+Unspecified conjunctivitis,H10.9,Other,UMLS_2025AA_author_checked,false
+Unspecified contact dermatitis,L25.9,Dermatological,UMLS_2025AA_author_checked,false
+"Unspecified corneal abrasion, initial encounter",S05.00XA,Other,UMLS_2025AA_author_checked,false
+Unspecified cough,R05.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+Unspecified dementia,F03.90,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Unspecified dementia without behavioral disturbance,F03.90,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Unspecified dementia without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety",F03.90,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Unspecified dementia without behavioral disturbance, psychotic disturbance, mood disturbance, or anxiety",F03.90,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Unspecified dementia, unspecified severity",F03.90,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Unspecified dementia, unspecified severity, without behavioral disturbance",F03.90,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Unspecified dementia, unspecified severity, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety",F03.90,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Unspecified dermatitis,L30.9,Dermatological,UMLS_2025AA_author_checked,false
+Unspecified diastolic (congestive) heart failure,I50.30,Cardiovascular,UMLS_2025AA_author_checked,false
+Unspecified encephalopathy / altered mental status,G93.40,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Unspecified essential hypertension,I10,Cardiovascular,UMLS_2025AA_author_checked,false
+Unspecified fatigue,R53.83,Other,UMLS_2025AA_author_checked,false
+Unspecified headache,R51.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Unspecified hepatic cirrhosis,K74.60,Other,UMLS_2025AA_author_checked,false
+Unspecified intellectual disabilities,F79,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Unspecified iridocyclitis,H20.9,Other,UMLS_2025AA_author_checked,false
+Unspecified iridocyclitis (anterior uveitis),H20.9,Other,UMLS_2025AA_author_checked,false
+Unspecified iridocyclitis (anterior uveitis/iritis),H20.9,Other,UMLS_2025AA_author_checked,false
+Unspecified iridocyclitis (Uveitis),H20.9,Other,UMLS_2025AA_author_checked,false
+Unspecified iridocyclitis / anterior uveitis,H20.9,Other,UMLS_2025AA_author_checked,false
+Unspecified keratitis,H16.9,Other,UMLS_2025AA_author_checked,false
+Unspecified meningitis,G03.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Unspecified pre-eclampsia, unspecified trimester",O14.90,Other,UMLS_2025AA_author_checked,false
+Unspecified psychosis not due to a substance or known physiological condition,F29,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Unspecified renal colic,N23,Urinary Tract,UMLS_2025AA_author_checked,false
+Unspecified speech disturbance,R47.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Unspecified symptoms,R68.89,Other,UMLS_2025AA_author_checked,false
+Unspecified symptoms and signs involving cognitive functions and awareness,R41.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Unspecified systolic (congestive) heart failure,I50.20,Cardiovascular,UMLS_2025AA_author_checked,false
+Unspecified viral infection,B34.9,Other,UMLS_2025AA_author_checked,false
+Unspecified visual disturbance,H53.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Unstable angina,I20.0,Cardiovascular,UMLS_2025AA_author_checked,false
+Upper Airway Resistance Syndrome,G47.30,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Upper respiratory infection,J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Upper respiratory infection (common cold),J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Upper respiratory infection (URI), unspecified",J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Upper respiratory infection, unspecified",J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Upper respiratory tract infection,J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Upper respiratory tract infection (common cold),J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Upper respiratory tract infection (viral),J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Upper respiratory tract infection, unspecified",J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Upper respiratory tract infections NEC,J06.8,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Upper respiratory tract infections NEC is not in the candidate set, replacing with the next most likely candidate which is not provided, defaulting to the order given",J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Ureterolithiasis (ureteral stone),N20.1,Urinary Tract,UMLS_2025AA_author_checked,false
+"Urethral syndrome, unspecified",N34.3,Urinary Tract,UMLS_2025AA_author_checked,false
+Urethritis,N34.1,Urinary Tract,UMLS_2025AA_author_checked,false
+"Urethritis, not sexually transmitted",N34.1,Urinary Tract,UMLS_2025AA_author_checked,false
+"Urethritis, unspecified",N34.1,Urinary Tract,UMLS_2025AA_author_checked,false
+Urgency of urination,R39.15,Urinary Tract,UMLS_2025AA_author_checked,false
+Urinary calculus (bladder/lower urinary tract stone),N21.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Urinary frequency,R35.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Urinary retention,R33.9,Urinary Tract,UMLS_2025AA_author_checked,false
+"Urinary retention, unspecified",R33.9,Urinary Tract,UMLS_2025AA_author_checked,false
+Urinary tract infection,N39.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Urinary tract infection (cystitis),N39.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Urinary tract infection (lower/cystitis),N30.90,Urinary Tract,UMLS_2025AA_author_checked,false
+Urinary tract infection / Cystitis,N39.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Urinary tract infection with altered mental status,N39.0,Urinary Tract,UMLS_2025AA_author_checked,false
+"Urinary tract infection, site not specified",N39.0,Urinary Tract,UMLS_2025AA_author_checked,false
+"Urinary tract infection, site not specified (Cystitis)",N39.0,Urinary Tract,UMLS_2025AA_author_checked,false
+"Urinary tract infection, unspecified",N39.0,Urinary Tract,UMLS_2025AA_author_checked,false
+Urinary urgency,R39.15,Urinary Tract,UMLS_2025AA_author_checked,false
+urticaria,L50.9,Dermatological,UMLS_2025AA_author_checked,false
+Urticaria (Hives),L50.9,Dermatological,UMLS_2025AA_author_checked,false
+"Urticaria, unspecified",L50.9,Dermatological,UMLS_2025AA_author_checked,false
+Uveitis,H20.9,Other,UMLS_2025AA_author_checked,false
+Uveitis (anterior),H20.00,Other,UMLS_2025AA_author_checked,false
+"Uveitis (iridocyclitis), unspecified",H20.9,Other,UMLS_2025AA_author_checked,false
+Uveitis (iritis),H20.9,Other,UMLS_2025AA_author_checked,false
+Vascular cognitive impairment,F01.50,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Vascular dementia,F01.50,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Vascular dementia without behavioral disturbance,F01.50,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Vascular dementia, uncomplicated",F01.50,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Vascular dementia, unspecified",F01.50,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Vascular dementia, unspecified severity, without behavioral disturbance",F01.50,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Vascular dementia, unspecified severity, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety",F01.50,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Vascular Neurocognitive Disorder,F01.50,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Vasomotor (non-allergic) rhinitis,J30.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Vasomotor and allergic rhinitis,J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Vasomotor and allergic rhinitis (allergic rhinitis, unspecified)",J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Vasomotor and allergic rhinitis, unspecified",J30.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Vasomotor and other tension headache / facial pain,G44.209,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Vasomotor rhinitis,J30.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Vasomotor rhinitis (allergic/nonallergic rhinitis),J30.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Vasomotor rhinitis (non-allergic),J30.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral arthralgia / viral infection,B34.9,Other,UMLS_2025AA_author_checked,false
+"Viral arthritis (e.g., parvovirus B19, chikungunya)",M01.X9,Musculoskeletal,UMLS_2025AA_author_checked,false
+"Viral arthritis, unspecified",M01.X9,Musculoskeletal,UMLS_2025AA_author_checked,false
+"Viral arthropathy, unspecified",M02.9,Musculoskeletal,UMLS_2025AA_author_checked,false
+Viral conjunctivitis,B30.9,Other,UMLS_2025AA_author_checked,false
+"Viral conjunctivitis, unspecified",B30.9,Other,UMLS_2025AA_author_checked,false
+Viral encephalitis,A86,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Viral encephalitis, unspecified",A86,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Viral exanthem,B09,Dermatological,UMLS_2025AA_author_checked,false
+"Viral exanthem (Viral infection characterized by skin and mucous membrane lesions, unspecified)",B09,Dermatological,UMLS_2025AA_author_checked,false
+Viral Fever,R50.9,Other,UMLS_2025AA_author_checked,false
+Viral gastroenteritis,A08.4,Other,UMLS_2025AA_author_checked,false
+"Viral gastroenteritis (e.g., norovirus, rotavirus)",A08.4,Other,UMLS_2025AA_author_checked,false
+"Viral gastroenteritis (enteritis), unspecified",A08.4,Other,UMLS_2025AA_author_checked,false
+"Viral gastroenteritis (gastroenteritis and colitis, unspecified)",A09,Other,UMLS_2025AA_author_checked,false
+Viral gastroenteritis (Norovirus),A08.11,Other,UMLS_2025AA_author_checked,false
+Viral gastroenteritis (Stomach Flu),A08.4,Other,UMLS_2025AA_author_checked,false
+Viral gastroenteritis (viral intestinal infection),A08.4,Other,UMLS_2025AA_author_checked,false
+"Viral gastroenteritis (viral intestinal infection, unspecified)",A08.4,Other,UMLS_2025AA_author_checked,false
+Viral gastroenteritis (with concurrent respiratory infection),A08.4,Other,UMLS_2025AA_author_checked,false
+Viral gastroenteritis (with respiratory involvement),A08.4,Other,UMLS_2025AA_author_checked,false
+Viral gastroenteritis with respiratory involvement,A08.4,Other,UMLS_2025AA_author_checked,false
+Viral gastroenteritis with respiratory symptoms,A08.4,Other,UMLS_2025AA_author_checked,false
+Viral gastroenteritis with upper respiratory infection,A08.4,Other,UMLS_2025AA_author_checked,false
+Viral gastroenteritis with upper respiratory involvement,A08.4,Other,UMLS_2025AA_author_checked,false
+Viral gastroenteritis with upper respiratory symptoms,A08.4,Other,UMLS_2025AA_author_checked,false
+"Viral gastroenteritis, unspecified",A08.4,Other,UMLS_2025AA_author_checked,false
+Viral illness,B34.9,Other,UMLS_2025AA_author_checked,false
+Viral illness (nonspecific),B34.9,Other,UMLS_2025AA_author_checked,false
+Viral infection,B34.9,Other,UMLS_2025AA_author_checked,false
+"Viral infection (e.g., infectious mononucleosis)",B34.9,Other,UMLS_2025AA_author_checked,false
+"Viral infection (e.g., viral pharyngitis/upper respiratory infection)",J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral infection (including COVID-19 or influenza),B34.9,Other,UMLS_2025AA_author_checked,false
+Viral infection (including COVID-19),B34.9,Other,UMLS_2025AA_author_checked,false
+Viral infection (viral syndrome),B34.9,Other,UMLS_2025AA_author_checked,false
+Viral infection / viral syndrome,B34.9,Other,UMLS_2025AA_author_checked,false
+"Viral infection, unspecified",B34.9,Other,UMLS_2025AA_author_checked,false
+"Viral infection, unspecified (influenza-like illness)",B34.9,Other,UMLS_2025AA_author_checked,false
+"Viral infection, unspecified (viral gastroenteritis/syndrome)",B34.9,Other,UMLS_2025AA_author_checked,false
+"Viral infection, unspecified (viral syndrome)",B34.9,Other,UMLS_2025AA_author_checked,false
+"Viral intestinal infection / Viral gastroenteritis, unspecified",A08.4,Other,UMLS_2025AA_author_checked,false
+"Viral intestinal infection, unspecified",A08.4,Other,UMLS_2025AA_author_checked,false
+"Viral intestinal infection, unspecified (viral gastroenteritis)",A08.4,Other,UMLS_2025AA_author_checked,false
+Viral Laryngitis,J04.0,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral lower respiratory infection,J22,Lower Respiratory,UMLS_2025AA_author_checked,false
+Viral meningitis,A87.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Viral meningitis (if photophobia is prominent),A87.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Viral meningitis (if photophobia is severe),A87.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+"Viral meningitis, unspecified",A87.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Viral Meningoencephalitis,A87.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Viral pharyngitis,J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral pharyngitis (acute),J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Viral pharyngitis (e.g., common cold, adenovirus, influenza)",J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral pharyngitis with reactive lymphadenopathy,J02.8,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Viral pharyngitis, unspecified",J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral Pharyngitis/Tonsillitis,J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral Pharyngoconjunctival Fever,B30.2,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral pharyngoconjunctivitis,B30.2,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral pneumonia,J12.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Viral pneumonia, unspecified",J12.9,Lower Respiratory,UMLS_2025AA_author_checked,false
+Viral respiratory infection,J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral Rhinitis,J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral sinusitis,J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral sinusitis (acute),J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral sinusitis (common cold),J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Viral sinusitis, unspecified",J01.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral Sore Throat,J02.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral syndrome,B34.9,Other,UMLS_2025AA_author_checked,false
+"Viral syndrome (e.g., COVID-19 or influenza)",B34.9,Other,UMLS_2025AA_author_checked,false
+"Viral syndrome (e.g., influenza, COVID-19)",B34.9,Other,UMLS_2025AA_author_checked,false
+"Viral syndrome (e.g., influenza/COVID)",B34.9,Other,UMLS_2025AA_author_checked,false
+Viral syndrome (nonspecific viral illness),B34.9,Other,UMLS_2025AA_author_checked,false
+Viral syndrome (nonspecific viral infection),B34.9,Other,UMLS_2025AA_author_checked,false
+Viral syndrome (unspecified viral infection),B34.9,Other,UMLS_2025AA_author_checked,false
+"Viral syndrome (viral infection, unspecified)",B34.9,Other,UMLS_2025AA_author_checked,false
+Viral syndrome / viral infection,B34.9,Other,UMLS_2025AA_author_checked,false
+Viral syndrome with photophobia,B34.9,Other,UMLS_2025AA_author_checked,false
+Viral syndrome with respiratory/GI overlap,B34.9,Other,UMLS_2025AA_author_checked,false
+"Viral syndrome, unspecified",B34.9,Other,UMLS_2025AA_author_checked,false
+Viral Tonsillitis,J03.90,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral tonsillopharyngitis,J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral upper respiratory infection,J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral upper respiratory infection (common cold or influenza),J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral upper respiratory infection (common cold),J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral upper respiratory infection (common cold) with gastrointestinal involvement,J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Viral upper respiratory infection (e.g., common cold, influenza)",J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral upper respiratory infection (URI),J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Viral upper respiratory infection (URI), unspecified",J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral upper respiratory infection with gastrointestinal involvement,J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+"Viral upper respiratory infection, unspecified",J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral Upper Respiratory Tract Infection,J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral upper respiratory tract infection (common cold),J00,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral URI,J06.9,Upper Respiratory Infection,UMLS_2025AA_author_checked,false
+Viral URI-triggered bronchospasm,J98.01,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Visual disturbance, unspecified",H53.9,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Vitamin B12 deficiency,E53.8,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Vitamin B12 deficiency anemia,D51.9,Haematological,UMLS_2025AA_author_checked,false
+"Vitamin B12 deficiency anemia, unspecified",D51.9,Haematological,UMLS_2025AA_author_checked,false
+Vitamin D deficiency,E55.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Vitamin D deficiency, unspecified",E55.9,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+Volume depletion (dehydration),E86.0,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Vomiting of pregnancy, unspecified",O21.9,Other,UMLS_2025AA_author_checked,false
+Wernicke's encephalopathy,E51.2,Neurological/Psychiatric,UMLS_2025AA_author_checked,false
+Whooping cough (Pertussis),A37.90,Lower Respiratory,UMLS_2025AA_author_checked,false
+"Whooping cough, unspecified species",A37.90,Lower Respiratory,UMLS_2025AA_author_checked,false
+X-linked acrogigantism due to Xq26 microduplication,E22.0,Endocrine/Metabolic,UMLS_2025AA_author_checked,false
+"Xeroderma pigmentosum, group C",Q82.1,Dermatological,UMLS_2025AA_author_checked,false

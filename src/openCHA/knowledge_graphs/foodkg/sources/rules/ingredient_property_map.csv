@@ -1,0 +1,79 @@
+ingredient,property
+vinegar,Acidic
+tomato,Acidic
+lemon,Acidic
+chili,Spicy
+pepper,Spicy
+coffee,Caffeinated
+chocolate,Chocolate
+mint,Mint
+milk,ContainsLactose
+cheese,ContainsLactose
+yogurt,ContainsLactose
+wheat,ContainsGluten
+barley,ContainsGluten
+rye,ContainsGluten
+peanut,ContainsPeanut
+raw fish,RawSeafood
+unpasteurized milk,Unpasteurized
+rice,high_glycemic
+rice,refined_carb
+white rice,high_glycemic
+white rice,refined_carb
+orange,acidic
+orange,high_sugar
+juice,high_sugar
+mango,high_sugar
+banana,high_sugar
+smoothie,high_sugar
+sugar,high_sugar
+tea,caffeinated
+noodles,processed
+noodles,high_sodium
+salt,high_sodium
+cheese,high_fat
+cheese,dairy
+milk,dairy
+yogurt,dairy
+flour,contains_gluten
+bread,contains_gluten
+pizza,high_fat
+pizza,high_sodium
+burger,high_fat
+burger,processed
+wine,alcohol
+soda,high_sugar
+energy drink,caffeinated
+energy drink,high_sugar
+salmon,fish
+shrimp,shellfish
+raw fish,raw_seafood
+nuts,tree_nut
+almond,tree_nut
+olive oil,high_fat
+cashew,tree_nut
+chicken,animal_protein
+oil,high_fat
+beans,fiber
+fruit,high_sugar
+soy,soy
+vegetables,fiber
+egg,animal_protein
+processed meat,processed
+processed meat,high_sodium
+grain,refined_carb
+spice,spicy
+water,neutral
+animal_protein,protein_rich
+wheat,contains gluten
+flour,contains gluten
+grapefruit,acidic
+peach,high_sugar
+potato,high_glycemic
+potato,refined_carb
+protein,protein_rich
+fermented,fermented
+pistachio,tree nut
+nuts,tree nut
+fish,animal_protein
+apple,high_sugar

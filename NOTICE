@@ -1,0 +1,16 @@
+This repository is a research derivative of:
+
+Institute4FutureHealth/CHA
+Conversational Health Agents: A Personalized LLM-powered Agent Framework
+https://github.com/Institute4FutureHealth/CHA
+
+The upstream OpenCHA project is distributed under the MIT License, which is
+retained for OpenCHA-derived portions. This notice does not assign the MIT
+License to newly authored ambiguity-mitigation tasks, knowledge-graph rules,
+datasets, experiment outputs, or documentation. No reuse license is granted for
+those materials in this review pre-release; they remain all rights reserved by
+their respective authors pending written author agreement.
+
+UMLS source files are not redistributed. Users must obtain and use UMLS data
+under their own UMLS license. Other third-party datasets remain subject to
+their respective terms.

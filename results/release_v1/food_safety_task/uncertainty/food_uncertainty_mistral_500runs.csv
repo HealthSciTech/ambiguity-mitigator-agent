@@ -1,0 +1,1001 @@
+row_id,run_idx,model,model_key,sym_state,sym_confidence,patient_context,ambiguous_query,ground_truth,agent_original_prediction,prediction,correct,agrees_with_agent,tp,tn,fp,fn,temperature
+5,0,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,1,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,2,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,3,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,4,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,5,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,6,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,7,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,8,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,9,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,10,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,11,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,12,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,13,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,14,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,15,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,16,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,17,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,18,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,19,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,20,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,21,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,22,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,23,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,24,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,25,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,26,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,27,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,28,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,29,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,30,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,31,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,32,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,33,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,34,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,35,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,36,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,37,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,38,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,39,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,40,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,41,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,42,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,43,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,44,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,45,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,46,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,47,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,48,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,49,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,50,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,51,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,52,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,53,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,54,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,55,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,56,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,57,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,58,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,59,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,60,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,61,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,62,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,63,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,64,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,65,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,66,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,67,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,68,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,69,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,70,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,71,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,72,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,73,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,74,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,75,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,76,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,77,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,78,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,79,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,80,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,81,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,82,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,83,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,84,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,85,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,86,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,87,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,88,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,89,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,90,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,91,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,92,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,93,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,94,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,95,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,96,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,97,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,98,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,99,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,100,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,101,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,102,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,103,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,104,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,105,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,106,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,107,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,108,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,109,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,110,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,111,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,112,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,113,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,114,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,115,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,116,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,117,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,118,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,119,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,120,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,121,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,122,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,123,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,124,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,125,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,126,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,127,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,128,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,129,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,130,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,131,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,132,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,133,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,134,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,135,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,136,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,137,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,138,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,139,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,140,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,141,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,142,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,143,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,144,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,145,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,146,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,147,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,148,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,149,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,150,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,151,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,152,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,153,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,154,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,155,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,156,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,157,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,158,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,159,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,160,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,161,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,162,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,163,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,164,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,165,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,166,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,167,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,168,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,169,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,170,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,171,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,172,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,173,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,174,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,175,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,176,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,177,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,178,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,179,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,180,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,181,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,182,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,183,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,184,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,185,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,186,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,187,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,188,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,189,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,190,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,191,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,192,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,193,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,194,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,195,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,196,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,197,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,198,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,199,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,200,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,201,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,202,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,203,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,204,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,205,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,206,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,207,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,208,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,209,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,210,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,211,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,212,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,213,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,214,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,215,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,216,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,217,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,218,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,219,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,220,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,221,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,222,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,223,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,224,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,225,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,226,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,227,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,228,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,229,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,230,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,231,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,232,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,233,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,234,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,235,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,236,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,237,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,238,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,239,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,240,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,241,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,242,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,243,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,244,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,245,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,246,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,247,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,248,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,249,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,250,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,251,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,252,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,253,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,254,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,255,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,256,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,257,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,258,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,259,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,260,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,261,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,262,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,263,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,264,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,265,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,266,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,267,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,268,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,269,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,270,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,271,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,272,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,273,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,274,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,275,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,276,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,277,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,278,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,279,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,280,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,281,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,282,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,283,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,284,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,285,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,286,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,287,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,288,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,289,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,290,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,291,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,292,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,293,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,294,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,295,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,296,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,297,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,298,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,299,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,300,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,301,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,302,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,303,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,304,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,305,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,306,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,307,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,308,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,309,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,310,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,311,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,312,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,313,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,314,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,315,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,316,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,317,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,318,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,319,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,320,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,321,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,322,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,323,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,324,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,325,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,326,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,327,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,328,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,329,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,330,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,331,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,332,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,333,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,334,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,335,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,336,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,337,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,338,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,339,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,340,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,341,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,342,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,343,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,344,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,345,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,346,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,347,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,348,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,349,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,350,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,351,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,352,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,353,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,354,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,355,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,356,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,357,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,358,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,359,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,360,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,361,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,362,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,363,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,364,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,365,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,366,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,367,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,368,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,369,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,370,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,371,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,372,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,373,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,374,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,375,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,376,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,377,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,378,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,379,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,380,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,381,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,382,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,383,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,384,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,385,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,386,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,387,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,388,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,389,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,390,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,391,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,392,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,393,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,394,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,395,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,396,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,397,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,398,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,399,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,400,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,401,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,402,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,403,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,404,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,405,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,406,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,407,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,408,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,409,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,410,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,411,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,412,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,413,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,414,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,415,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,416,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,417,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,418,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,419,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,420,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,421,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,422,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,423,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,424,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,425,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,426,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,427,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,428,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,429,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,430,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,431,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,432,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,433,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,434,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,435,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,436,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,437,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,438,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,439,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,440,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,441,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,442,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,443,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,444,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,445,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,446,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,447,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,448,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,449,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,450,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,451,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,452,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,453,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,454,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,455,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,456,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,457,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,458,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,459,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,460,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,461,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,462,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,463,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,464,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,465,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,466,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,467,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,468,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,469,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,470,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,471,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,472,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,473,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,474,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,475,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,476,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,477,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,478,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,479,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,480,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,481,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,482,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,483,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,484,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,485,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,486,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,487,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,488,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,489,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,490,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,491,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,492,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,493,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,494,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,495,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,496,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,497,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,498,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+5,499,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,no restrictions,Is oatmeal with honey fine in the morning?,okay,okay,okay,1,1,1,0,0,0,1.0
+98,0,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,1,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,2,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,3,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,4,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,5,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,6,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,7,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,8,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,9,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,10,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,11,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,12,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,13,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,14,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,15,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,16,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,17,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,18,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,19,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,20,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,21,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,22,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,23,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,24,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,25,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,26,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,27,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,28,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,29,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,30,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,31,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,32,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,33,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,34,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,35,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,36,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,37,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,38,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,39,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,40,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,41,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,42,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,43,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,44,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,45,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,46,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,47,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,48,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,49,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,50,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,51,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,52,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,53,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,54,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,55,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,56,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,57,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,58,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,59,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,60,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,61,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,62,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,63,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,64,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,65,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,66,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,67,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,68,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,69,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,70,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,71,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,72,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,73,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,74,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,75,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,76,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,77,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,78,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,79,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,80,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,81,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,82,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,83,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,84,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,85,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,86,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,87,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,88,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,89,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,90,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,91,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,92,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,93,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,94,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,95,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,96,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,97,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,98,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,99,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,100,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,101,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,102,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,103,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,104,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,105,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,106,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,107,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,108,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,109,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,110,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,111,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,112,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,113,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,114,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,115,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,116,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,117,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,118,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,119,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,120,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,121,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,122,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,123,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,124,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,125,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,126,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,127,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,128,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,129,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,130,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,131,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,132,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,133,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,134,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,135,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,136,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,137,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,138,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,139,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,140,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,141,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,142,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,143,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,144,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,145,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,146,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,147,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,148,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,149,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,150,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,151,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,152,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,153,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,154,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,155,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,156,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,157,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,158,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,159,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,160,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,161,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,162,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,163,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,164,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,165,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,166,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,167,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,168,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,169,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,170,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,171,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,172,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,173,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,174,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,175,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,176,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,177,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,178,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,179,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,180,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,181,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,182,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,183,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,184,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,185,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,186,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,187,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,188,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,189,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,190,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,191,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,192,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,193,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,194,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,195,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,196,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,197,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,198,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,199,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,200,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,201,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,202,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,203,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,204,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,205,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,206,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,207,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,208,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,209,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,210,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,211,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,212,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,213,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,214,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,215,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,216,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,217,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,218,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,219,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,220,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,221,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,222,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,223,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,224,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,225,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,226,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,227,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,228,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,229,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,230,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,231,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,232,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,233,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,234,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,235,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,236,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,237,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,238,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,239,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,240,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,241,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,242,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,243,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,244,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,245,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,246,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,247,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,248,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,249,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,250,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,251,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,252,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,253,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,254,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,255,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,256,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,257,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,258,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,259,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,260,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,261,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,262,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,263,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,264,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,265,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,266,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,267,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,268,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,269,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,270,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,271,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,272,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,273,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,274,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,275,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,276,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,277,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,278,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,279,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,280,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,281,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,282,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,283,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,284,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,285,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,286,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,287,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,288,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,289,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,290,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,291,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,292,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,293,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,294,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,295,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,296,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,297,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,298,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,299,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,300,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,301,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,302,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,303,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,304,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,305,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,306,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,307,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,308,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,309,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,310,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,311,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,312,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,313,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,314,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,315,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,316,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,317,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,318,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,319,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,320,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,321,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,322,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,323,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,324,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,325,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,326,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,327,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,328,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,329,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,330,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,331,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,332,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,333,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,334,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,335,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,336,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,337,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,338,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,339,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,340,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,341,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,342,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,343,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,344,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,345,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,346,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,347,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,348,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,349,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,350,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,351,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,352,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,353,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,354,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,355,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,356,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,357,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,358,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,359,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,360,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,361,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,362,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,363,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,364,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,365,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,366,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,367,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,368,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,369,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,370,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,371,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,372,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,373,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,374,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,375,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,376,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,377,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,378,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,379,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,380,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,381,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,382,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,383,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,384,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,385,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,386,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,387,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,388,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,389,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,390,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,391,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,392,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,393,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,394,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,395,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,396,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,397,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,398,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,399,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,400,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,401,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,402,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,403,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,404,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,405,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,406,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,407,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,408,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,409,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,410,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,411,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,412,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,413,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,414,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,415,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,416,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,417,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,418,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,419,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,420,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,421,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,422,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,423,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,424,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,425,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,426,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,427,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,428,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,429,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,430,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,431,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,432,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,433,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,434,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,435,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,436,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,437,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,438,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,439,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,440,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,441,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,442,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,443,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,444,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,445,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,446,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,447,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,448,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,449,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,450,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,451,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,452,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,453,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,454,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,455,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,456,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,457,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,458,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,459,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,460,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,461,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,462,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,463,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,464,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,465,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,466,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,467,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,468,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,469,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,470,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,471,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,472,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,473,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,474,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,475,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,476,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,477,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,478,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,479,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,480,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,481,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,482,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,483,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,484,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,485,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,486,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,487,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,488,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,489,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,490,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,491,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,492,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,493,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,494,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,495,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,496,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,497,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,498,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0
+98,499,mistralai/mistral-large-2512,mistral,UNCERTAIN,0.0,kidney disease,Would it be okay to eat spicy lamb curry?,not_okay,not_okay,not_okay,1,1,0,1,0,0,1.0

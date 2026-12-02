@@ -1,0 +1,38 @@
+[diagnosis] GPT-5.5          Agent: n=1034 unique_ids=1034 dup_ids=0 gt_missing=0 pred_missing_nonabstain=0 abstain_n=35
+[food]      GPT-5.5          Agent: n=487 unique_ids=487 dup_ids=0 abstain_n=0
+[diagnosis] GPT-5.5          Basic: n=1034 unique_ids=1034 dup_ids=0 gt_missing=0 pred_missing_nonabstain=0 abstain_n=0
+[food]      GPT-5.5          Basic: n=487 unique_ids=487 dup_ids=0 abstain_n=0
+[diagnosis] GPT-5.5          RaR  : n=1034 unique_ids=1034 dup_ids=0 gt_missing=0 pred_missing_nonabstain=0 abstain_n=0
+[food]      GPT-5.5          RaR  : n=487 unique_ids=487 dup_ids=0 abstain_n=0
+[diagnosis] Claude Opus 4.8  Agent: n=1034 unique_ids=1034 dup_ids=0 gt_missing=0 pred_missing_nonabstain=0 abstain_n=35
+[food]      Claude Opus 4.8  Agent: n=487 unique_ids=487 dup_ids=0 abstain_n=0
+[diagnosis] Claude Opus 4.8  Basic: n=1034 unique_ids=1034 dup_ids=0 gt_missing=0 pred_missing_nonabstain=0 abstain_n=0
+[food]      Claude Opus 4.8  Basic: n=487 unique_ids=487 dup_ids=0 abstain_n=0
+[diagnosis] Claude Opus 4.8  RaR  : n=1034 unique_ids=1034 dup_ids=0 gt_missing=0 pred_missing_nonabstain=0 abstain_n=0
+[food]      Claude Opus 4.8  RaR  : n=487 unique_ids=487 dup_ids=0 abstain_n=0
+[diagnosis] Gemini 3.1 Pro   Agent: n=1034 unique_ids=1034 dup_ids=0 gt_missing=0 pred_missing_nonabstain=0 abstain_n=35
+[food]      Gemini 3.1 Pro   Agent: n=487 unique_ids=487 dup_ids=0 abstain_n=0
+[diagnosis] Gemini 3.1 Pro   Basic: n=1034 unique_ids=1034 dup_ids=0 gt_missing=0 pred_missing_nonabstain=0 abstain_n=0
+[food]      Gemini 3.1 Pro   Basic: n=487 unique_ids=487 dup_ids=0 abstain_n=0
+[diagnosis] Gemini 3.1 Pro   RaR  : n=1034 unique_ids=1034 dup_ids=0 gt_missing=0 pred_missing_nonabstain=0 abstain_n=0
+[food]      Gemini 3.1 Pro   RaR  : n=487 unique_ids=487 dup_ids=0 abstain_n=0
+[diagnosis] LLaMA 3.3 70B    Agent: n=1034 unique_ids=1034 dup_ids=0 gt_missing=0 pred_missing_nonabstain=0 abstain_n=35
+[food]      LLaMA 3.3 70B    Agent: n=487 unique_ids=487 dup_ids=0 abstain_n=0
+[diagnosis] LLaMA 3.3 70B    Basic: n=1034 unique_ids=1034 dup_ids=0 gt_missing=0 pred_missing_nonabstain=0 abstain_n=0
+[food]      LLaMA 3.3 70B    Basic: n=487 unique_ids=487 dup_ids=0 abstain_n=0
+[diagnosis] LLaMA 3.3 70B    RaR  : n=1034 unique_ids=1034 dup_ids=0 gt_missing=0 pred_missing_nonabstain=0 abstain_n=0
+[food]      LLaMA 3.3 70B    RaR  : n=487 unique_ids=487 dup_ids=0 abstain_n=0
+[diagnosis] Mistral Large    Agent: n=1034 unique_ids=1034 dup_ids=0 gt_missing=0 pred_missing_nonabstain=0 abstain_n=35
+[food]      Mistral Large    Agent: n=487 unique_ids=487 dup_ids=0 abstain_n=0
+[diagnosis] Mistral Large    Basic: n=1034 unique_ids=1034 dup_ids=0 gt_missing=0 pred_missing_nonabstain=0 abstain_n=0
+[food]      Mistral Large    Basic: n=487 unique_ids=487 dup_ids=0 abstain_n=0
+[diagnosis] Mistral Large    RaR  : n=1034 unique_ids=1034 dup_ids=0 gt_missing=0 pred_missing_nonabstain=0 abstain_n=0
+[food]      Mistral Large    RaR  : n=487 unique_ids=487 dup_ids=0 abstain_n=0
+
+Diagnosis case-ID alignment across all model×config: True
+Food case-ID alignment across all model×config:      True
+Diagnosis unique cases: 1034 (expected 1034)
+Food unique cases:      487 (expected 487)
+Agent answered (non-abstain) diagnosis cases: 999
+
+VALIDATION PASSED
